@@ -272,20 +272,20 @@ function isJudgeRequest(value: unknown): value is JudgeRequest {
 }
 
 function isGameConfig(value: unknown): value is GameConfig {
-  if (!isRecord(value) || typeof value.title !== 'string' || !value.title.trim() || !Array.isArray(value.teams) || value.teams.length !== 2
+  if (!isRecord(value) || typeof value.title !== 'string' || !value.title.trim() || !Array.isArray(value.players) || value.players.length < 1 || value.players.length > 10
     || !Number.isInteger(value.rounds) || Number(value.rounds) < 3 || Number(value.rounds) > 10
     || !Array.isArray(value.multipliers) || !value.multipliers.length || !value.multipliers.every((item) => typeof item === 'number' && Number.isFinite(item) && item > 0)
     || !Array.isArray(value.packIds) || !value.packIds.length || !value.packIds.every((id) => typeof id === 'string' && isSlug(id))
     || typeof value.allowRepeats !== 'boolean' || typeof value.hostSeesAnswers !== 'boolean' || !isRecord(value.voice) || !isRecord(value.llm)) return false;
-  const teamsValid = value.teams.every((team) => isRecord(team) && typeof team.name === 'string' && Boolean(team.name.trim())
-    && Array.isArray(team.players) && team.players.length >= 1 && team.players.length <= 6
-    && team.players.every((player) => typeof player === 'string' && Boolean(player.trim())));
+  const playersValid = value.players.every((player) => isRecord(player) && typeof player.name === 'string'
+    && Boolean(player.name.trim()) && player.name.trim().length <= 24
+    && typeof player.avatar === 'string' && Boolean(player.avatar) && player.avatar.length <= 24);
   const voiceValid = typeof value.voice.enabled === 'boolean' && ['de-DE', 'de-CH'].includes(String(value.voice.lang))
     && typeof value.voice.wakeWord === 'string' && Boolean(value.voice.wakeWord.trim());
   const threshold = value.llm.autoAcceptAt;
   const llmValid = typeof value.llm.enabled === 'boolean' && (threshold === null
     || (typeof threshold === 'number' && Number.isFinite(threshold) && threshold >= 0 && threshold <= 1));
-  return teamsValid && voiceValid && llmValid;
+  return playersValid && voiceValid && llmValid;
 }
 
 function isSlug(value: string): boolean {
