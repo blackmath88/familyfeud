@@ -187,6 +187,33 @@ app.put('/api/games/:id', async (context) => {
   return context.json({ ok: true });
 });
 
+// "Frage überspringen": the round's question is unsuitable. Send it back to draft and link a fresh replacement.
+app.post('/api/games/:id/skip', async (context) => {
+  const input = await context.req.json<unknown>().catch(() => null);
+  const roundIndex = isRecord(input) ? input.roundIndex : undefined;
+  if (typeof roundIndex !== 'number' || !Number.isInteger(roundIndex) || roundIndex < 0) return context.json({ error: 'Runde fehlt.' }, 400);
+  const gameId = context.req.param('id');
+  const game = await context.env.DB.prepare('SELECT config FROM games WHERE id = ?').bind(gameId).first<{ config: string }>();
+  const current = await context.env.DB.prepare('SELECT question_id FROM game_questions WHERE game_id = ? AND round_index = ?').bind(gameId, roundIndex).first<{ question_id: string }>();
+  if (!game || !current) return context.json({ error: 'Spiel oder Runde nicht gefunden.' }, 404);
+  const config = JSON.parse(game.config) as GameConfig;
+  const row = await context.env.DB.prepare(`
+    SELECT q.*, p.source AS pack_source FROM questions q JOIN packs p ON p.id = q.pack_id
+    WHERE q.status = 'approved'
+      AND q.pack_id IN (SELECT value FROM json_each(?))
+      AND q.id NOT IN (SELECT question_id FROM game_questions WHERE game_id = ?)
+      ${config.allowRepeats ? '' : 'AND q.times_played = 0'}
+    ORDER BY RANDOM() LIMIT 1
+  `).bind(JSON.stringify(config.packIds), gameId).first<QuestionRow>();
+  if (!row) return context.json({ error: 'Keine weitere passende Frage verfügbar.' }, 409);
+  await context.env.DB.batch([
+    context.env.DB.prepare("UPDATE questions SET status = 'draft', updated_at = datetime('now') WHERE id = ?").bind(current.question_id),
+    context.env.DB.prepare('UPDATE game_questions SET question_id = ? WHERE game_id = ? AND round_index = ?').bind(row.id, gameId, roundIndex),
+    context.env.DB.prepare("UPDATE questions SET times_played = times_played + 1, last_played_at = datetime('now') WHERE id = ?").bind(row.id),
+  ]);
+  return context.json((await hydrateQuestions(context.env.DB, [row]))[0]);
+});
+
 app.post('/api/judge', async (context) => {
   const input = await context.req.json<unknown>().catch(() => null);
   if (!isJudgeRequest(input)) return context.json({ error: 'Prüfanfrage unvollständig.' }, 400);

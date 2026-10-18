@@ -219,3 +219,35 @@ describe('game reducer (free-for-all lap rule)', () => {
     expect(gameReducer(replacement, { type: 'UNDO' })).toBe(replacement);
   });
 });
+
+describe('REPLACE_QUESTION', () => {
+  const replacement: Question = { ...question('neu'), text: 'Ersatzfrage?' };
+
+  it('takes back this round\'s points and restarts the round with the new question', () => {
+    // Round 2 (×2): Beat starts. Beat hits Apfel (80), Carla misses.
+    let state = run(playing(), { type: 'ACCEPT', rank: 1 }, { type: 'NEXT' }, { type: 'NEXT' }, { type: 'NEXT' });
+    expect(state.round?.index).toBe(1);
+    const before = [...state.scores];
+    state = run(state, { type: 'ACCEPT', rank: 1 }, { type: 'MISS' });
+    expect(state.scores[1]).toBe(before[1] + 80);
+    state = gameReducer(state, { type: 'REPLACE_QUESTION', question: replacement });
+    expect(state.phase).toBe('roundIntro');
+    expect(state.scores).toEqual(before);
+    expect(state.queue[1].id).toBe('neu');
+    expect(state.round).toMatchObject({ index: 1, multiplier: 2, starter: 1, missStreak: 0, pot: 0, gains: [0, 0, 0] });
+    expect(state.round?.question.text).toBe('Ersatzfrage?');
+    expect(state.round?.slots.every((slot) => slot.revealed === null)).toBe(true);
+    expect(state.turn).toBe(1);
+  });
+
+  it('is undoable and ignored outside roundIntro/playing', () => {
+    const state = run(playing(), { type: 'ACCEPT', rank: 1 });
+    const replaced = gameReducer(state, { type: 'REPLACE_QUESTION', question: replacement });
+    const { history: _a, ...undone } = gameReducer(replaced, { type: 'UNDO' });
+    const { history: _b, ...original } = state;
+    expect(undone).toEqual(original);
+    const ended = gameReducer(state, { type: 'NEXT' });
+    expect(ended.phase).toBe('roundEnd');
+    expect(gameReducer(ended, { type: 'REPLACE_QUESTION', question: replacement })).toBe(ended);
+  });
+});

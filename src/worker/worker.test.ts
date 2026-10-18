@@ -125,6 +125,31 @@ describe('worker routing', () => {
     expect(prepareCalls).toBe(5);
   });
 
+  it('skips a question: back to draft, replacement linked to the round', async () => {
+    const batches: string[][] = [];
+    const db = {
+      prepare: (sql: string) => ({
+        sql,
+        bind: () => ({
+          sql,
+          first: async () => sql.includes('FROM games') ? { config: JSON.stringify(validGame) }
+            : !sql.includes('JOIN packs') ? { question_id: 'bsp-001' }
+            : { id: 'bsp-002', pack_id: 'beispiel', text: 'Ersatz?', survey_size: 100, difficulty: 1, status: 'approved', pack_source: 'manual' },
+          all: async () => ({ results: [{ question_id: 'bsp-002', rank: 1, label: 'Eins', points: 50, aliases: '[]' }] }),
+        }),
+      }),
+      batch: async (statements: { sql: string }[]) => { batches.push(statements.map((statement) => statement.sql)); return []; },
+    };
+    const env = { DB: db } as unknown as Parameters<typeof app.request>[2];
+    const bad = await app.request('/api/games/g1/skip', { method: 'POST', body: JSON.stringify({}) }, env);
+    expect(bad.status).toBe(400);
+    const response = await app.request('/api/games/g1/skip', { method: 'POST', body: JSON.stringify({ roundIndex: 0 }) }, env);
+    expect(response.status).toBe(200);
+    await expect(response.json()).resolves.toMatchObject({ id: 'bsp-002', text: 'Ersatz?', source: 'manual' });
+    expect(batches[0][0]).toContain("status = 'draft'");
+    expect(batches[0][1]).toContain('UPDATE game_questions');
+  });
+
   it('fills question.source from the joined pack source', async () => {
     const sqls: string[] = [];
     const db = {

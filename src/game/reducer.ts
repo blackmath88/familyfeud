@@ -69,7 +69,26 @@ function reduceAction(state: GameState, action: Exclude<GameAction, { type: 'UND
       return miss(state);
     case 'DISCARD':
       return state.pending ? { ...state, pending: null } : state;
+    case 'REPLACE_QUESTION':
+      return replaceQuestion(state, action.question);
   }
+}
+
+// Swap the current round's question: points scored this round are taken back, the round restarts from its intro.
+function replaceQuestion(state: GameState, question: Question): GameState {
+  const round = state.round;
+  if (!round || !['roundIntro', 'playing'].includes(state.phase) || !question.answers.length) return state;
+  const queue = [...state.queue];
+  queue[round.index] = question;
+  return {
+    ...state,
+    phase: 'roundIntro',
+    queue,
+    scores: state.scores.map((score, player) => score - (round.gains[player] ?? 0)),
+    round: createRound(question, round.index, round.multiplier, round.starter, state.config.players.length),
+    turn: round.starter,
+    pending: null,
+  };
 }
 
 function advance(state: GameState): GameState {

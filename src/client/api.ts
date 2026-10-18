@@ -14,6 +14,10 @@ export async function createGame(config: GameConfig, questionIds: string[]): Pro
   return request('/api/games', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ config, questionIds }) });
 }
 
+export async function skipQuestion(gameId: string, roundIndex: number): Promise<Question> {
+  return request(`/api/games/${gameId}/skip`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ roundIndex }) });
+}
+
 export async function persistGame(gameId: string, state: unknown): Promise<void> {
   await request(`/api/games/${gameId}`, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: serializeJson({ state }) });
 }

@@ -90,3 +90,6 @@
   .host-page .quick-actions { grid-template-columns: 1fr 1fr; }
   .host-page .quick-actions button:last-child { grid-column: 1 / -1; }
 }
+
+.skip-question { width: 100%; margin: 0 0 .7rem; font-size: .85rem; padding: .45rem .7rem; color: #e9c48a; background: transparent; border-style: dashed; border-color: #6a5326; }
+.skip-question:hover:not(:disabled) { background: #2a2010; }

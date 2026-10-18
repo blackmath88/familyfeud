@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { Link, Navigate } from 'react-router-dom';
 import { toBoardView } from '../../game/boardView';
 import type { GameSnapshot } from '../../game/types';
-import { createGame, getQuestions, persistGame } from '../api';
+import { createGame, getQuestions, persistGame, skipQuestion } from '../api';
 import { Avatar } from '../avatars';
 import { useGame } from '../state/GameContext';
 import { useHostSync } from '../sync/useHostSync';
@@ -18,6 +18,7 @@ export function Host() {
   const [muted, setMuted] = useState(() => localStorage.getItem('fq:muted') === '1');
   const [notice, setNotice] = useState('');
   const [resetting, setResetting] = useState(false);
+  const [skipping, setSkipping] = useState(false);
   const resettingRef = useRef(false);
   const persistedRef = useRef('');
   const persistQueueRef = useRef<Promise<void>>(Promise.resolve());
@@ -108,6 +109,19 @@ export function Host() {
   const current = playing ? players[state.turn] : null;
   const lap = players.length;
 
+  async function skip() {
+    if (!round || !window.confirm('Frage überspringen? Sie kommt nicht mehr vor, bis sie wieder freigegeben wird. Punkte dieser Runde verfallen.')) return;
+    setSkipping(true);
+    try {
+      dispatch({ type: 'REPLACE_QUESTION', question: await skipQuestion(state.gameId, round.index) });
+      setNotice('');
+    } catch (caught) {
+      setNotice(caught instanceof Error ? caught.message : 'Frage konnte nicht ersetzt werden.');
+    } finally {
+      setSkipping(false);
+    }
+  }
+
   function endRound() {
     if (window.confirm('Runde jetzt beenden? Die übrigen Antworten werden aufgedeckt.')) dispatch({ type: 'NEXT' });
   }
@@ -121,6 +135,7 @@ export function Host() {
       {notice && <p className="notice host-notice">{notice}</p>}
       <div className="host-grid">
         <section className="host-panel mini-board"><div className="panel-title"><span>Frage {view.roundNumber}</span><strong>{view.pot} Pkt.</strong></div><h2>{round.question.text}</h2>
+          <button className="skip-question" onClick={skip} disabled={skipping || !['roundIntro', 'playing'].includes(state.phase)}>{skipping ? 'Neue Frage wird geladen …' : 'Frage überspringen'}</button>
           <ol>{round.slots.map((slot) => <li key={slot.rank} className={slot.revealed ? 'shown' : ''}><span>{slot.rank}.</span><b>{slot.revealed || state.config.hostSeesAnswers ? slot.label : '••••••••'}</b><em>{slot.revealed || state.config.hostSeesAnswers ? slot.points : '--'}</em>{slot.revealed === 'hit' && slot.revealedBy !== undefined && players[slot.revealedBy] && <i className="by" title={players[slot.revealedBy].name}><Avatar id={players[slot.revealedBy].avatar} size={18} /></i>}</li>)}</ol>
         </section>
         <section className="host-panel answer-panel">
