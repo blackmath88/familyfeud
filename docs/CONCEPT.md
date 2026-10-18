@@ -3,7 +3,7 @@
 ## The idea
 
 A survey quiz for the family living room. A question appears ("Nennen Sie etwas, das man vor dem Schlafengehen macht"),
-the board hides the top answers people gave, and two teams try to guess them. It's not about being right,
+the board hides the top answers people gave, and the players take turns guessing them, everyone for themselves. It's not about being right,
 it's about guessing what most people said. That is the fun: arguing about what "die Leute" think.
 
 Played with: one laptop (host), one TV (board), 4–12 people, 30–60 minutes.
@@ -12,13 +12,13 @@ Played with: one laptop (host), one TV (board), 4–12 people, 30–60 minutes.
 
 - **Host**: one person runs `/host`. Can confirm, override, undo. Also plays if they want (no secrets on the host screen
   until an answer is revealed, except in "Spielleiter-Modus", see below).
-- **Teams**: exactly 2 teams in v1. Each team has 1–6 named players. A one-person team is allowed
-  (so 2 people can play head to head).
+- **Players**: 1–10, everyone plays for themselves. Each player has a name and a pixel-art animal avatar.
 - **Board**: `/board` on the TV, fullscreen, no controls.
 
 ## Setup (`/setup`)
 
-1. Team names + player names (add/remove rows).
+1. Players: name + avatar per row (add/remove rows). A new player gets a random free animal; click the
+   avatar to cycle to the next free one.
 2. Number of rounds: 3–10 (default 5).
 3. Multipliers: default `1,1,2,2,3`; last round always ×3. Editable as a simple comma list.
 4. Question packs: checkboxes (e.g. "Alltag", "Essen", "Familie intern"). Questions already played in earlier games
@@ -31,45 +31,32 @@ Played with: one laptop (host), one TV (board), 4–12 people, 30–60 minutes.
 ## Round flow
 
 ```
-roundIntro → faceOff → playing → (steal) → roundEnd → next round | gameOver
+roundIntro → playing → roundEnd → next round | gameOver
 ```
 
 ### roundIntro
 Board shows "RUNDE 2 · ×1" and the question typed out letter by letter. All slots show `--`.
 
-### faceOff
-- One player from each team (rotating each round) answers. Host marks who buzzed first (keys `A` / `B`)
-  or simply lets team A go first.
-- First answer is matched. If it is the **#1 answer**, that team gets control immediately.
-- Otherwise the other face-off player answers too. Higher-ranked hit wins control. Neither hits → next pair.
-  The host can also assign control directly with the visible **Kontrolle A/B** buttons.
-- Face-off hits are revealed and count toward the round pot.
-
-### playing
-- Team with control answers, players in rotation (board shows whose turn it is).
-- Hit → slot reveals (typewriter + ding), points added to the round pot ("SUMME").
-- Miss or duplicate of a revealed answer → strike (big red ✕, buzzer). Duplicates count as strikes
-  (house rule, shown as "SCHON GENANNT").
-- All slots revealed → team wins the pot → `roundEnd`.
-- 3 strikes → `steal`.
-
-### steal
-- Other team gets **one** answer (they may confer; host gives them ~20 s, timer optional).
-- Hit → stealing team wins the whole pot (including the stolen answer). Miss → controlling team wins the pot.
+### playing (lap rule)
+- Players guess in turn order, **one guess each**. The starting player rotates every round.
+- Hit → slot reveals (typewriter + ding); the guesser immediately scores points × round multiplier.
+- Miss, or a duplicate of a revealed answer ("SCHON GENANNT") → no points, the next player's turn.
+- The round ends when all slots are revealed, or after a **full lap without a hit**
+  (consecutive misses = number of players). The host can also end the round with "Runde beenden".
 
 ### roundEnd
-- Pot × multiplier goes to the winning team. Score animation on the lime bar.
+- The board shows who scored the most this round.
 - Remaining hidden answers are revealed one after another (dimmed, no points). Families love this part.
 - Host presses `N` for the next round.
 
 ### gameOver
-- Board shows the final score and the winning team in the big pixel lettering. Host can "Neues Spiel (gleiche Teams)".
+- Board shows the final standings and the winner(s) with their avatars. Host can "Neues Spiel (gleiche Spieler)".
 
 ## Scoring
 
 - Each answer's points = number of surveyed people who gave it (out of the survey size, typically 100).
 - Board shows up to 8 slots; questions have 4–8 answers. Answers beyond slot 8 are dropped on import.
-- Round score = sum of revealed points × round multiplier. No points for answers revealed at `roundEnd`.
+- A player's round score = sum of the answers they found × round multiplier. No points for answers revealed at `roundEnd`.
 
 ## Answering
 
@@ -81,10 +68,10 @@ Three ways, all equivalent:
 Each guess goes through the matcher (see ARCHITECTURE). Result:
 - **sure hit** → reveal automatically.
 - **unsure** → host sees "Meinst du **HÄNDE**? (J/N)". Mistral may already have been asked; its suggestion is shown.
-- **miss** → host sees "Kein Treffer — Strike? (X) / Nochmal (R)". Host confirms the strike so a bad
-  transcription never costs a strike automatically.
+- **miss** → host sees "Kein Treffer — Weiter (X) / Nochmal (R)". Host confirms so a bad
+  transcription never costs a turn automatically.
 
-Host can always reveal a slot directly with `1`–`8`, add a strike with `X`, and undo with `Z`.
+Host can always reveal a slot directly with `1`–`8` (for the current player), pass the turn with `X`, and undo with `Z`.
 
 ## Keyboard (host)
 
@@ -92,13 +79,12 @@ Host can always reveal a slot directly with `1`–`8`, add a strike with `X`, an
 |---|---|
 | Space (hold) | push-to-talk |
 | Enter | submit typed guess |
-| `1`–`8` | reveal slot manually (counts as hit for active team) |
-| `X` | strike |
+| `1`–`8` | reveal slot manually (counts as hit for the current player) |
+| `X` | miss / pass, next player |
 | `J` / `N` | confirm / reject "Meinst du …?" |
 | `R` | discard guess, listen again |
-| `A` / `B` | select which team answers first in the face-off |
 | `Z` | undo last action |
-| `N` | next phase / next round |
+| `N` | next phase / next round (not during play; use "Runde beenden") |
 | `M` | mute/unmute mic |
 | `Esc` | cancel current input |
 
@@ -118,6 +104,6 @@ and the counts become the points. Board line then reads "Wir haben 14 Verwandte 
 
 - Fast-Money final round ("Doppelt oder nichts")
 - Physical buzzers / phone buzzers
-- More than 2 teams
+- Team mode
 - Voxtral (Mistral speech-to-text) instead of browser speech recognition
 - Public hosting for other families
