@@ -26,3 +26,14 @@ Short log. Newest at the bottom. Format: decision — why.
 14. **UI German (Swiss spelling, "ss"), code/docs English.**
 
 15. **Visual direction v2: CRT centre, playful studio surround** — preserve the original amber/VT323/dotted-line screen and lime total; add a gold bulb marquee, blue/violet set, warm/cool lights, reflective floor, team podiums and face-off pillars. Use the US set reference for atmosphere, never its logo or oval silhouette. The redirect affects Lane B and VISUAL_SPEC only; the shared types and host visual design are unchanged. All effects must support reduced motion. This user-selected direction supersedes the grey outer frame / black stage, not the CRT.
+
+## Changed after first deploy (2026-10-18)
+
+16. **Free-for-all instead of two teams** — the family wants everyone to play for themselves. Replaces decision 13.
+    `types.ts`: `GameConfig.teams` → `players` (1–10, each with an animal avatar); face-off and steal removed.
+    Lap rule: players guess in turn, one guess each; a hit scores points × multiplier for the guesser; a miss passes;
+    the round ends when the board is cleared or after a full lap without a hit. Starting player rotates per round.
+17. **Monochrome amber board** — the lime/yellow screen clashed with the gold marquee and violet stage; one amber
+    phosphor tint, larger and less blurred text for readability. Team podiums → player podiums with avatars.
+18. **Pixel-art animal avatars, own artwork** — 16×16 single-colour SVGs drawn in code (no image assets, no
+    copyrighted creatures); random on add, click to cycle.

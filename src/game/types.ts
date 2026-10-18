@@ -38,16 +38,14 @@ export interface PackFile {
 
 // ───────────────────────── Config ─────────────────────────
 
-export type TeamId = 0 | 1;
-
-export interface TeamConfig {
-  name: string; // e.g. "Müllers"
-  players: string[]; // 1..6 names
+export interface PlayerConfig {
+  name: string; // e.g. "Anna"
+  avatar: string; // animal id from src/client/avatars (e.g. "fuchs")
 }
 
 export interface GameConfig {
   title: string; // default "FAMILIEN-QUIZ"
-  teams: [TeamConfig, TeamConfig];
+  players: PlayerConfig[]; // 1..10, everyone plays for themselves; array index = player id
   rounds: number; // 3..10
   multipliers: number[]; // per round; missing entries → last value; last round forced ×3
   packIds: string[];
@@ -97,26 +95,17 @@ export interface JudgeResponse {
 }
 
 // ───────────────────────── Game state ─────────────────────────
+// Free-for-all "lap rule": players guess in turn, one guess each. A hit scores points × multiplier for the
+// guesser immediately. A miss passes to the next player. The round ends when every slot is revealed, or when
+// missStreak reaches the number of players (a full lap without a hit). The starting player rotates per round.
 
-export type Phase =
-  | 'setup'
-  | 'roundIntro'
-  | 'faceOff'
-  | 'playing'
-  | 'steal'
-  | 'roundEnd'
-  | 'gameOver';
+export type Phase = 'setup' | 'roundIntro' | 'playing' | 'roundEnd' | 'gameOver';
 
 export type SlotReveal = null | 'hit' | 'end'; // 'end' = shown after the round, no points
 
 export interface Slot extends Answer {
   revealed: SlotReveal;
-  revealedBy?: TeamId;
-}
-
-export interface FaceOff {
-  turn: TeamId; // whose face-off player answers now
-  results: [number | null | undefined, number | null | undefined]; // undefined = not answered, null = miss, n = rank hit
+  revealedBy?: number; // player index
 }
 
 export interface RoundState {
@@ -124,27 +113,25 @@ export interface RoundState {
   question: Question;
   multiplier: number;
   slots: Slot[];
-  strikes: number; // 0..3 (playing phase only)
-  pot: number; // sum of points revealed as 'hit'
-  control: TeamId | null;
-  faceOff: FaceOff;
-  winner: TeamId | null;
+  starter: number; // player index who guessed first this round (= index % players)
+  missStreak: number; // consecutive misses since the last hit; round ends at players.length
+  pot: number; // sum of raw points revealed as 'hit' (before multiplier)
+  gains: number[]; // points (× multiplier) each player scored this round, index = player
 }
 
 export interface PendingGuess {
   text: string; // raw transcript or typed text
-  team: TeamId;
+  player: number;
   match: MatchResult;
   judge?: JudgeResponse; // filled by JUDGE_RESULT
 }
 
 export type BoardEvent =
-  | { seq: number; type: 'reveal'; rank: number }
-  | { seq: number; type: 'strike'; count: number }
-  | { seq: number; type: 'duplicate' }
-  | { seq: number; type: 'steal'; team: TeamId }
-  | { seq: number; type: 'roundWin'; team: TeamId; points: number }
-  | { seq: number; type: 'gameOver'; winner: TeamId | null };
+  | { seq: number; type: 'reveal'; rank: number; player: number; points: number } // points incl. multiplier
+  | { seq: number; type: 'miss'; player: number; streak: number }
+  | { seq: number; type: 'duplicate'; player: number }
+  | { seq: number; type: 'roundEnd'; leaders: number[] } // players with the highest gain this round ([] if nobody scored)
+  | { seq: number; type: 'gameOver'; winners: number[] }; // highest total score, several on a tie
 
 export interface GameSnapshot {
   gameId: string;
@@ -152,9 +139,8 @@ export interface GameSnapshot {
   phase: Phase;
   queue: Question[]; // questions for all rounds, index = round index
   round: RoundState | null;
-  scores: [number, number];
-  turn: [number, number]; // next player index per team (playing/steal)
-  faceOffTurn: [number, number]; // next face-off player index per team
+  scores: number[]; // total per player, index = player
+  turn: number; // player index whose guess is next (playing phase)
   pending: PendingGuess | null;
   lastEvent: BoardEvent | null;
 }
@@ -169,14 +155,12 @@ export interface GameState extends GameSnapshot {
 
 export type GameAction =
   | { type: 'START_GAME'; gameId: string; config: GameConfig; queue: Question[] }
-  | { type: 'NEXT' } // roundIntro→faceOff, roundEnd→roundIntro|gameOver
-  | { type: 'GUESS'; text: string } // team = active team derived from phase; sure non-duplicate hit auto-accepts
+  | { type: 'NEXT' } // roundIntro→playing, playing→roundEnd (host ends round early), roundEnd→roundIntro|gameOver
+  | { type: 'GUESS'; text: string } // player = state.turn; sure non-duplicate hit auto-accepts
   | { type: 'JUDGE_RESULT'; judge: JudgeResponse }
   | { type: 'ACCEPT'; rank: number } // confirm pending as hit on rank (J, or manual 1–8 without pending)
-  | { type: 'STRIKE' } // confirm miss/duplicate (X); in faceOff records a miss, no strike count
-  | { type: 'DISCARD' } // drop pending, listen again (R / Esc)
-  | { type: 'SET_CONTROL'; team: TeamId } // faceOff: A/B → give control, go to playing
-  | { type: 'SET_FACEOFF_TURN'; team: TeamId } // who buzzed first
+  | { type: 'MISS' } // confirm miss/duplicate, or player passes (X); next player's turn
+  | { type: 'DISCARD' } // drop pending, same player tries again (R / Esc)
   | { type: 'UNDO' };
 
 // ───────────────────────── Board view (sent to /board) ─────────────────────────
@@ -187,6 +171,15 @@ export interface BoardSlot {
   state: 'hidden' | 'hit' | 'end';
   label?: string; // UPPERCASE, only when not hidden
   points?: number; // only when not hidden
+  by?: number; // player index who found it ('hit' only)
+}
+
+export interface BoardPlayer {
+  name: string;
+  avatar: string;
+  score: number; // game total
+  roundGain: number; // scored this round (× multiplier)
+  rank: number; // 1-based standing by score, ties share a rank
 }
 
 export interface BoardView {
@@ -198,12 +191,12 @@ export interface BoardView {
   question: string | null; // UPPERCASE
   surveySize: number;
   slots: BoardSlot[];
-  strikes: number;
   pot: number;
-  teams: { name: string; score: number; hasControl: boolean }[];
-  activeTeam: TeamId | null;
-  currentPlayer: string | null;
-  winner: TeamId | null;
+  players: BoardPlayer[];
+  currentPlayer: number | null; // index whose turn it is (playing only)
+  missStreak: number;
+  lapLength: number; // = players.length; round ends when missStreak reaches it
+  winners: number[]; // roundEnd: round leaders; gameOver: game winners; otherwise []
   lastEvent: BoardEvent | null;
   mic: 'off' | 'listening' | 'capturing'; // from the voice hook, not game state
   transcript: string | null; // live text of the current guess
