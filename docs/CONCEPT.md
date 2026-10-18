@@ -67,7 +67,7 @@ Three ways, all equivalent:
 
 Each guess goes through the matcher (see ARCHITECTURE). Result:
 - **sure hit** → reveal automatically.
-- **unsure** → host sees "Meinst du **HÄNDE**? (J/N)". Mistral may already have been asked; its suggestion is shown.
+- **unsure** → host sees "Meinst du **HÄNDE**? (J/N)". J = hit; N = wrong answer, next player; R = same player again. Mistral may already have been asked; its suggestion is shown.
 - **miss** → host sees "Kein Treffer — Weiter (X) / Nochmal (R)". Host confirms so a bad
   transcription never costs a turn automatically.
 

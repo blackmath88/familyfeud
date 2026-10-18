@@ -50,7 +50,7 @@ export function Host() {
       else if (playing && key === 'j' && state.pending?.match.rank) dispatch({ type: 'ACCEPT', rank: state.pending.match.rank });
       else if (playing && (key === 'r' || event.key === 'Escape')) dispatch({ type: 'DISCARD' });
       else if (key === 'n') {
-        if (playing) { if (state.pending?.match.kind === 'unsure') dispatch({ type: 'DISCARD' }); }
+        if (playing) { if (state.pending?.match.kind === 'unsure') dispatch({ type: 'MISS' }); } // «Meinst du …?» nein = wrong answer
         else dispatch({ type: 'NEXT' }); // never NEXT while playing: too easy to hit by accident
       }
       else if (key === 'z') dispatch({ type: 'UNDO' });
@@ -142,7 +142,7 @@ export function Host() {
           <Link className="text-link" to="/setup">Zur Einrichtung</Link>
         </section>
       </div>
-      <details className="cheatsheet"><summary>Tastatur</summary><div><kbd>Enter</kbd> Antwort prüfen · <kbd>1–8</kbd> Antwort aufdecken · <kbd>X</kbd> Fehlversuch / Passen · <kbd>J</kbd>/<kbd>N</kbd> «Meinst du …?» ja/nein · <kbd>R</kbd>/<kbd>Esc</kbd> nochmal · <kbd>Z</kbd> zurück · <kbd>N</kbd> weiter (nur vor/nach der Runde) · <kbd>M</kbd> Ton</div></details>
+      <details className="cheatsheet"><summary>Tastatur</summary><div><kbd>Enter</kbd> Antwort prüfen · <kbd>1–8</kbd> Antwort aufdecken · <kbd>X</kbd> Fehlversuch / Passen · <kbd>J</kbd>/<kbd>N</kbd> «Meinst du …?» ja / nein (= Fehlversuch) · <kbd>R</kbd>/<kbd>Esc</kbd> nochmal · <kbd>Z</kbd> zurück · <kbd>N</kbd> weiter (nur vor/nach der Runde) · <kbd>M</kbd> Ton</div></details>
     </main>
   );
 }
@@ -151,6 +151,6 @@ function Decision({ state, onAccept, onMiss, onDiscard }: { state: ReturnType<ty
   const pending = state.pending!;
   const label = pending.match.rank ? state.round?.slots.find((slot) => slot.rank === pending.match.rank)?.label : null;
   if (pending.match.kind === 'duplicate') return <div className="decision duplicate"><span>Schon genannt</span><strong>{label}</strong><div><button onClick={onMiss}>Weiter (X)</button><button onClick={onDiscard}>Nochmal (R)</button></div></div>;
-  if (pending.match.kind === 'unsure') return <div className="decision unsure"><span>Meinst du …</span><strong>{label}?</strong><div><button onClick={onAccept}>J · Ja</button><button onClick={onDiscard}>N · Nein</button></div></div>;
+  if (pending.match.kind === 'unsure') return <div className="decision unsure"><span>Meinst du …</span><strong>{label}?</strong><div><button onClick={onAccept}>J · Ja</button><button onClick={onMiss}>N · Nein, weiter</button><button onClick={onDiscard}>Nochmal (R)</button></div></div>;
   return <div className="decision miss"><span>Kein Treffer</span><strong>«{pending.text}»</strong><div><button onClick={onMiss}>Kein Treffer — Weiter (X)</button><button onClick={onDiscard}>Nochmal (R)</button></div></div>;
 }
