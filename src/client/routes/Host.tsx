@@ -3,12 +3,13 @@ import { Link, Navigate } from 'react-router-dom';
 import { toBoardView } from '../../game/boardView';
 import type { GameSnapshot } from '../../game/types';
 import { createGame, getQuestions, persistGame } from '../api';
+import { Avatar } from '../avatars';
 import { useGame } from '../state/GameContext';
 import { useHostSync } from '../sync/useHostSync';
+import '../setup-host.css';
 
 const phaseNames = {
-  setup: 'Setup', roundIntro: 'Rundenstart', faceOff: 'Duell', playing: 'Spiel',
-  steal: 'Klauen', roundEnd: 'Rundenende', gameOver: 'Finale',
+  setup: 'Setup', roundIntro: 'Rundenstart', playing: 'Spiel', roundEnd: 'Rundenende', gameOver: 'Finale',
 };
 
 export function Host() {
@@ -42,15 +43,18 @@ export function Host() {
       if (event.repeat) return;
       const typing = event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement;
       if (typing && !['Escape'].includes(event.key)) return;
-      if (/^[1-8]$/.test(event.key)) dispatch({ type: 'ACCEPT', rank: Number(event.key) });
-      else if (event.key.toLowerCase() === 'x') dispatch({ type: 'STRIKE' });
-      else if (event.key.toLowerCase() === 'j' && state.pending?.match.rank) dispatch({ type: 'ACCEPT', rank: state.pending.match.rank });
-      else if (event.key.toLowerCase() === 'n') dispatch(state.pending ? { type: 'DISCARD' } : { type: 'NEXT' });
-      else if (event.key.toLowerCase() === 'r' || event.key === 'Escape') dispatch({ type: 'DISCARD' });
-      else if (event.key.toLowerCase() === 'a' && state.phase === 'faceOff') dispatch({ type: 'SET_FACEOFF_TURN', team: 0 });
-      else if (event.key.toLowerCase() === 'b' && state.phase === 'faceOff') dispatch({ type: 'SET_FACEOFF_TURN', team: 1 });
-      else if (event.key.toLowerCase() === 'z') dispatch({ type: 'UNDO' });
-      else if (event.key.toLowerCase() === 'm') toggleMuted();
+      const key = event.key.toLowerCase();
+      const playing = state.phase === 'playing';
+      if (playing && /^[1-8]$/.test(event.key)) dispatch({ type: 'ACCEPT', rank: Number(event.key) });
+      else if (playing && key === 'x') dispatch({ type: 'MISS' });
+      else if (playing && key === 'j' && state.pending?.match.rank) dispatch({ type: 'ACCEPT', rank: state.pending.match.rank });
+      else if (playing && (key === 'r' || event.key === 'Escape')) dispatch({ type: 'DISCARD' });
+      else if (key === 'n') {
+        if (playing) { if (state.pending?.match.kind === 'unsure') dispatch({ type: 'DISCARD' }); }
+        else dispatch({ type: 'NEXT' }); // never NEXT while playing: too easy to hit by accident
+      }
+      else if (key === 'z') dispatch({ type: 'UNDO' });
+      else if (key === 'm') toggleMuted();
     };
     window.addEventListener('keydown', handleKey);
     return () => window.removeEventListener('keydown', handleKey);
@@ -97,10 +101,17 @@ export function Host() {
     }
   }
 
-  const active = view.activeTeam;
-  const canAnswer = ['faceOff', 'playing', 'steal'].includes(state.phase);
-  const canAdvance = ['roundIntro', 'roundEnd'].includes(state.phase);
-  const canSelectFaceOffStarter = state.phase === 'faceOff' && !state.pending && state.round.faceOff.results.every((result) => result === undefined);
+  const players = state.config.players;
+  const round = state.round;
+  const playing = state.phase === 'playing';
+  const canAdvance = ['roundIntro', 'roundEnd', 'gameOver'].includes(state.phase);
+  const current = playing ? players[state.turn] : null;
+  const lap = players.length;
+
+  function endRound() {
+    if (window.confirm('Runde jetzt beenden? Die übrigen Antworten werden aufgedeckt.')) dispatch({ type: 'NEXT' });
+  }
+
   return (
     <main className="host-page">
       <header className="host-header">
@@ -109,31 +120,37 @@ export function Host() {
       </header>
       {notice && <p className="notice host-notice">{notice}</p>}
       <div className="host-grid">
-        <section className="host-panel mini-board"><div className="panel-title"><span>Frage {view.roundNumber}</span><strong>{view.pot} Pkt.</strong></div><h2>{state.round.question.text}</h2>
-          <ol>{state.round.slots.map((slot) => <li key={slot.rank} className={slot.revealed ? 'shown' : ''}><span>{slot.rank}.</span><b>{slot.revealed || state.config.hostSeesAnswers ? slot.label : '••••••••'}</b><em>{slot.revealed || state.config.hostSeesAnswers ? slot.points : '--'}</em></li>)}</ol>
-          <div className="strike-row" aria-label={`${view.strikes} Fehler`}>{[0, 1, 2].map((index) => <span key={index} className={index < view.strikes ? 'on' : ''}>✕</span>)}</div>
+        <section className="host-panel mini-board"><div className="panel-title"><span>Frage {view.roundNumber}</span><strong>{view.pot} Pkt.</strong></div><h2>{round.question.text}</h2>
+          <ol>{round.slots.map((slot) => <li key={slot.rank} className={slot.revealed ? 'shown' : ''}><span>{slot.rank}.</span><b>{slot.revealed || state.config.hostSeesAnswers ? slot.label : '••••••••'}</b><em>{slot.revealed || state.config.hostSeesAnswers ? slot.points : '--'}</em>{slot.revealed === 'hit' && slot.revealedBy !== undefined && players[slot.revealedBy] && <i className="by" title={players[slot.revealedBy].name}><Avatar id={players[slot.revealedBy].avatar} size={18} /></i>}</li>)}</ol>
         </section>
         <section className="host-panel answer-panel">
-          <span className="eyebrow">ANTWORT EINGEBEN</span>
-          <form onSubmit={submit}><input autoFocus value={guess} onChange={(event) => setGuess(event.target.value)} placeholder="Antwort tippen …" disabled={!canAnswer || !!state.pending} /><button className="primary" disabled={!canAnswer || !!state.pending || !guess.trim()}>Prüfen ↵</button></form>
-          {state.pending ? <Decision state={state} onAccept={() => state.pending?.match.rank && dispatch({ type: 'ACCEPT', rank: state.pending.match.rank })} onStrike={() => dispatch({ type: 'STRIKE' })} onDiscard={() => dispatch({ type: 'DISCARD' })} /> : <div className="decision quiet"><strong>{state.phase === 'roundIntro' ? 'Bereit für die Runde?' : state.phase === 'roundEnd' ? 'Punkte vergeben!' : state.phase === 'gameOver' ? 'Das war das Familien-Quiz!' : 'Wir hören zu.'}</strong><span>{state.phase === 'faceOff' ? 'Wer ist schneller?' : active !== null ? `${state.config.teams[active].name} ist dran.` : 'Mit N fortfahren.'}</span></div>}
-          <div className="quick-actions"><button disabled={!canAnswer} onClick={() => dispatch({ type: 'STRIKE' })}>✕ Fehler</button><button disabled={!canAdvance} onClick={() => dispatch({ type: 'NEXT' })}>Weiter N</button></div>
+          <div className={`turn-card ${playing ? 'live' : ''}`}>
+            {current ? <><Avatar id={current.avatar} size={64} className="turn-avatar" /><div><span className="eyebrow">AM ZUG</span><strong>{current.name} ist dran</strong></div></>
+              : <div><span className="eyebrow">{phaseNames[state.phase].toUpperCase()}</span><strong>{state.phase === 'roundIntro' ? 'Bereit für die Runde?' : state.phase === 'roundEnd' ? 'Runde vorbei!' : 'Das war das Familien-Quiz!'}</strong>{view.winners.length > 0 && <span className="winners">{view.winners.map((index) => players[index]?.name).join(' & ')}{state.phase === 'gameOver' ? ' gewinnt!' : ' führt die Runde an.'}</span>}</div>}
+          </div>
+          <div className="streak" aria-label="Fehlversuche in Folge"><span>Fehlversuche in Folge: <b>{round.missStreak} / {lap}</b></span><div className="pips">{Array.from({ length: lap }, (_, index) => <i key={index} className={index < round.missStreak ? 'on' : ''} />)}</div></div>
+          <form onSubmit={submit}><input autoFocus value={guess} onChange={(event) => setGuess(event.target.value)} placeholder="Antwort tippen …" aria-label="Antwort" disabled={!playing || !!state.pending} /><button className="primary" disabled={!playing || !!state.pending || !guess.trim()}>Prüfen ↵</button></form>
+          {state.pending && <Decision state={state} onAccept={() => state.pending?.match.rank && dispatch({ type: 'ACCEPT', rank: state.pending.match.rank })} onMiss={() => dispatch({ type: 'MISS' })} onDiscard={() => dispatch({ type: 'DISCARD' })} />}
+          <div className="quick-actions"><button disabled={!playing} onClick={() => dispatch({ type: 'MISS' })}>Passen X</button><button disabled={!playing} onClick={endRound}>Runde beenden</button><button disabled={!canAdvance} onClick={() => dispatch({ type: 'NEXT' })}>Weiter N</button></div>
         </section>
         <section className="host-panel teams-panel">
-          {state.config.teams.map((team, index) => <article className={`host-team team-${index} ${view.activeTeam === index ? 'active' : ''}`} key={`${team.name}-${index}`}><div><span>TEAM {index === 0 ? 'A' : 'B'}</span><strong>{team.name}</strong></div><b>{state.scores[index]}</b><p>{team.players.map((player, playerIndex) => <span className={view.activeTeam === index && playerIndex === (state.phase === 'faceOff' ? state.faceOffTurn[index] : state.turn[index]) ? 'current' : ''} key={`${player}-${playerIndex}`}>{player}</span>)}</p><div className="faceoff-actions"><button onClick={() => dispatch({ type: 'SET_FACEOFF_TURN', team: index as 0 | 1 })} disabled={!canSelectFaceOffStarter}>Beginnt {index === 0 ? 'A' : 'B'}</button><button onClick={() => dispatch({ type: 'SET_CONTROL', team: index as 0 | 1 })} disabled={state.phase !== 'faceOff'}>Kontrolle {index === 0 ? 'A' : 'B'}</button></div></article>)}
-          {state.phase === 'gameOver' && <button className="primary reset-button" onClick={reset} disabled={resetting}>{resetting ? 'Neue Fragen werden vorbereitet …' : 'Neues Spiel · gleiche Teams'}</button>}
+          <h3 className="panel-heading">Punktestand</h3>
+          <ol className="scoreboard">
+            {players.map((player, index) => <li key={`${player.name}-${index}`} className={playing && state.turn === index ? 'current' : ''}><Avatar id={player.avatar} size={36} /><span className="name">{player.name}</span>{(round.gains[index] ?? 0) > 0 && <em className="gain">+{round.gains[index]}</em>}<b>{state.scores[index]}</b></li>)}
+          </ol>
+          {state.phase === 'gameOver' && <button className="primary reset-button" onClick={reset} disabled={resetting}>{resetting ? 'Neue Fragen werden vorbereitet …' : 'Neues Spiel (gleiche Spieler)'}</button>}
           <Link className="text-link" to="/setup">Zur Einrichtung</Link>
         </section>
       </div>
-      <details className="cheatsheet"><summary>Tastatur</summary><div><kbd>Enter</kbd> Antwort · <kbd>1–8</kbd> aufdecken · <kbd>X</kbd> Fehler · <kbd>J/N</kbd> bestätigen/verwerfen · <kbd>R</kbd> nochmals · <kbd>A/B</kbd> Duellstart · <kbd>Z</kbd> zurück · <kbd>N</kbd> weiter · <kbd>M</kbd> Ton</div></details>
+      <details className="cheatsheet"><summary>Tastatur</summary><div><kbd>Enter</kbd> Antwort prüfen · <kbd>1–8</kbd> Antwort aufdecken · <kbd>X</kbd> Fehlversuch / Passen · <kbd>J</kbd>/<kbd>N</kbd> «Meinst du …?» ja/nein · <kbd>R</kbd>/<kbd>Esc</kbd> nochmal · <kbd>Z</kbd> zurück · <kbd>N</kbd> weiter (nur vor/nach der Runde) · <kbd>M</kbd> Ton</div></details>
     </main>
   );
 }
 
-function Decision({ state, onAccept, onStrike, onDiscard }: { state: ReturnType<typeof useGame>['state']; onAccept: () => void; onStrike: () => void; onDiscard: () => void }) {
+function Decision({ state, onAccept, onMiss, onDiscard }: { state: ReturnType<typeof useGame>['state']; onAccept: () => void; onMiss: () => void; onDiscard: () => void }) {
   const pending = state.pending!;
   const label = pending.match.rank ? state.round?.slots.find((slot) => slot.rank === pending.match.rank)?.label : null;
-  if (pending.match.kind === 'duplicate') return <div className="decision duplicate"><span>SCHON GENANNT</span><strong>{label}</strong><div><button onClick={onStrike}>X · Fehler</button><button onClick={onDiscard}>R · Nochmal</button></div></div>;
-  if (pending.match.kind === 'unsure') return <div className="decision unsure"><span>Meinst du</span><strong>{label}?</strong><div><button onClick={onAccept}>J · Ja</button><button onClick={onDiscard}>N · Nein</button></div></div>;
-  return <div className="decision miss"><span>Kein Treffer</span><strong>«{pending.text}»</strong><div><button onClick={onStrike}>X · Fehler</button><button onClick={onDiscard}>R · Nochmal</button></div></div>;
+  if (pending.match.kind === 'duplicate') return <div className="decision duplicate"><span>Schon genannt</span><strong>{label}</strong><div><button onClick={onMiss}>Weiter (X)</button><button onClick={onDiscard}>Nochmal (R)</button></div></div>;
+  if (pending.match.kind === 'unsure') return <div className="decision unsure"><span>Meinst du …</span><strong>{label}?</strong><div><button onClick={onAccept}>J · Ja</button><button onClick={onDiscard}>N · Nein</button></div></div>;
+  return <div className="decision miss"><span>Kein Treffer</span><strong>«{pending.text}»</strong><div><button onClick={onMiss}>Kein Treffer — Weiter (X)</button><button onClick={onDiscard}>Nochmal (R)</button></div></div>;
 }

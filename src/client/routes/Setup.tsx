@@ -1,17 +1,26 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
 import type { GameConfig, Pack } from '../../game/types';
 import { createGame, getPacks, getQuestions } from '../api';
+import { Avatar, AVATARS, nextAvatar, pickAvatar } from '../avatars';
 import { useGame } from '../state/GameContext';
+import '../setup-host.css';
+
+const MAX_PLAYERS = 10;
+const MAX_NAME = 24;
+
+interface PlayerRow { key: number; name: string; avatar: string }
 
 export function Setup() {
   const navigate = useNavigate();
   const { dispatch } = useGame();
   const [packs, setPacks] = useState<Pack[]>([]);
-  const [teamA, setTeamA] = useState('Familie Orange');
-  const [teamB, setTeamB] = useState('Familie Blau');
-  const [playersA, setPlayersA] = useState('Anna, Alex');
-  const [playersB, setPlayersB] = useState('Beat, Bea');
+  const keyRef = useRef(2);
+  const [players, setPlayers] = useState<PlayerRow[]>(() => {
+    const first = pickAvatar([]);
+    return [{ key: 0, name: 'Anna', avatar: first }, { key: 1, name: 'Beat', avatar: pickAvatar([first]) }];
+  });
+  const focusLast = useRef(false);
   const [rounds, setRounds] = useState(3);
   const [multipliers, setMultipliers] = useState('1,1,3');
   const [allowRepeats, setAllowRepeats] = useState(false);
@@ -27,15 +36,47 @@ export function Setup() {
     }).catch(() => setError('Lokale Datenbank noch nicht bereit. Bitte Migration und Seed ausführen.'));
   }, []);
 
+  useEffect(() => {
+    if (!focusLast.current) return;
+    focusLast.current = false;
+    const inputs = document.querySelectorAll<HTMLInputElement>('[data-player-input]');
+    inputs[inputs.length - 1]?.focus();
+  }, [players.length]);
+
+  function updatePlayer(key: number, patch: Partial<PlayerRow>) {
+    setPlayers((current) => current.map((player) => player.key === key ? { ...player, ...patch } : player));
+  }
+
+  function addPlayer() {
+    if (players.length >= MAX_PLAYERS) return;
+    focusLast.current = true;
+    setPlayers((current) => [...current, { key: keyRef.current++, name: '', avatar: pickAvatar(current.map((player) => player.avatar)) }]);
+  }
+
+  function focusInput(index: number) {
+    document.querySelectorAll<HTMLInputElement>('[data-player-input]')[index]?.focus();
+  }
+
   async function submit(event: FormEvent) {
     event.preventDefault();
     setError('');
-    const listA = splitPlayers(playersA);
-    const listB = splitPlayers(playersB);
+    const names = players.map((player) => player.name.trim());
     const multiplierTokens = multipliers.split(',').map((value) => value.trim());
     const multiplierList = multiplierTokens.map(Number);
-    if (!teamA.trim() || !teamB.trim() || !listA.length || !listB.length || !selectedPacks.length) {
-      setError('Bitte zwei Teams, Spielerinnen und Spieler sowie ein Paket angeben.');
+    if (!names.length || names.some((name) => !name)) {
+      setError(names.length ? 'Bitte jeden Namen ausfüllen oder die leere Zeile entfernen.' : 'Bitte mindestens eine Spielerin oder einen Spieler eintragen.');
+      return;
+    }
+    if (names.some((name) => name.length > MAX_NAME)) {
+      setError(`Namen dürfen höchstens ${MAX_NAME} Zeichen lang sein.`);
+      return;
+    }
+    if (new Set(names.map((name) => name.toLowerCase())).size !== names.length) {
+      setError('Jeder Name darf nur einmal vorkommen.');
+      return;
+    }
+    if (!selectedPacks.length) {
+      setError('Bitte mindestens ein Fragepaket wählen.');
       return;
     }
     if (!Number.isInteger(rounds) || rounds < 3 || rounds > 10) {
@@ -49,7 +90,7 @@ export function Setup() {
     setBusy(true);
     try {
       const config: GameConfig = {
-        title: 'FAMILIEN-QUIZ', teams: [{ name: teamA.trim(), players: listA }, { name: teamB.trim(), players: listB }],
+        title: 'FAMILIEN-QUIZ', players: players.map((player, index) => ({ name: names[index], avatar: player.avatar })),
         rounds, multipliers: multiplierList, packIds: selectedPacks,
         allowRepeats, hostSeesAnswers, voice: { enabled: false, lang: 'de-DE', wakeWord: 'antwort' },
         llm: { enabled: false, autoAcceptAt: null },
@@ -70,12 +111,19 @@ export function Setup() {
     <main className="app-shell setup-page">
       <header className="app-header"><div><span className="eyebrow">WOHNZIMMER · QUIZ</span><h1>Familien-Quiz</h1></div><a href="/board?demo=1">Board-Demo</a></header>
       <form className="setup-card" onSubmit={submit}>
-        <section><h2>Wer spielt?</h2><div className="form-grid">
-          <label>Team Orange<input value={teamA} onChange={(event) => setTeamA(event.target.value)} /></label>
-          <label>Team Blau<input value={teamB} onChange={(event) => setTeamB(event.target.value)} /></label>
-          <label>Spieler (Komma getrennt)<input value={playersA} onChange={(event) => setPlayersA(event.target.value)} /></label>
-          <label>Spieler (Komma getrennt)<input value={playersB} onChange={(event) => setPlayersB(event.target.value)} /></label>
-        </div></section>
+        <section><h2>Wer spielt?</h2>
+          <p className="hint">Alle spielen für sich selbst. Reihenfolge = Reihenfolge am Brett. Ein Klick aufs Tier wechselt es.</p>
+          <ul className="player-list">
+            {players.map((player, index) => (
+              <li className="player-row" key={player.key}>
+                <button type="button" className="avatar-pick" aria-label={`Tier wechseln (${AVATARS.find((a) => a.id === player.avatar)?.name})`} title="Tier wechseln" onClick={() => updatePlayer(player.key, { avatar: nextAvatar(player.avatar, players.map((other) => other.avatar)) })}><Avatar id={player.avatar} size={48} /></button>
+                <input aria-label={`Name Spieler ${index + 1}`} value={player.name} maxLength={MAX_NAME + 8} placeholder="Name" data-player-input onChange={(event) => updatePlayer(player.key, { name: event.target.value })} onKeyDown={(event) => { if (event.key === 'Enter') { event.preventDefault(); if (index === players.length - 1) addPlayer(); else focusInput(index + 1); } }} />
+                <button type="button" className="remove-player" aria-label={`${player.name || 'Spieler'} entfernen`} title="Entfernen" disabled={players.length <= 1} onClick={() => setPlayers((current) => current.filter((other) => other.key !== player.key))}>✕</button>
+              </li>
+            ))}
+          </ul>
+          <button type="button" className="add-player" disabled={players.length >= MAX_PLAYERS} onClick={addPlayer}>+ Spieler hinzufügen <small>{players.length}/{MAX_PLAYERS}</small></button>
+        </section>
         <section><h2>Spiel</h2><div className="form-grid">
           <label>Runden<input required type="number" min="3" max="10" value={rounds} onChange={(event) => setRounds(Number(event.target.value))} /></label>
           <label>Multiplikatoren<input value={multipliers} onChange={(event) => setMultipliers(event.target.value)} /></label>
@@ -90,8 +138,4 @@ export function Setup() {
       </form>
     </main>
   );
-}
-
-function splitPlayers(value: string): string[] {
-  return value.split(',').map((player) => player.trim()).filter(Boolean).slice(0, 6);
 }
