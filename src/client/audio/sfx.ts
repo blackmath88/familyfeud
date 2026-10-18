@@ -7,14 +7,39 @@ export async function unlockAudio(): Promise<void> {
   enabled = true;
 }
 
-export function playSfx(name: 'ding' | 'strike' | 'intro' | 'win' | 'crowd' | 'tick'): void {
+export type SfxName = 'ding' | 'count' | 'miss' | 'duplicate' | 'intro' | 'tada' | 'swell' | 'crowd' | 'tick';
+
+export function playSfx(name: SfxName): void {
   if (!enabled || !context || localStorage.getItem('fq:muted') === '1') return;
-  const now = context.currentTime;
-  if (name === 'crowd') return crowd(context, now);
-  if (name === 'strike') return tone(context, now, 110, 0.6, 'sawtooth', 0.12, 70);
-  if (name === 'tick') return tone(context, now, 720, 0.025, 'square', 0.015);
-  const notes = name === 'ding' ? [660, 880] : name === 'intro' ? [392, 494, 587, 784] : [523, 659, 784, 1047];
-  notes.forEach((frequency, index) => tone(context!, now + index * (name === 'ding' ? 0.09 : 0.12), frequency, 0.14, 'sine', 0.07));
+  const audio = context;
+  const now = audio.currentTime;
+  switch (name) {
+    case 'crowd': return noiseSwell(audio, now, 1.2, 900, 0.055);
+    case 'miss': // low buzzer: two detuned saws
+      tone(audio, now, 110, 0.6, 'sawtooth', 0.1, 70);
+      return tone(audio, now, 116, 0.6, 'sawtooth', 0.06, 74);
+    case 'duplicate': // two short dull blips: "already said"
+      [0, 0.16].forEach((offset) => tone(audio, now + offset, 330, 0.11, 'square', 0.035, 300));
+      return;
+    case 'tick': return tone(audio, now, 720, 0.025, 'square', 0.015);
+    case 'count': // quick rising ticks while a score counts up (~0.6s)
+      for (let step = 0; step < 8; step += 1) tone(audio, now + 0.12 + step * 0.065, 900 + step * 70, 0.03, 'square', 0.012);
+      return;
+    case 'ding': return arpeggio(audio, now, [660, 880], 0.09, 0.14);
+    case 'intro': return arpeggio(audio, now, [392, 494, 587, 784], 0.12, 0.14);
+    case 'tada': // short-short-long fanfare
+      tone(audio, now, 523, 0.12, 'triangle', 0.07);
+      tone(audio, now + 0.13, 659, 0.12, 'triangle', 0.07);
+      [784, 1047].forEach((frequency) => tone(audio, now + 0.26, frequency, 0.6, 'triangle', 0.06));
+      return;
+    case 'swell': // rising major chord with a soft noise swell under it
+      [262, 330, 392, 523, 659].forEach((frequency, index) => tone(audio, now + index * 0.14, frequency, 1.6 - index * 0.14, 'sine', 0.05));
+      return noiseSwell(audio, now + 0.3, 2, 1200, 0.04);
+  }
+}
+
+function arpeggio(audio: AudioContext, start: number, notes: number[], step: number, duration: number) {
+  notes.forEach((frequency, index) => tone(audio, start + index * step, frequency, duration, 'sine', 0.07));
 }
 
 function tone(audio: AudioContext, start: number, frequency: number, duration: number, type: OscillatorType, volume: number, endFrequency?: number) {
@@ -31,8 +56,8 @@ function tone(audio: AudioContext, start: number, frequency: number, duration: n
   oscillator.stop(start + duration);
 }
 
-function crowd(audio: AudioContext, start: number) {
-  const buffer = audio.createBuffer(1, audio.sampleRate * 1.2, audio.sampleRate);
+function noiseSwell(audio: AudioContext, start: number, duration: number, frequency: number, volume: number) {
+  const buffer = audio.createBuffer(1, Math.floor(audio.sampleRate * duration), audio.sampleRate);
   const data = buffer.getChannelData(0);
   for (let index = 0; index < data.length; index += 1) data[index] = Math.random() * 2 - 1;
   const source = audio.createBufferSource();
@@ -40,10 +65,10 @@ function crowd(audio: AudioContext, start: number) {
   const gain = audio.createGain();
   source.buffer = buffer;
   filter.type = 'bandpass';
-  filter.frequency.value = 900;
+  filter.frequency.value = frequency;
   gain.gain.setValueAtTime(0.0001, start);
-  gain.gain.exponentialRampToValueAtTime(0.055, start + 0.25);
-  gain.gain.exponentialRampToValueAtTime(0.0001, start + 1.2);
+  gain.gain.exponentialRampToValueAtTime(volume, start + duration * 0.25);
+  gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
   source.connect(filter).connect(gain).connect(audio.destination);
   source.start(start);
 }
