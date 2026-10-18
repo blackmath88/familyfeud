@@ -162,6 +162,8 @@ export type GameAction =
   | { type: 'ACCEPT'; rank: number } // confirm pending as hit on rank (J, or manual 1–8 without pending)
   | { type: 'MISS' } // confirm miss/duplicate, or player passes (X); next player's turn
   | { type: 'DISCARD' } // drop pending, same player tries again (R / Esc)
+  | { type: 'REPLACE_QUESTION'; question: Question } // "Frage überspringen": roundIntro/playing only; undoes this round's
+  //   points and restarts the round (same index, multiplier and starter) with the replacement from POST /api/games/:id/skip
   | { type: 'UNDO' };
 
 // ───────────────────────── Board view (sent to /board) ─────────────────────────

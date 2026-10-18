@@ -42,3 +42,7 @@ Short log. Newest at the bottom. Format: decision — why.
     (scaled to 100), so points are never invented. One seed file per pack (`seed/protoqa-<pack>.json`), since a
     PackFile holds one pack. `types.ts`: `Question.source` + `BoardView.surveySource` so the board can label
     ProtoQA questions "UMFRAGE USA" (the surveys were US respondents).
+20. **"Frage überspringen" on the host** — the host can drop an unsuitable question mid-game. `POST /api/games/:id/skip`
+    sets the question back to `draft` (so it is never dealt again until re-approved) and links a random playable
+    replacement from the game's packs to that round; `REPLACE_QUESTION` restarts the round with it and takes back
+    any points scored in that round. Undo restores the old question in the game, not its database status.
