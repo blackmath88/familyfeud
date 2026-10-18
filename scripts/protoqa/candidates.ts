@@ -1,6 +1,9 @@
 // Filters raw ProtoQA questions by rule and writes seed/protoqa/candidates.jsonl.
 // Crowdsourced dev questions first, then an evenly spread sample of train questions (topic mix).
 // Usage: tsx scripts/protoqa/candidates.ts [--count N] [--skip-ledger]
+// With --skip-ledger the existing candidates.jsonl is KEPT and new candidates are APPENDED (ledger ids and
+// ids already in candidates.jsonl are skipped). Line numbers therefore never shift, so batch N always covers
+// lines (N-1)*20 … N*20-1 and old batch files stay valid. Without the flag the file is rewritten from scratch.
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -29,8 +32,13 @@ const args = process.argv.slice(2);
 const count = Number(args[args.indexOf('--count') + 1]) || 140;
 const skipLedger = args.includes('--skip-ledger');
 
+const candidatesFile = path.join(root, 'seed', 'protoqa', 'candidates.jsonl');
 const used = new Set<string>();
+let existing: string[] = [];
 if (skipLedger) {
+  existing = (await readFile(candidatesFile, 'utf8').catch(() => '')).split('\n').filter(Boolean);
+  for (const line of existing) used.add((JSON.parse(line) as Candidate).id);
+  if (existing.length % 20 !== 0) console.warn(`warning: ${existing.length} existing candidates is not a multiple of 20; batch ranges will not align`);
   const ledger = JSON.parse(await readFile(path.join(root, 'seed', 'protoqa', 'ledger.json'), 'utf8').catch(() => '{"entries":[]}')) as { entries: { id: string }[] };
   for (const entry of ledger.entries) used.add(entry.id);
 }
@@ -49,8 +57,8 @@ const stride = Math.max(1, Math.floor(trainKept.length / Math.max(1, remaining))
 const sampled = trainKept.filter((_, index) => index % stride === 0).slice(0, remaining);
 const selected = [...crowdKept, ...sampled].slice(0, count);
 
-await writeFile(path.join(root, 'seed', 'protoqa', 'candidates.jsonl'), selected.map((candidate) => JSON.stringify(candidate)).join('\n') + '\n');
-console.log(`${crowdKept.length}/${crowd.length} crowdsourced and ${sampled.length} of ${trainKept.length} eligible scraped questions → ${selected.length} candidates${skipLedger ? ` (${used.size} ledger ids skipped)` : ''}`);
+await writeFile(candidatesFile, [...existing, ...selected.map((candidate) => JSON.stringify(candidate))].join('\n') + '\n');
+console.log(`${crowdKept.length}/${crowd.length} crowdsourced and ${sampled.length} of ${trainKept.length} eligible scraped questions → ${selected.length} candidates${skipLedger ? ` appended to ${existing.length} existing (${used.size} ids skipped)` : ''}`);
 
 function toCandidate(raw: Raw, source: Candidate['source']): Candidate {
   const clusters = (raw['answers-cleaned'] ?? raw['answer-clusters'] ?? [])

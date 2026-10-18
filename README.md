@@ -51,6 +51,11 @@ npm run smoke
 
 Committed screenshots and the latest software verification record live in [`docs/screenshots/`](docs/screenshots/) and [`docs/verification/`](docs/verification/).
 
+## Credits
+
+Questions adapted from [ProtoQA](https://github.com/iesl/protoqa-data) (Boratko et al., 2020, [arXiv:2005.00771](https://arxiv.org/abs/2005.00771)), CC BY 4.0.
+The questions were translated and adapted to German, and the points are scaled to 100 respondents.
+
 ## Roadmap, not yet implemented
 
 - Browser speech recognition, push-to-talk, and live transcription.

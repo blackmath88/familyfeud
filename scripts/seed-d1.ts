@@ -14,10 +14,11 @@ for (const file of files) {
   if (!pack.pack?.id || !pack.pack.name || !pack.pack.source) throw new Error(`${file}: ungültiges Paket`);
   statements.push(`INSERT INTO packs (id, name, source) VALUES (${sql(pack.pack.id)}, ${sql(pack.pack.name)}, ${sql(pack.pack.source)}) ON CONFLICT(id) DO UPDATE SET name=excluded.name, source=excluded.source;`);
   for (const question of pack.questions) {
-    const normalized: QuestionInput = { ...question, packId: pack.pack.id };
+    const normalized: QuestionInput & { sourceRef?: string } = { ...question, packId: pack.pack.id };
+    const sourceRef = (question as { sourceRef?: string }).sourceRef;
     const error = validateQuestion(normalized);
     if (error || !question.id) throw new Error(`${file}/${question.id ?? '?'}: ${error ?? 'ID fehlt'}`);
-    statements.push(`INSERT INTO questions (id, pack_id, text, survey_size, difficulty, status) VALUES (${sql(question.id)}, ${sql(pack.pack.id)}, ${sql(question.text)}, ${question.surveySize}, ${question.difficulty}, ${sql(question.status)}) ON CONFLICT(id) DO UPDATE SET pack_id=excluded.pack_id, text=excluded.text, survey_size=excluded.survey_size, difficulty=excluded.difficulty, status=excluded.status;`);
+    statements.push(`INSERT INTO questions (id, pack_id, text, survey_size, difficulty, status, source_ref) VALUES (${sql(question.id)}, ${sql(pack.pack.id)}, ${sql(question.text)}, ${question.surveySize}, ${question.difficulty}, ${sql(question.status)}, ${sourceRef ? sql(sourceRef) : 'NULL'}) ON CONFLICT(id) DO UPDATE SET pack_id=excluded.pack_id, text=excluded.text, survey_size=excluded.survey_size, difficulty=excluded.difficulty, status=excluded.status, source_ref=excluded.source_ref;`);
     statements.push(`DELETE FROM answers WHERE question_id = ${sql(question.id)};`);
     for (const answer of question.answers) {
       statements.push(`INSERT INTO answers (question_id, rank, label, points, aliases) VALUES (${sql(question.id)}, ${answer.rank}, ${sql(answer.label)}, ${answer.points}, ${sql(JSON.stringify(answer.aliases))});`);

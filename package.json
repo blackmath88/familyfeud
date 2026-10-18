@@ -15,7 +15,11 @@
     "db:seed": "tsx scripts/seed-d1.ts",
     "db:migrate:remote": "wrangler d1 migrations apply familien-quiz --remote",
     "db:seed:remote": "tsx scripts/seed-d1.ts --remote",
-    "deploy": "wrangler deploy"
+    "deploy": "wrangler deploy",
+    "protoqa:fetch": "tsx scripts/protoqa/fetch.ts",
+    "protoqa:candidates": "tsx scripts/protoqa/candidates.ts",
+    "protoqa:build": "tsx scripts/protoqa/build.ts",
+    "protoqa:validate": "tsx scripts/protoqa/validate.ts"
   },
   "dependencies": {
     "hono": "4.13.13",

@@ -52,6 +52,12 @@ describe('toBoardView', () => {
     expect(view.currentPlayer).toBeNull();
   });
 
+  it('exposes the question source for the survey label', () => {
+    expect(toBoardView(run(start(), { type: 'NEXT' })).surveySource).toBeNull();
+    const view = toBoardView(gameReducer(initialGameState, { type: 'START_GAME', gameId: 'g', config, queue: [{ ...question, source: 'protoqa' }, question, question] }));
+    expect(view.surveySource).toBe('protoqa');
+  });
+
   it('has no round leaders when nobody scored', () => {
     const view = toBoardView(run(start(), { type: 'NEXT' }, { type: 'NEXT' }));
     expect(view.winners).toEqual([]);

@@ -125,6 +125,23 @@ describe('worker routing', () => {
     expect(prepareCalls).toBe(5);
   });
 
+  it('fills question.source from the joined pack source', async () => {
+    const sqls: string[] = [];
+    const db = {
+      prepare: (sql: string) => {
+        sqls.push(sql);
+        const rows = sql.includes('FROM answers')
+          ? [{ question_id: 'pqa-1', rank: 1, label: 'Eins', points: 50, aliases: '[]' }]
+          : [{ id: 'pqa-1', pack_id: 'alltag', text: 'Frage?', survey_size: 100, difficulty: 1, status: 'approved', pack_source: 'protoqa' }];
+        return { bind: () => ({ all: async () => ({ results: rows }) }) };
+      },
+    };
+    const response = await app.request('/api/questions?count=1', {}, { DB: db } as unknown as Parameters<typeof app.request>[2]);
+    expect(response.status).toBe(200);
+    await expect(response.json()).resolves.toMatchObject([{ id: 'pqa-1', source: 'protoqa' }]);
+    expect(sqls[0]).toContain('JOIN packs');
+  });
+
   it('rejects changing a question to another pack as a controlled conflict', async () => {
     let batchCalls = 0;
     const db = {

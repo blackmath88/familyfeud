@@ -41,7 +41,7 @@ function fixture(label: string, { phase, playerCount, slotCount, plan = {}, even
     view: {
       title: 'FAMILIEN-QUIZ', phase, roundNumber: phase === 'setup' ? 0 : 2, roundsTotal: 5, multiplier: 2,
       question: phase === 'setup' ? null : 'NENNEN SIE ETWAS, DAS MAN VOR DEM SCHLAFENGEHEN MACHT.',
-      surveySize: 100, slots: boardSlots,
+      surveySize: 100, surveySource: null, slots: boardSlots,
       pot: boardSlots.filter((slot) => slot.state === 'hit').reduce((sum, slot) => sum + (slot.points ?? 0), 0),
       players: players(playerCount), currentPlayer: phase === 'playing' ? 0 : null,
       missStreak: 0, lapLength: playerCount, winners: [], lastEvent: event, mic: 'off', transcript: null,
@@ -56,7 +56,7 @@ export const demoFixtures = [
   fixture('Titelwand', { phase: 'setup', playerCount: 4, slotCount: 4, extras: { players: players(4, [0, 0, 0, 0]) } }),
   fixture('Rundenstart · 6 Antworten', { phase: 'roundIntro', playerCount: 4, slotCount: 6 }),
   fixture('Spiel · 2 Spieler · 4 Antworten', { phase: 'playing', playerCount: 2, slotCount: 4, plan: { hit: 1, by: [1] }, extras: { currentPlayer: 0 } }),
-  fixture('Spiel · 4 Spieler · 6 Antworten', { phase: 'playing', playerCount: 4, slotCount: 6, plan: { hit: 2, by: [2, 0] }, extras: { currentPlayer: 1, missStreak: 1, mic: 'capturing', transcript: 'zähne put' } }),
+  fixture('Spiel · 4 Spieler · 6 Antworten · Umfrage USA', { phase: 'playing', playerCount: 4, slotCount: 6, plan: { hit: 2, by: [2, 0] }, extras: { surveySource: 'protoqa', currentPlayer: 1, missStreak: 1, mic: 'capturing', transcript: 'zähne put' } }),
   fixture('Spiel · 8 Spieler · 8 Antworten', { phase: 'playing', playerCount: 8, slotCount: 8, plan: { hit: 3, by: [5, 2, 7] }, extras: { currentPlayer: 6, missStreak: 3 } }),
   fixture('Spiel · 10 Spieler · 8 Antworten', { phase: 'playing', playerCount: 10, slotCount: 8, plan: { hit: 4, by: [9, 2, 5, 0] }, extras: { currentPlayer: 9, missStreak: 6 } }),
   fixture('Treffer · Grossmami +24', { phase: 'playing', playerCount: 4, slotCount: 8, plan: { hit: 3, by: [0, 1, 2] }, event: { seq: 1, type: 'reveal', rank: 3, player: 2, points: 24 }, extras: { currentPlayer: 3 } }),

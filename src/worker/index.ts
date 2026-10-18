@@ -38,13 +38,13 @@ app.get('/api/questions', async (context) => {
     values.push(...packs);
   }
   if (excludePlayed) where.push('q.times_played = 0');
-  const rows = await context.env.DB.prepare(`SELECT q.* FROM questions q WHERE ${where.join(' AND ')} ORDER BY RANDOM() LIMIT ?`)
+  const rows = await context.env.DB.prepare(`SELECT q.*, p.source AS pack_source FROM questions q JOIN packs p ON p.id = q.pack_id WHERE ${where.join(' AND ')} ORDER BY RANDOM() LIMIT ?`)
     .bind(...values, count).all<QuestionRow>();
   return context.json(await hydrateQuestions(context.env.DB, rows.results));
 });
 
 app.get('/api/questions/:id', async (context) => {
-  const row = await context.env.DB.prepare('SELECT * FROM questions WHERE id = ?').bind(context.req.param('id')).first<QuestionRow>();
+  const row = await context.env.DB.prepare('SELECT q.*, p.source AS pack_source FROM questions q JOIN packs p ON p.id = q.pack_id WHERE q.id = ?').bind(context.req.param('id')).first<QuestionRow>();
   if (!row) return context.json({ error: 'Frage nicht gefunden.' }, 404);
   return context.json((await hydrateQuestions(context.env.DB, [row]))[0]);
 });
@@ -211,6 +211,7 @@ interface QuestionRow {
   survey_size: number;
   difficulty: 1 | 2 | 3;
   status: 'draft' | 'approved';
+  pack_source?: Question['source']; // joined from packs
 }
 
 async function hydrateQuestions(db: D1Database, rows: QuestionRow[]): Promise<Question[]> {
@@ -230,6 +231,7 @@ async function hydrateQuestions(db: D1Database, rows: QuestionRow[]): Promise<Qu
   return rows.map((row) => ({
     id: row.id, packId: row.pack_id, text: row.text, surveySize: row.survey_size,
     difficulty: row.difficulty, status: row.status, answers: byQuestion.get(row.id) ?? [],
+    ...(row.pack_source ? { source: row.pack_source } : {}),
   }));
 }
 

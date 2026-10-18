@@ -4,6 +4,7 @@ Source: [ProtoQA](https://github.com/iesl/protoqa-data) (Boratko et al., 2020), 
 `candidates.jsonl` is produced by `scripts/protoqa/candidates.ts`; batch N covers candidate lines
 `(N-1)*20 … N*20-1` (0-based). Each candidate: `{ id, source, question, totalcount, clusters: [{count, answers[]}] }`,
 clusters sorted by count, top 8. Cluster index = position in that array.
+`candidates.ts --skip-ledger` only appends new lines, so these batch ranges never shift (see `docs/CONTENT.md`).
 
 ## Batch file `batch-NNN.json` (written by the translator, one per batch)
 

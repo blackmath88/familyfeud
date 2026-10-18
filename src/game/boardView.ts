@@ -40,6 +40,7 @@ export function toBoardView(state: GameState, ui: BoardUiState = {}): BoardView 
     multiplier: round?.multiplier ?? 1,
     question: round?.question.text.toLocaleUpperCase('de-CH') ?? null,
     surveySize: round?.question.surveySize ?? 0,
+    surveySource: round?.question.source ?? null,
     slots: round?.slots.map((slot) => slot.revealed === null
       ? { rank: slot.rank, state: 'hidden' as const }
       : {

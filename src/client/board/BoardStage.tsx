@@ -40,7 +40,7 @@ export function BoardStage({ view, mode, revealRank = null, pop = null, demo = f
           <section className="crt" aria-live="polite">
             <div className="crt-scanlines" aria-hidden="true" />
             {isTitle ? <TitleWall title={view.title} /> : gameOver ? <GameOver view={view} /> : <>
-              <div className="round-bar"><span>RUNDE {view.roundNumber}/{view.roundsTotal} · ×{view.multiplier}</span><span>WIR HABEN {view.surveySize} LEUTE GEFRAGT</span></div>
+              <div className="round-bar"><span>RUNDE {view.roundNumber}/{view.roundsTotal} · ×{view.multiplier}</span><span>{view.surveySource === 'protoqa' ? `UMFRAGE USA · ${view.surveySize} LEUTE GEFRAGT` : `WIR HABEN ${view.surveySize} LEUTE GEFRAGT`}</span></div>
               <TypedQuestion text={view.question ?? ''} animate={animateIntro} />
               <div className={`answer-grid rows-${view.slots.length}`}>
                 {view.slots.map((slot, index) => <AnswerRow slot={slot} finder={slot.by === undefined ? undefined : view.players[slot.by]} animateReveal={mode === 'reveal' && revealRank === slot.rank} animateEnd={animateRoundEnd && slot.state === 'end'} delay={index * 320} key={slot.rank} />)}

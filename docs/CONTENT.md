@@ -5,7 +5,7 @@
 | Pack | Source | Status |
 |---|---|---|
 | `beispiel` | `seed/questions.sample.json`, 10 hand-written questions, **points are estimates** | ready (Phase 0) |
-| `alltag`, `essen`, `freizeit`, … | ProtoQA, translated and adapted with Mistral, human-reviewed | Phase 5 |
+| `alltag`, `essen`, `freizeit`, … | ProtoQA, translated and adapted by Claude Code, human-reviewed (decision 19) | Phase 5 |
 | `familie` | own family survey via `/umfrage/:packId` | Phase 5 |
 
 ### ProtoQA
@@ -18,26 +18,37 @@
   check the license on the dataset card, and add the required attribution to `README.md`.
 - English only, US culture → needs adaptation, not just translation.
 
-## Import pipeline (`scripts/import-protoqa.ts`, Phase 5)
+## ProtoQA pipeline (Claude Code, no Mistral; Phase 5)
 
-Runs locally with `MISTRAL_API_KEY` in `.dev.vars` / env. Never in the Worker.
+Scripts live in `scripts/protoqa/`; batch format and translation rules are in `seed/protoqa/README.md`.
 
-1. **Fetch** the dataset (HF datasets-server JSON API or parquet download), keep questions with 4–8 answer clusters
-   and counts.
-2. **Filter** (rules first, then Mistral): drop US-only topics (Thanksgiving, baseball, US brands, US TV), adult topics,
-   anything not family-friendly (kids play too).
-3. **Translate + adapt** with Mistral (`mistral-large-latest`, JSON mode), one question per call:
-   - question phrased like the show: "Nennen Sie …" / "Was … ?"
-   - answer labels short (1–3 words, ≤ 18 chars so they fit the board), Hochdeutsch, Swiss spelling (ss)
-   - **aliases**: 3–8 per answer (synonyms, singular/plural, common spoken variants)
-   - if the US ranking is clearly wrong for Switzerland, the model may set `"needsReview": "ranking"` but must not
-     invent new points
-   - keep original English in `source.en` for review
-4. **Write** `seed/review/protoqa-<pack>.review.json` with `status: "draft"`.
-5. **Review** (human, in `/editor` or the JSON): set `status: "approved"`, fix labels/aliases.
-6. `npm run db:seed` loads approved questions.
+1. `npm run protoqa:fetch` downloads the raw ProtoQA files (once) into `seed/protoqa/raw/`.
+2. `npm run protoqa:candidates` filters by rule (no US-only or adult topics, 4+ clusters) and writes `seed/protoqa/candidates.jsonl`.
+3. Claude Code translates and adapts the candidates in batches of 20 (`seed/protoqa/batch-NNN.json`). It only maps German
+   answers to ProtoQA cluster indices; it never writes points.
+4. `npm run protoqa:build` computes points from the real counts (scaled to 100, ranks, sum <= 100), writes
+   `seed/protoqa-<pack>.json` (status `draft`), `seed/protoqa/ledger.json` (used/dropped candidates) and `seed/protoqa/REVIEW.md`.
+5. `npm run protoqa:validate` checks all `seed/*.json` (ranks, points, 4-8 answers, label length, lowercase unique aliases,
+   no "ß", no duplicate question text or id).
+6. Human review in `REVIEW.md`; corrections are applied by Claude Code, which sets `"status": "approved"` per item in the batch file.
+7. `npm run db:seed` loads the packs (only approved questions are played). The original English text is kept in
+   `questions.source_ref`. The board shows "UMFRAGE USA" for `protoqa` packs, since the respondents were Americans.
 
-Target for first real game night: **~60 approved questions** across 4–5 packs.
+Attribution (CC BY 4.0) is in `README.md` under Credits.
+
+## Weitere ProtoQA-Fragen
+
+To add more questions later:
+
+1. `npm run protoqa:fetch` (only if `seed/protoqa/raw/` is missing).
+2. `npm run protoqa:candidates -- --skip-ledger --count N` appends N new candidates to `candidates.jsonl`. Ids already in the
+   ledger or in `candidates.jsonl` are skipped. Existing lines never move, so batch N always covers lines
+   (N-1)*20 to N*20-1 and old batch files stay valid. Use a multiple of 20 for N. Without `--skip-ledger` the file is rewritten
+   from scratch (only do that before any batch exists).
+3. Translate the new lines in batches of 20 per `seed/protoqa/README.md`; batch numbers continue (`batch-009.json`, ...).
+4. `npm run protoqa:build`, then `npm run protoqa:validate`.
+5. Review `seed/protoqa/REVIEW.md`, give corrections to Claude Code, set the items to `approved`, build again.
+6. `npm run db:seed` (local) and `npm run db:seed:remote` (production).
 
 ## Family survey (Phase 5)
 
