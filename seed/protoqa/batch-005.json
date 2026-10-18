@@ -69,7 +69,8 @@
       ],
       "flags": [
         "unsure: question is only 4 answers and a bit abstract; 'person cut in half' rendered as Frau zersägen"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q2805",
@@ -143,7 +144,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3060",
@@ -210,7 +212,8 @@
       "flags": [
         "adapted: driveway -> Einfahrt, 'pave' -> belegen",
         "unsure: Dampfwalze and Wasser are tools/ingredients rather than materials, as in the source"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3235",
@@ -307,7 +310,8 @@
       "flags": [
         "adapted: pet/tooth fit, kept Spiel vs Spielzeug separate as in source",
         "unsure: 'tooth' cluster means losing a milk tooth (crying), kept as Zahn"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3330",
@@ -432,7 +436,8 @@
       ],
       "flags": [
         "adapted: chicken -> Poulet (Swiss), ice cream -> Glace"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3468",
@@ -497,7 +502,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3551",
@@ -623,7 +629,8 @@
       "flags": [
         "adapted: Christmas stocking -> Nikolausstiefel (Swiss/German custom)",
         "unsure: Truthahn is less common for Christmas in CH/DE, but cluster fits (Weihnachtsbraten/Gans as aliases)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3631",
@@ -708,7 +715,8 @@
       "flags": [
         "dropped cluster 3 (molasses): unknown in Switzerland",
         "adapted: gravy -> Bratensauce"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3802",
@@ -804,7 +812,8 @@
       "flags": [
         "adapted: 'a woman ... best friend' made gender-neutral-ish (beste Freundin)",
         "unsure: Partner/Kinder swap is mildly cheeky but family-friendly"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3884",
@@ -889,7 +898,8 @@
       "flags": [
         "adapted: 'lunchmeat matching mate's personality' -> plain Aufschnitt question; clusters still fit",
         "adapted: bologna -> Mortadella/Lyoner"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q3964",
@@ -1000,7 +1010,8 @@
       ],
       "flags": [
         "adapted: lottery -> Lotto, card game examples Jass"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q4054",
@@ -1085,7 +1096,8 @@
       ],
       "flags": [
         "adapted: the mall -> Einkaufszentrum, Supermarket aliases Migros/Coop"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q4140",
@@ -1156,7 +1168,8 @@
       ],
       "flags": [
         "adapted: sing carols -> Lieder singen (label length)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q4247",
@@ -1256,7 +1269,8 @@
       "flags": [
         "dropped cluster 5 (rehab): not for kids",
         "adapted: hospital -> Spital (Swiss), club -> Nachtclub"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q4344",
@@ -1340,7 +1354,8 @@
       "flags": [
         "dropped cluster 4 ('date'): ambiguous (dating vs. checking the date)",
         "unsure: none otherwise"
-      ]
+      ],
+      "status": "approved"
     }
   ]
 }

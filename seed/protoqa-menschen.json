@@ -11,7 +11,7 @@
       "text": "Nennen Sie etwas, das man bei einer neuen Bekanntschaft nur schwer erraten kann.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -99,7 +99,7 @@
       "text": "Nennen Sie etwas, das ein Mönch wahrscheinlich nicht besitzt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -188,7 +188,7 @@
       "text": "Nennen Sie etwas, das Kinder schützt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -306,7 +306,7 @@
       "text": "Nennen Sie einen Zweck, für den Sie wahrscheinlich spenden würden.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -398,7 +398,7 @@
       "text": "Nennen Sie ein Zeichen dafür, dass zwei Menschen befreundet sind.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -503,7 +503,7 @@
       "text": "Nennen Sie etwas, das Eltern ihren Kindern verbieten.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -614,7 +614,7 @@
       "text": "Nennen Sie etwas, das man mit engen Freunden tut, aber nicht mit Fremden.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -718,7 +718,7 @@
       "text": "Nennen Sie etwas, woran man sich auch im hohen Alter noch lange erinnert.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -819,7 +819,7 @@
       "text": "Nennen Sie einen Grund, warum ein Kind nicht mit einem anderen Kind befreundet sein will.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -894,7 +894,7 @@
       "text": "Nennen Sie etwas, weshalb Sie nicht mehr mit Ihrem besten Freund reden würden.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -960,7 +960,7 @@
       "text": "Nennen Sie etwas, wovor sich Kinder fürchten, aber später nicht mehr.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1029,7 +1029,7 @@
       "text": "Nennen Sie ein Wort für «Auf Wiedersehen» in einer Fremdsprache.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1103,7 +1103,7 @@
       "text": "Nennen Sie einen Anlass, für den man eine Rede schreibt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1168,7 +1168,7 @@
       "text": "Nennen Sie ein Ereignis, auf das sich Frauen mehr freuen als ihre Männer.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1235,7 +1235,7 @@
       "text": "Welchen Namen würden Sie Ihrer Tochter geben, wenn Sie sie nach einer Königin benennen wollten?",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1303,7 +1303,7 @@
       "text": "Nennen Sie jemanden, dem Kinder Briefe schreiben.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1377,7 +1377,7 @@
       "text": "Nennen Sie jemanden, der für Sie angibt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1467,7 +1467,7 @@
       "text": "Nennen Sie etwas, das einen plötzlich an den Partner oder die Partnerin denken lässt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1528,7 +1528,7 @@
       "text": "Nennen Sie etwas, dessen Verlust ein Kind zum Weinen bringen kann.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1617,7 +1617,7 @@
       "text": "Nennen Sie etwas, das man gern einen Tag lang mit der besten Freundin tauschen würde.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1705,7 +1705,7 @@
       "text": "Nennen Sie einen Ort, an dem man garantiert Eltern sieht, die ihre Kinder anschreien.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1784,7 +1784,7 @@
       "text": "An welchem Ort wird ein Promi besonders gut behandelt?",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1876,7 +1876,7 @@
       "text": "Nennen Sie etwas, das man an Weihnachten tut, aber an anderen Feiertagen nicht.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1937,7 +1937,7 @@
       "text": "Nennen Sie etwas, bei dem sich ein Risiko lohnt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1996,7 +1996,7 @@
       "text": "Nennen Sie etwas, worüber sich normalerweise nur alte Menschen körperlich beklagen.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2070,7 +2070,7 @@
       "text": "Nennen Sie etwas von Ihnen, in dem Ihr Partner nicht herumschnüffeln soll.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2172,7 +2172,7 @@
       "text": "Nennen Sie etwas, woraus man entlassen wird.",
       "surveySize": 100,
       "difficulty": 3,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2238,7 +2238,7 @@
       "text": "Nennen Sie etwas, dessen Verlust einen Mann ausrasten lässt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2327,7 +2327,7 @@
       "text": "Nennen Sie etwas, bei dem Sie überrascht wären, dass ein Star es selbst macht.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2429,7 +2429,7 @@
       "text": "Nennen Sie einen Ort, an dem Eltern sich für ihre schlecht benehmenden Kinder schämen.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2496,7 +2496,7 @@
       "text": "Nennen Sie etwas von ihrem Kind, das eine Mutter für immer aufbewahrt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2585,7 +2585,7 @@
       "text": "Nennen Sie einen Grund, warum Sie vermuten würden, dass Ihr Babysitter in Wahrheit Mary Poppins ist.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2647,7 +2647,7 @@
       "text": "Nennen Sie eine moderne Annehmlichkeit, ohne die die meisten Teenager nicht leben zu können glauben.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,

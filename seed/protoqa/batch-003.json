@@ -91,7 +91,8 @@
       "flags": [
         "dropped cluster 2 (food, nonsense) and 7 (shampoo/soap)",
         "unsure: cluster 0 mixes TV/PC/phone/battery, label Elektronik"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q39",
@@ -173,7 +174,8 @@
       "flags": [
         "merged 4+5: closet monsters and boogeyman are one answer in German",
         "dropped top-4 cluster 2 (death) as unsuitable/odd for kids"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q42",
@@ -268,7 +270,8 @@
       "flags": [
         "dropped cluster 3 (forgot passport/phone, vague) and cluster 7 (bad news)",
         "cluster 4 mixes delay/bad service; label Flugverspätung"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q43",
@@ -358,7 +361,8 @@
       ],
       "flags": [
         "dropped cluster 4 (supplements/drugs), 6 (sex/relationship), 7 (health)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q46",
@@ -429,7 +433,8 @@
         "merged 2+3+6: kindness/friendliness/courtesy are one answer in German",
         "dropped cluster 5 (beauty) and 7 (good deal)",
         "unsure: Aufmerksamkeit overlaps with Guter Service, ok for a quiz"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q47",
@@ -535,7 +540,8 @@
         "dropped cluster 1 (envelope/paper, translation mismatch)",
         "adapted: cookie merged into Spaghetti cluster, aliases include guetzli",
         "unsure: Spaghetti cluster mixes spaghetti and cookie"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q49",
@@ -621,7 +627,8 @@
         "adapted: mall/walmart -> Geschäft/Einkaufszentrum",
         "dropped top-4 cluster 3 (park/forest, no workers) and cluster 4 (office/insurance) and 6 (cinema)",
         "unsure: Coiffeur has only 1 vote, so low points"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q0",
@@ -713,7 +720,8 @@
       ],
       "flags": [
         "cluster 4 'cover up' mapped to Kleidung"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q94",
@@ -799,7 +807,8 @@
       "flags": [
         "unsure: Bauch/Brust both alias 'oberkörper', Haare added as alias of Gesicht",
         "adapted: question phrased as 'Welchen Körperteil'; Arme vs Achseln may confuse players"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q175",
@@ -909,7 +918,8 @@
       ],
       "flags": [
         "adapted: hurricane -> Sturm"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q335",
@@ -998,7 +1008,8 @@
       ],
       "flags": [
         "adapted: grocery store -> Supermarkt, sales -> Aktionen"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q514",
@@ -1078,7 +1089,8 @@
       "flags": [
         "unsure: in-law/relative jokes, maybe tone-check for kids",
         "cluster 0 'bugs' -> Ungeziefer, spinnen alias may clash with other questions"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q647",
@@ -1159,7 +1171,8 @@
       "flags": [
         "adapted: 'other than English' -> 'Fremdsprache'; Ciao is common in Swiss German, may be given as plain 'tschau'",
         "unsure: mahalo alias is thank-you, remove if wrong"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q727",
@@ -1253,7 +1266,8 @@
       ],
       "flags": [
         "unsure: Benzin on credit (US gas cards) less typical in Switzerland, only 5 votes"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q808",
@@ -1323,7 +1337,8 @@
       ],
       "flags": [
         "only 4 answers; adapted: graduation -> Abschlussfeier, election -> Wahl"
-      ]
+      ],
+      "status": "approved"
     }
   ]
 }

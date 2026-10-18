@@ -80,7 +80,8 @@
       "flags": [
         "dropped cluster 3 (teeth): odd answer",
         "merged 5+6: credit cards"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8099",
@@ -197,7 +198,8 @@
       ],
       "flags": [
         "adapted: envelopes → Couverts (Swiss)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8182",
@@ -260,7 +262,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8257",
@@ -349,7 +352,8 @@
       "flags": [
         "label 'Fliegender Teppich' is 18 chars",
         "unsure: alias 'drache' may be confused with dragon, acceptable"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8344",
@@ -415,7 +419,8 @@
       ],
       "flags": [
         "adapted: violence → Schlägerei (kid-friendly wording, aliases keep 'gewalt')"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8442",
@@ -515,7 +520,8 @@
         "adapted: child age missing in source → 'ein Kind'",
         "dropped cluster 5 (peanut butter & jelly): US-only",
         "adapted: ice cream → Glace (Swiss)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8632",
@@ -604,7 +610,8 @@
       "flags": [
         "adapted: 'real men' wording kept from source",
         "unsure: Bestie vs Monster overlap in German"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8709",
@@ -698,7 +705,8 @@
       "flags": [
         "adapted: sweep → Wischen/Fegen",
         "label 'Badezimmer putzen' is 17 chars"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8788",
@@ -795,7 +803,8 @@
       "flags": [
         "adapted: blanket → Schmusetuch/Decke",
         "label 'Zeichnungen' fine; unsure: 'Kleider' vs 'Kleidung'"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8874",
@@ -882,7 +891,8 @@
         "merged 'doctor/nurse' as Arzt / Pflege and 'accountant/banker' as Buchhalter",
         "adapted: maid → Putzkraft",
         "unsure: 'neatness counts' → 'Sauberkeit und Ordnung'"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q8954",
@@ -952,7 +962,8 @@
         "dropped cluster 4 (train): Swiss ride trains constantly",
         "adapted: wording widened (fahren/reiten/fliegen) to fit horse and plane",
         "unsure: question wording is long"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q9116",
@@ -1020,7 +1031,8 @@
       "flags": [
         "unsure: Mary Poppins familiarity in Switzerland (film is well known)",
         "label 'Englischer Akzent' is 17 chars"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q9195",
@@ -1090,7 +1102,8 @@
       "flags": [
         "merged 'cell phone/phone' → Handy",
         "merged 'computer/internet' → Computer"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q9277",
@@ -1157,7 +1170,8 @@
       ],
       "flags": [
         "adapted: whistle → Trillerpfeife"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q9351",
@@ -1256,7 +1270,8 @@
       ],
       "flags": [
         "unsure: 'jolt' is ambiguous (Schlag vs Energieschub); wording covers both"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q9515",
@@ -1349,7 +1364,8 @@
       ],
       "flags": [
         "adapted: bathroom → Toilette/WC/Badezimmer"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q9594",
@@ -1430,7 +1446,8 @@
       ],
       "flags": [
         "unsure: Reisen/Ferien/Autofahren overlap in German"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q9671",

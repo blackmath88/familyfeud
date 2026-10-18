@@ -89,7 +89,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q4598",
@@ -163,7 +164,8 @@
       ],
       "flags": [
         "adapted: 'comes in a bottle' → 'in Flaschen kaufen'; soda → Süssgetränk"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q4681",
@@ -229,7 +231,8 @@
       ],
       "flags": [
         "only exactly 4 answers"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q4825",
@@ -300,7 +303,8 @@
         "adapted: 'worth taking a chance on' → 'Risiko lohnt'",
         "adapted: the lottery → Lotto",
         "unsure: 'life' → 'Das Leben' is vague"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q4992",
@@ -367,7 +371,8 @@
       ],
       "flags": [
         "adapted: bike ride → Velofahren"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5074",
@@ -432,7 +437,8 @@
       "flags": [
         "dropped cluster 4 ('upstairs', vague)",
         "only exactly 4 answers"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5160",
@@ -523,7 +529,8 @@
         "merged 4+5: Bahnhof/Busbahnhof",
         "adapted: mall → Einkaufszentrum",
         "adapted: movies → Kino"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5248",
@@ -598,7 +605,8 @@
       ],
       "flags": [
         "adapted: under water → Tauchen"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5331",
@@ -676,7 +684,8 @@
       ],
       "flags": [
         "adapted: gameshow → Quizshow"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5420",
@@ -755,7 +764,8 @@
       ],
       "flags": [
         "adapted: embarrassment → Verlegenheit"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5507",
@@ -820,7 +830,8 @@
       "flags": [
         "adapted: cavity → Loch/Karies; oops → Hoppla",
         "only exactly 4 answers"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5607",
@@ -902,7 +913,8 @@
       "flags": [
         "merged 4+5: time/clock → Uhr",
         "unsure: vague UK-style question; consider dropping"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5698",
@@ -992,7 +1004,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5777",
@@ -1099,7 +1112,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5855",
@@ -1205,7 +1219,8 @@
       ],
       "flags": [
         "adapted: news reporter → Reporter (alias Nachrichtensprecher)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q5937",
@@ -1286,7 +1301,8 @@
       "flags": [
         "adapted: question rephrased for natural German",
         "label for 'sagging' → Hängende Haut"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q6014",
@@ -1396,7 +1412,8 @@
       ],
       "flags": [
         "adapted: purse/wallet → Portemonnaie (alias Handtasche)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q6096",
@@ -1502,7 +1519,8 @@
       "flags": [
         "adapted: $20 → 20 Franken",
         "adapted: hat → Mütze (alias Hut)"
-      ]
+      ],
+      "status": "approved"
     }
   ]
 }

@@ -11,7 +11,7 @@
       "text": "Nennen Sie einen Grund, warum man in die Schule des eigenen Kindes gerufen wird.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -101,7 +101,7 @@
       "text": "Nennen Sie ein Gerät, das man eher im Büro als zu Hause findet.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -205,7 +205,7 @@
       "text": "Nennen Sie einen Beruf, bei dem man nachts wach sein muss.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -303,7 +303,7 @@
       "text": "Nennen Sie einen Beruf mit viel Macht und Einfluss, der nicht zur Regierung gehört.",
       "surveySize": 100,
       "difficulty": 3,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -380,7 +380,7 @@
       "text": "Nennen Sie einen Beruf, in dem meistens mehr Frauen als Männer arbeiten.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -442,7 +442,7 @@
       "text": "Nennen Sie etwas, das man als Privatdetektiv braucht.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -515,7 +515,7 @@
       "text": "Nennen Sie etwas, das ein Kind in den Kindergarten mitnimmt, um es den anderen zu zeigen.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -590,7 +590,7 @@
       "text": "Nennen Sie einen Beruf, bei dem man kurze Hosen zur Arbeit trägt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -654,7 +654,7 @@
       "text": "Was könnte Ihre Kollegin tun, um zu zeigen, dass sie sich sehr auf Weihnachten freut?",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -720,7 +720,7 @@
       "text": "Nennen Sie einen Beruf, bei dem man bei der Arbeit herumschreien darf.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -800,7 +800,7 @@
       "text": "Nennen Sie einen Beruf, bei dem man viel lächeln muss.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -898,7 +898,7 @@
       "text": "Nennen Sie einen Beruf, bei dem man viel kommunizieren muss.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -975,7 +975,7 @@
       "text": "Nennen Sie einen Grund, warum ein Schüler nach vorne in die Klasse gesetzt wird.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1041,7 +1041,7 @@
       "text": "Nennen Sie einen Büroartikel, den man heimlich mit nach Hause nimmt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1149,7 +1149,7 @@
       "text": "Nennen Sie einen Beruf, bei dem Sauberkeit und Ordnung wichtig sind.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,

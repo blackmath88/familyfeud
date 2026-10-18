@@ -66,7 +66,8 @@
       ],
       "flags": [
         "adapted: maid -> Putzfrau; hairdresser -> Friseurin/Coiffeuse"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q967",
@@ -140,7 +141,8 @@
       "flags": [
         "adapted: sale -> Schlussverkauf",
         "Hochzeitstag listed as alias of both Hochzeit and Jahrestag; unsure whether dedupe needed"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1048",
@@ -226,7 +228,8 @@
       ],
       "flags": [
         "adapted: foreign -> aus dem Ausland (from Swiss view)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1125",
@@ -303,7 +306,8 @@
       ],
       "flags": [
         "adapted: tax time -> Steuererklärung"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1207",
@@ -377,7 +381,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1291",
@@ -451,7 +456,8 @@
       ],
       "flags": [
         "adapted: Elizabeth -> Elisabeth, Mary -> Maria, Anne -> Anna"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1391",
@@ -532,7 +538,8 @@
       "flags": [
         "dropped cluster 3 (family member, joke answer)",
         "unsure: question is humorous; 'Zimmer' answer weak"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1486",
@@ -617,7 +624,8 @@
       "flags": [
         "dropped cluster 2 (gun, unsuitable for kids)",
         "adapted: private eye -> Privatdetektiv"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1656",
@@ -683,7 +691,8 @@
       ],
       "flags": [
         "exactly 4 answers"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1730",
@@ -774,7 +783,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1809",
@@ -852,7 +862,8 @@
       ],
       "flags": [
         "merged oven into Herd (Backofen/Herd are one answer when speaking)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q1890",
@@ -933,7 +944,8 @@
       "flags": [
         "adapted: Santa -> Christkind/Samichlaus",
         "dropped cluster 5 (president, no Swiss equivalent that fits)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q2050",
@@ -1006,7 +1018,8 @@
       ],
       "flags": [
         "exactly 4 answers"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q2206",
@@ -1087,7 +1100,8 @@
       ],
       "flags": [
         "adapted: show-and-tell -> in den Kindergarten mitnehmen/zeigen (not a common Swiss school routine)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q2282",
@@ -1184,7 +1198,8 @@
       ],
       "flags": [
         "unsure: 'angeben' (brag) fits, alternative 'prahlen'"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q2365",
@@ -1255,7 +1270,8 @@
       "flags": [
         "merged 1+2: mail carrier/postman are one answer in German",
         "exactly 4 answers"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q2449",
@@ -1338,7 +1354,8 @@
       "flags": [
         "adapted: match -> Zündholz; pilot light -> Zündflamme/Gasherd",
         "unsure: cigarettes kept (mild for kids)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "train_q2531",
@@ -1429,7 +1446,8 @@
       ],
       "flags": [
         "adapted: purse -> Handtasche, pocket -> Hosentasche"
-      ]
+      ],
+      "status": "approved"
     }
   ]
 }

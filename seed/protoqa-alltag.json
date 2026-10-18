@@ -11,7 +11,7 @@
       "text": "Nennen Sie etwas, das man normalerweise tut, bevor man zur Arbeit aufbricht.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -102,7 +102,7 @@
       "text": "Nennen Sie etwas, das sich in den Haaren verfangen kann.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -201,7 +201,7 @@
       "text": "Nennen Sie ein Kleidungsstück, das man niemandem ausleihen würde.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -265,7 +265,7 @@
       "text": "Nennen Sie etwas, das Geschäfte gratis abgeben, um Kunden anzulocken.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -372,7 +372,7 @@
       "text": "Nennen Sie einen Grund, warum jemand Handschuhe trägt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -480,7 +480,7 @@
       "text": "Nennen Sie etwas, das man beim Zahnarzt macht, während man untersucht wird.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -596,7 +596,7 @@
       "text": "Nennen Sie einen Grund, warum man beim Autofahren am Strassenrand anhalten muss.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -717,7 +717,7 @@
       "text": "Nennen Sie etwas, das man kauft und das sehr lange hält.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -801,7 +801,7 @@
       "text": "Nennen Sie etwas, wodurch man abnehmen kann.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -875,7 +875,7 @@
       "text": "Nennen Sie einen Grund, weshalb man einem Kellner ein gutes Trinkgeld gibt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -937,7 +937,7 @@
       "text": "Nennen Sie einen Ort, wo man sich länger mit jemandem unterhält, der dort arbeitet.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1015,7 +1015,7 @@
       "text": "Welchen Körperteil seift man unter der Dusche zuerst ein?",
       "surveySize": 100,
       "difficulty": 3,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1093,7 +1093,7 @@
       "text": "Nennen Sie einen Grund, weshalb man ewig braucht, bis man den Supermarkt verlässt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1171,7 +1171,7 @@
       "text": "Nennen Sie etwas, das man oft auf Kredit kauft.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1258,7 +1258,7 @@
       "text": "Nennen Sie eine Kopfbedeckung aus dem Ausland.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1337,7 +1337,7 @@
       "text": "Nennen Sie ein jährliches Ereignis, auf das Sie sich nicht freuen.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1408,7 +1408,7 @@
       "text": "Nennen Sie etwas, das auf Kleider genäht wird.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1469,7 +1469,7 @@
       "text": "Nennen Sie etwas, das man so voll stopft, wie es nur geht.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1585,7 +1585,7 @@
       "text": "Nennen Sie das Erste, was Sie tun würden, wenn Sie nach 20 Jahren Schlaf aufwachen.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1662,7 +1662,7 @@
       "text": "Nennen Sie etwas, das man in Flaschen kaufen kann.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1730,7 +1730,7 @@
       "text": "Nennen Sie einen Ort in einer Grossstadt, wo man sich um Taxis streitet.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1811,7 +1811,7 @@
       "text": "Nennen Sie einen Grund, warum man sich die Nase zuhält.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1880,7 +1880,7 @@
       "text": "Nennen Sie etwas, wodurch die Haut rot wird.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1953,7 +1953,7 @@
       "text": "Nennen Sie ein Wort, das man beim Zahnarzt nicht hören möchte.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2012,7 +2012,7 @@
       "text": "Wenn Sie ein einfacheres Leben führen wollten: Was würden Sie als Erstes loswerden?",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2097,7 +2097,7 @@
       "text": "Nennen Sie eine Ausrede, mit der sich jemand an der Kasse vordrängeln will.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2198,7 +2198,7 @@
       "text": "Nennen Sie etwas zum Anziehen, für das man nie mehr als 20 Franken ausgeben sollte.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2295,7 +2295,7 @@
       "text": "Nennen Sie etwas auf der Autobahn, das sich nicht bewegt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2357,7 +2357,7 @@
       "text": "Nennen Sie das Aufregendste, was man kaufen kann.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2449,7 +2449,7 @@
       "text": "Nennen Sie einen Ort, an dem man Schliessfächer mieten kann.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2509,7 +2509,7 @@
       "text": "Nennen Sie etwas, das man um den Hals trägt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2571,7 +2571,7 @@
       "text": "Nennen Sie etwas, das Ihnen einen Schlag oder einen Energieschub geben kann.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -2658,7 +2658,7 @@
       "text": "Nennen Sie etwas, das Sie jeden Tag benutzen.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,

@@ -11,7 +11,7 @@
       "text": "Nennen Sie einen Luxus, auf den man beim Reisen verzichten muss.",
       "surveySize": 100,
       "difficulty": 3,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -114,7 +114,7 @@
       "text": "Nennen Sie eine Sportart, für die man viel Ausrüstung braucht.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -215,7 +215,7 @@
       "text": "Nennen Sie etwas, worüber sich Leute bei Fitnesstrainern beschweren.",
       "surveySize": 100,
       "difficulty": 3,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -293,7 +293,7 @@
       "text": "Nennen Sie einen Grund, weshalb jemand seinen Rückflug umbucht.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -380,7 +380,7 @@
       "text": "Nennen Sie etwas, das einen am Strand vor der Sonne schützt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -465,7 +465,7 @@
       "text": "Nennen Sie etwas, worüber man sich auf einem Kreuzfahrtschiff Sorgen machen könnte.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -562,7 +562,7 @@
       "text": "Nennen Sie etwas, das man tun kann, um zu beweisen, dass man keine Höhenangst hat.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -632,7 +632,7 @@
       "text": "Nennen Sie etwas, das Sie niemals zum Training im Fitnessstudio anziehen würden.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -718,7 +718,7 @@
       "text": "Nennen Sie einen Zaubertrick, der gefährlich wäre, wenn der Zauberer ein Schwindler wäre.",
       "surveySize": 100,
       "difficulty": 3,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -778,7 +778,7 @@
       "text": "Nennen Sie etwas, das man gewinnen kann, ohne intelligent sein zu müssen.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -881,7 +881,7 @@
       "text": "Nennen Sie etwas, das man an einem schönen Tag macht.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -943,7 +943,7 @@
       "text": "Nennen Sie eine Art von Fernsehsendung.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1015,7 +1015,7 @@
       "text": "Nennen Sie etwas ausser Fernsehen und Film, das man sich anschaut.",
       "surveySize": 100,
       "difficulty": 3,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1089,7 +1089,7 @@
       "text": "Nennen Sie etwas, das man im Urlaub in den Tropen macht.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1164,7 +1164,7 @@
       "text": "Nennen Sie etwas an einer Zeichentrickfigur, das knallbunt sein kann.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1227,7 +1227,7 @@
       "text": "Nennen Sie ein Musikinstrument mit einem traurigen Klang.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1304,7 +1304,7 @@
       "text": "Nennen Sie etwas, womit eine Comicfigur fliegen kann, ausser mit einem Flugzeug.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1385,7 +1385,7 @@
       "text": "Was könnte passieren, sodass ein Rockkonzert plötzlich abgebrochen wird?",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1446,7 +1446,7 @@
       "text": "Nennen Sie etwas, auf dem oder in dem Sie in Ihrem Leben erst ein paar Mal gefahren, geritten oder geflogen sind.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1509,7 +1509,7 @@
       "text": "Nennen Sie eine Situation, in der man eine Landkarte benutzt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,

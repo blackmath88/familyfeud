@@ -11,7 +11,7 @@
       "text": "Nennen Sie etwas, das man wahrscheinlich macht, wenn man Milch, Eier, Zucker und Rahm kauft.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -75,7 +75,7 @@
       "text": "Nennen Sie ein Gemüse, das ungefähr so gross ist wie Ihr Kopf.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -167,7 +167,7 @@
       "text": "Nennen Sie etwas, das eine Sportlerin nicht in ihrem Kühlschrank hat.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -237,7 +237,7 @@
       "text": "Nennen Sie ein beliebtes Gericht mit Käse.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -340,7 +340,7 @@
       "text": "Nennen Sie etwas, das man im Supermarkt im selben Regal wie die Cornflakes findet.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -441,7 +441,7 @@
       "text": "Nennen Sie etwas, das man braucht, um eine Pizza zu machen.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -533,7 +533,7 @@
       "text": "Nennen Sie etwas, das man auf Pasta gibt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -596,7 +596,7 @@
       "text": "Nennen Sie etwas Essbares, das man sich von den Fingern leckt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -712,7 +712,7 @@
       "text": "Nennen Sie etwas, das dickflüssig aus der Flasche oder dem Behälter fliesst.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -785,7 +785,7 @@
       "text": "Nennen Sie einen Aufschnitt, den man aufs Brot legt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -863,7 +863,7 @@
       "text": "Nennen Sie etwas, das man vor einer Zahnkontrolle nicht essen sollte.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -938,7 +938,7 @@
       "text": "Ein Kind führt sein eigenes Restaurant. Nennen Sie etwas, das auf der Speisekarte stehen könnte.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,

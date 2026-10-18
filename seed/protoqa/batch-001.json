@@ -95,7 +95,8 @@
       "flags": [
         "adapted: cluster 3 contained an adult item (virginity), mapped only as Beruf/Lohn/Religion",
         "dropped cluster 6 (underwear, 1 vote, unsuitable)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q2",
@@ -192,7 +193,8 @@
       ],
       "flags": [
         "dropped clusters 6 (discussion) and 7 (tuition fees, not relevant in Switzerland)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q3",
@@ -290,7 +292,8 @@
         "dropped cluster 1 (adult content)",
         "dropped cluster 6 (cross/bible: monks do own these)",
         "unsure: cluster 4 contained 'have sex', mapped only as Ehefrau/Beziehung"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q5",
@@ -389,7 +392,8 @@
       "flags": [
         "merged hygiene (teeth, shower, toilet) into one answer as in the source cluster",
         "dropped clusters 6 (jogging), 7 (pray), 1 vote each"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q6",
@@ -459,7 +463,8 @@
       "flags": [
         "adapted: pie -> Wähe (Swiss equivalent)",
         "unsure: cluster 2 mixes ice cream, custard, flan; labelled Glace"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q7",
@@ -559,7 +564,8 @@
       ],
       "flags": [
         "adapted: zucchini -> Zucchetti (Swiss)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q8",
@@ -671,7 +677,8 @@
       "flags": [
         "dropped cluster 4 (restaurant/baggage/hotel: incoherent, would be a luxury you gain rather than give up)",
         "unsure: source question is vague, answers overlap (Bett/Komfort)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q9",
@@ -782,7 +789,8 @@
       "flags": [
         "adapted: hockey -> Eishockey (aliases keep plain hockey)",
         "unsure: Fussball (soccer) as 'lots of equipment' is odd but is a top-3 source cluster"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q10",
@@ -884,7 +892,8 @@
       "flags": [
         "adapted: clusters are broad mixes; labelled by dominant theme",
         "unsure: garage conversion is more common in the US"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q11",
@@ -1011,7 +1020,8 @@
       ],
       "flags": [
         "unsure: clusters 5 and 6 are loose mixes"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q12",
@@ -1123,7 +1133,8 @@
       ],
       "flags": [
         "dropped cluster 7 (fingers, 1 vote)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q16",
@@ -1237,7 +1248,8 @@
         "dropped cluster 7 (soccer/chess, nonsense)",
         "unsure: cluster 5 is a mix of shredder, coffee machine, vending machine; labelled Aktenvernichter",
         "adapted: Hefter (Swiss word for stapler)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q17",
@@ -1313,7 +1325,8 @@
       "flags": [
         "adapted: gendered 'her' kept as Sportlerin",
         "unsure: only 4 clusters; answers like Kleidung/Pokale are jokes in the source"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q18",
@@ -1382,7 +1395,8 @@
       ],
       "flags": [
         "adapted: bra/panties wording softened to Unterwäsche for kids"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q19",
@@ -1484,7 +1498,8 @@
         "dropped cluster 6 (family emergency/elders, vague)",
         "adapted: Teleton removed, Red Cross kept",
         "unsure: cluster 5 mixes death and AIDS; labelled Aidshilfe"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r1q20",
@@ -1600,7 +1615,8 @@
       "flags": [
         "adapted: plastic bag -> Tragtasche (Swiss word)",
         "dropped cluster 7 (iPhone, 1 vote)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q3",
@@ -1713,7 +1729,8 @@
         "adapted: mac and cheese -> Käsemakkaroni / Älplermagronen",
         "dropped cluster 6 (cachapa, unknown here)",
         "unsure: cluster 3 (pasty/cheesecake) mapped as Käsekuchen"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q4",
@@ -1831,7 +1848,8 @@
       "flags": [
         "merged 2+7: hygiene/surgery/germs are one answer in German",
         "unsure: cluster 0 mixes cold and hot (grabbing something hot); labelled Kälte"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q5",
@@ -1945,7 +1963,8 @@
       ],
       "flags": [
         "merged 3+5: talking and communication/calls are one answer in German"
-      ]
+      ],
+      "status": "approved"
     }
   ]
 }

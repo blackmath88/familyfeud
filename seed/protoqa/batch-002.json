@@ -122,7 +122,8 @@
       ],
       "flags": [
         "unsure: cluster 1 mixes toilet paper with toothbrush/toothpaste/soap, labelled by the first"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q7",
@@ -244,7 +245,8 @@
         "cluster 0 is a catch-all of misbehaviour; labelled by its most common answer (jumping on beds)",
         "adapted: cluster 1 labelled Rauchen, Alkohol (drugs kept in aliases only)",
         "cluster 3 includes rob/kill/steal, labelled Stehlen"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q8",
@@ -350,7 +352,8 @@
       ],
       "flags": [
         "dropped cluster 6 (programmer, 1 vote): not a convincing night job"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q9",
@@ -435,7 +438,8 @@
       "flags": [
         "dropped cluster 4 (touching / bad smell / abuse): unsuitable for kids",
         "dropped clusters 6 and 7 (character, clothing; 1 vote each)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q10",
@@ -553,7 +557,8 @@
       "flags": [
         "dropped cluster 7 (sex, 3 votes): unsuitable for kids",
         "unsure: cluster 6 is a mix (cry, pajamas, fart, laugh) labelled Furzen"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q12",
@@ -667,7 +672,8 @@
       "flags": [
         "dropped cluster 7 (courtyard/land/roof): not purchasable items",
         "unsure: clusters 2 and 5 are loose catch-alls"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q15",
@@ -778,7 +784,8 @@
       "flags": [
         "merged 3+7: Kindheit and Jugend as one answer",
         "unsure: cluster 2 (names/age) is odd"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q18",
@@ -862,7 +869,8 @@
         "adapted: 'Name something specific that gets jumped' reworded to 'Nennen Sie etwas, das hüpft'",
         "dropped clusters 4, 5, 7 (fence, trampoline, car battery): things that get jumped over/on, do not fit the reworded question",
         "unsure: Basketball answer is weak after rewording"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q20",
@@ -973,7 +981,8 @@
         "adapted: cookies -> Guetzli, oats/grains -> Haferflocken",
         "dropped cluster 7 (spoons/signs)",
         "unsure: milk is often in the chilled aisle in CH"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q21",
@@ -1074,7 +1083,8 @@
       "flags": [
         "dropped cluster 6 (pasta): not a pizza ingredient",
         "unsure: pepperoni -> Salami; note 'peperoni' means bell pepper in Swiss German, kept as alias only"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q25",
@@ -1185,7 +1195,8 @@
       "flags": [
         "dropped cluster 4 (allergies, 8 votes): direction of the answer is unclear",
         "cluster 0 contains some noise (dogs are friendly)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q26",
@@ -1257,7 +1268,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q27",
@@ -1382,7 +1394,8 @@
       ],
       "flags": [
         "unsure: patient cannot realistically talk or use a phone during the exam, but those are the survey answers"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q30",
@@ -1510,7 +1523,8 @@
           ]
         }
       ],
-      "flags": []
+      "flags": [],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q31",
@@ -1581,7 +1595,8 @@
         "dropped cluster 4 (parrots/turkeys): birds excluded by the question",
         "dropped clusters 6, 7 (lion/tiger, dog): not caged pets",
         "unsure: only 4 answers remain, no guinea pig cluster in data (kept as alias of Hamster)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q32",
@@ -1664,7 +1679,8 @@
         "dropped cluster 1 (looks, skin colour, race, smell): discriminatory content, unsuitable for kids",
         "dropped clusters 6, 7 (social status, sex of child; 1 vote each)",
         "unsure: clusters 0 and 4 overlap (fighting/hitting vs. Streit)"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q35",
@@ -1751,7 +1767,8 @@
         "dropped cluster 3 (police/military/FBI): government, contradicts the question",
         "dropped cluster 5 (engineer etc.): incoherent",
         "unsure: cluster 4 (caretaker/doctor) is a weak fit for 'power'"
-      ]
+      ],
+      "status": "approved"
     },
     {
       "protoqaId": "r2q37",
@@ -1824,7 +1841,8 @@
         "dropped cluster 2 (hypocrisy, slurs, homophobia): offensive wording and incoherent, 11 votes",
         "dropped clusters 5, 6 (remoteness/job, belch): no clear answer",
         "unsure: only 4 answers; cluster 0 overlaps with cluster 3 (infidelity with girlfriend)"
-      ]
+      ],
+      "status": "approved"
     }
   ]
 }

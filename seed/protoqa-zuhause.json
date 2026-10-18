@@ -11,7 +11,7 @@
       "text": "Nennen Sie etwas, in das Leute ihre Garage umbauen.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -105,7 +105,7 @@
       "text": "Nennen Sie etwas im Haushalt, das man oft ersetzen muss.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -219,7 +219,7 @@
       "text": "Nennen Sie etwas, das man für ein Haus kauft, aber nicht für eine Wohnung.",
       "surveySize": 100,
       "difficulty": 3,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -324,7 +324,7 @@
       "text": "Nennen Sie etwas, das man absichtlich kaputt macht.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -420,7 +420,7 @@
       "text": "Nennen Sie etwas, das niemand bei sich zu Hause haben will.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -493,7 +493,7 @@
       "text": "Was ist das Schäbigste, was Sie besitzen?",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -567,7 +567,7 @@
       "text": "Nennen Sie etwas im Haus, das man nicht eingeschaltet lassen sollte, wenn man weggeht.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -639,7 +639,7 @@
       "text": "Nennen Sie etwas, das man mit einem Zündholz anzündet.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -715,7 +715,7 @@
       "text": "Nennen Sie einen Ort, an dem Sie Ihre Zahnbürste nicht aufbewahren möchten.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -799,7 +799,7 @@
       "text": "Nennen Sie etwas, das man braucht, um eine Einfahrt zu belegen.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -855,7 +855,7 @@
       "text": "Nennen Sie etwas, das an der Wand klebt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -917,7 +917,7 @@
       "text": "Nennen Sie einen Ort im Haus, wo sich ein kleines Kind ein Monster versteckt vorstellt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -976,7 +976,7 @@
       "text": "Was in Ihrem Zuhause würden Sie am meisten vermissen, wenn es plötzlich weg wäre?",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1079,7 +1079,7 @@
       "text": "Nennen Sie etwas aus der Wäsche, das sich kaum ordentlich falten lässt.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1142,7 +1142,7 @@
       "text": "Nennen Sie etwas, das man absichtlich versteckt und dann nicht mehr findet.",
       "surveySize": 100,
       "difficulty": 2,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
@@ -1215,7 +1215,7 @@
       "text": "Nennen Sie eine Hausarbeit, die man am häufigsten erledigt.",
       "surveySize": 100,
       "difficulty": 1,
-      "status": "draft",
+      "status": "approved",
       "answers": [
         {
           "rank": 1,
