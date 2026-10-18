@@ -3,7 +3,8 @@ import { gameReducer, initialGameState } from '../../game/reducer';
 import type { GameAction, GameState } from '../../game/types';
 import { parseGameState, serializeGameState } from './storage';
 
-const STORAGE_KEY = 'fq:active-game';
+// v2: free-for-all format. Older team-based saves live under the old key and are ignored.
+const STORAGE_KEY = 'fq:active-game-v2';
 export const ACTIVE_GAME_ID_KEY = 'fq:active-game-id';
 
 interface GameContextValue {
@@ -15,8 +16,9 @@ const GameContext = createContext<GameContextValue | null>(null);
 
 function restore(): GameState {
   try {
+    localStorage.removeItem('fq:active-game'); // legacy team-format save
     const parsed = parseGameState(localStorage.getItem(STORAGE_KEY));
-    return parsed?.gameId ? parsed : initialGameState;
+    return parsed?.gameId && Array.isArray(parsed.config?.players) ? parsed : initialGameState;
   } catch {
     return initialGameState;
   }

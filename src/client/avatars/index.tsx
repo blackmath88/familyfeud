@@ -1,6 +1,8 @@
 // Monochrome pixel-art animal avatars. Single colour (currentColor) so the board can tint them amber.
 // API is shared by setup, host and board; the artwork lives in this folder.
 
+import { HALVES, toPath } from './art';
+
 export interface AvatarInfo {
   id: string;
   name: string; // German display name
@@ -22,11 +24,13 @@ export interface AvatarProps {
   title?: string;
 }
 
-// Placeholder until the artwork lands: a filled square in currentColor.
+const PATHS: Record<string, string> = Object.fromEntries(Object.entries(HALVES).map(([id, half]) => [id, toPath(half)]));
+
+// 16x16 pixel creature in currentColor; eyes and details are holes, so any tint works.
 export function Avatar({ id, size = '1em', className, title }: AvatarProps) {
   return (
     <svg className={className} width={size} height={size} viewBox="0 0 16 16" shapeRendering="crispEdges" role="img" aria-label={title ?? AVATARS.find((avatar) => avatar.id === id)?.name ?? id}>
-      <rect x="2" y="2" width="12" height="12" fill="currentColor" />
+      <path d={PATHS[id] ?? PATHS.fuchs} fill="currentColor" />
     </svg>
   );
 }
