@@ -14,7 +14,7 @@ const valid: QuestionInput = {
 };
 
 const validGame: GameConfig = {
-  title: 'FAMILIEN-QUIZ', teams: [{ name: 'A', players: ['Anna'] }, { name: 'B', players: ['Beat'] }],
+  title: 'FAMILIEN-QUIZ', players: [{ name: 'Anna', avatar: 'fuchs' }, { name: 'Beat', avatar: 'igel' }],
   rounds: 3, multipliers: [1, 1, 3], packIds: ['beispiel'], allowRepeats: false, hostSeesAnswers: false,
   voice: { enabled: false, lang: 'de-CH', wakeWord: 'antwort' }, llm: { enabled: false, autoAcceptAt: null },
 };
@@ -140,7 +140,9 @@ describe('worker routing', () => {
   });
 
   it('rejects incomplete or mismatched game configurations before touching D1', async () => {
-    for (const body of [{ config: {}, questionIds: ['1'] }, { config: validGame, questionIds: ['1', '2'] }]) {
+    for (const body of [{ config: {}, questionIds: ['1'] }, { config: validGame, questionIds: ['1', '2'] },
+      { config: { ...validGame, players: [] }, questionIds: ['1', '2', '3'] },
+      { config: { ...validGame, players: Array.from({ length: 11 }, (_, i) => ({ name: `P${i}`, avatar: 'fuchs' })) }, questionIds: ['1', '2', '3'] }]) {
       const response = await app.request('/api/games', {
         method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body),
       }, {} as Parameters<typeof app.request>[2]);
