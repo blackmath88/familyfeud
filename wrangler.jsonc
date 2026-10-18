@@ -11,7 +11,7 @@
     {
       "binding": "DB",
       "database_name": "familien-quiz",
-      "database_id": "local-only",
+      "database_id": "85fcc049-4f76-45e9-8332-470e33896d6d",
       "migrations_dir": "db/migrations"
     }
   ],

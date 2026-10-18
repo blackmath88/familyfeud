@@ -13,6 +13,8 @@
     "smoke": "tsx scripts/smoke.ts",
     "db:migrate": "wrangler d1 migrations apply familien-quiz --local",
     "db:seed": "tsx scripts/seed-d1.ts",
+    "db:migrate:remote": "wrangler d1 migrations apply familien-quiz --remote",
+    "db:seed:remote": "tsx scripts/seed-d1.ts --remote",
     "deploy": "wrangler deploy"
   },
   "dependencies": {

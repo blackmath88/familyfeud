@@ -29,7 +29,8 @@ const tempDirectory = path.join(root, '.wrangler', 'tmp');
 await mkdir(tempDirectory, { recursive: true });
 const output = path.join(tempDirectory, 'seed.sql');
 await writeFile(output, `${statements.join('\n')}\n`);
-const result = spawnSync('npx', ['wrangler', 'd1', 'execute', 'familien-quiz', '--local', '--file', output], { cwd: root, stdio: 'inherit' });
+const target = process.argv.includes('--remote') ? '--remote' : '--local';
+const result = spawnSync('npx', ['wrangler', 'd1', 'execute', 'familien-quiz', target, '--file', output], { cwd: root, stdio: 'inherit' });
 if (result.status !== 0) process.exit(result.status ?? 1);
 console.log(`${files.length} Paketdatei(en) validiert und geladen.`);
 
