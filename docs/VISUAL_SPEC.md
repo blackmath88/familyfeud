@@ -1,217 +1,113 @@
-# Visual spec — v2
+# Visual spec — v3 (amber monochrome, player podiums)
 
-**CRT board inside a playful 2000s game-show set.**
+**Warm amber CRT board inside a playful game-show set, with one podium per player.**
 
-The inner screen retains the 1990s German CRT board. The surrounding studio adds
-the party: warm bulbs, colourful light, glossy reflections and oversized team
-podiums. The screen is the calm, readable centre inside a lively set.
+The inner screen is a 1990s-style monochrome amber phosphor display. The surrounding studio adds
+the party: gold bulb marquee, violet set, light bars, reflective floor and a row of player podiums.
+The screen is the calm, readable centre (decision 17 supersedes the grey screen and lime bars of v2).
 
 ## References and scope
 
-- `docs/reference/board-original.png`: preserve the screen look — CRT, amber
-  monospace, dotted leaders, hidden `--` values and the lime total bar.
-- `docs/reference/title-wall-original.png`: pixel-lettering mood only; keep our
-  own **FAMILIEN-QUIZ** identity.
-- `docs/reference/set-us-2000s.png`: reference for bulb-studded arches, chase lights,
-  orange/gold against electric blue, reflective floor and big team name plates.
-  Present and visually inspected at source commit
-  `e99033580d133b02ccdf789e22ea2b01eb08c928` (image blob
-  `962586c0ff5b1efe1afddac93543021b2e85723f`).
+- `docs/reference/board-original.png`: CRT mood, VT323 monospace, dotted leaders, hidden `--` values.
+- `docs/reference/title-wall-original.png`: pixel-lettering mood only; keep our own **FAMILIEN-QUIZ**.
+- `docs/reference/set-us-2000s.png`: atmosphere only (bulb arches, chase lights, glossy floor).
+  Never reproduce its logo, oval board outline or the RTL logo.
 
-Use the 2000s US Family Feud set for atmosphere only. Do not reproduce its logo,
-oval board outline or colours arranged as a brand mark, or the RTL logo.
-Use our own rounded rectangular marquee and pixel lettering.
+Board code: `src/client/board/` (`BoardStage.tsx`, `board.css`, `demoFixtures.ts`),
+`src/client/routes/Board.tsx`, `src/client/audio/sfx.ts`. No image or audio assets; avatars are the
+code-drawn SVGs from `src/client/avatars` rendered in `currentColor`.
 
-This redirect belongs to **Lane B**: `src/client/board/`,
-`src/client/routes/Board.tsx`, `src/client/audio/`, and this document.
-**Do not change `src/game/types.ts` or the /host visual specification.**
-All effects use CSS, or one small canvas for bulbs if measured CSS cost warrants
-it. No new image assets: references are comparison material, not stage textures.
+## Stage layout (`/board`)
 
-## Stage & Set (`/board`)
-
-The page is a 16:9 studio scene, replacing the plain black surround.
+Everything sits in a 16:9 frame (`.board-frame`, `container-type: size`); sizes use `cqw`, so 1920×1080
+and 1280×720 look identical. Non-16:9 screens letterbox onto the studio gradient.
 
 | Layer | Treatment |
 | --- | --- |
-| Studio | Deep blue-to-violet gradient, soft star field or haze made with CSS gradients |
-| Light bars | Orange/amber and cyan bars behind the board; slowly pulsing, never covering text |
-| Marquee | Rounded rectangular warm-gold frame with a perimeter of round glowing bulbs |
-| CRT | Unchanged phosphor screen, yellow round bar, dotted answer rows and lime total |
-| Podiums | Team A to the left, Team B to the right; prominent name plates and LED-style scores |
-| Floor | Bottom approximately 15% of the scene; blurred, faded vertical mirror of the board |
+| Studio | Indigo-to-violet gradient, faint warm star field |
+| Light bars | Amber bar left, violet/lavender bar right; slow breathe, never over text |
+| Marquee | Gold rounded rectangle, 48 round bulbs, top 3 %, 74 cqw wide, 67 % high |
+| CRT | Amber monochrome screen inside a dark bronze bezel |
+| Podiums | One card per player across the bottom (bottom 2 %, 23 % high), over the floor |
+| Floor | Bottom 26 %; blurred, faded amber mirror of the marquee (decorative, `aria-hidden`) |
 
-The floor reflection is decorative and `aria-hidden`, contains no interactive
-controls or duplicate IDs, and never starts a second set of audio/event effects.
-Render it from the same safe `BoardView` data. Do not duplicate a live component
-that would replay sounds. It remains visible with reduced motion enabled.
+The floor reflection is pure CSS (no duplicated live component), so it never triggers sounds.
 
-At 1280×720 reserve space for all eight answers, the question and lime bar first.
-Fit podiums in the side/lower stage space without covering or shrinking CRT text
-to make room for decoration. There is no numeric minimum font size in v1 and no
-implemented baseline yet: establish and record a readable baseline in Phase 0/B
-screenshots, then preserve it. Use the original reference for visual comparison.
-No scrolling, clipping, logo-shaped oval or stage artwork over the screen.
+## Tokens (scoped under `.board-stage`)
 
-### Tokens (CSS custom properties)
+Every board rule is scoped under `.board-stage` and board keyframes are prefixed `board-`, so
+`board.css` (bundled for all routes) never restyles /host or /setup.
 
-Scope stage styles under the board root so they do not restyle /host.
-
-| Token | Value | Use |
+| Token | Value | Use / contrast on `--screen` |
 | --- | --- | --- |
-| `--stage-1` | `#0c1440` | studio gradient start |
-| `--stage-2` | `#2a0f4a` | studio gradient end |
-| `--neon-amber` | `#ffb02e` | warm light bars |
-| `--neon-cyan` | `#3fd6ff` | cool light bars |
-| `--gold` | `linear-gradient(180deg, #f2c14e, #b8862b)` | marquee frame |
-| `--bulb-on` | `#fff2c4` | lit round bulbs |
-| `--bulb-off` | `#5a4a2a` | unlit round bulbs |
-| `--team-a` | `#ff8a1f` | team A podium and win chase |
-| `--team-b` | `#2fa8ff` | team B podium and win chase |
-| `--bar-yellow` | `#e6e021` → `#f4ef5a` | existing round/status bars, scanline stripes |
-| `--screen` | `#2a2b29` | CRT background |
-| `--phosphor` | `#efe7b0` | screen text and dotted leaders |
-| `--phosphor-dim` | `#efe7b0` at 35% | end-revealed answers and hidden placeholders |
-| `--lime` | `#d4e83a` → `#b8cc1c` | total bar |
-| `--lime-ink` | `#1d1f12` | total digits |
-| `--strike` | `#e0322a` | strike boxes and strike flash |
-| `--led` | `#e8e02a` | title lettering on |
-| `--led-off` | `#2a2a14` | title lettering off |
+| `--screen` | `#120c06` | CRT background (radial `#22160a` centre → `#0a0603` edge) |
+| `--amber` | `#ffb43a` | main phosphor text, points, LED digits — 10.9:1 (≥ 9.9:1 at centre) |
+| `--amber-hot` | `#ffe9c0` | white-hot: question, revealed labels, current player, overlays — 16.3:1 |
+| `--amber-mid` | `#e39a32` | rank numbers, secondary labels — 8.3:1 |
+| `--amber-dim` | `#b98336` | hidden rows/dots, `end` answers, off pips — 5.9:1 (≥ 5.3:1 at centre) |
+| `--amber-ink` | `#1c1004` | dark text on inverted amber bars — 10.5:1 |
+| `--glow` | `0 0 .06em` amber + `0 0 .28em` 32 % | tight phosphor glow; no wide blur |
+| `--neon-amber` / `--neon-violet` | `#ffb02e` / `#a77bff` | light bars |
 
-The old grey outer frame and black page background are superseded. The CRT
-palette is unchanged. A static shadow or bevel can provide depth to the gold
-frame; avoid animating full-screen blur or large box shadows every frame.
+## CRT screen
 
-### Bulb modes and existing event contract
+- **VT323**, uppercase. Rows: `N.` + label + dotted leader + finder avatar + right-aligned points.
+  Hidden row: `N.` + dots + `--`; hidden slots never carry labels or points (fixtures, DOM, aria).
+- Answer size scales with row count (2.9 cqw for 4 rows … 2.2 cqw for 8). No scrolling.
+- Round bar and total bar are **inverted amber** (dark ink on amber scanline stripes).
+  Round bar: `RUNDE n/N · ×m` and `WIR HABEN 100 LEUTE GEFRAGT`. Total bar: `SUMME` + round pot.
+- Status line above the total bar: live transcript (`» …`), `SCHON GENANNT` or `RUNDE BEENDET`.
+- Bottom strip: `<avatar> ANNA IST DRAN`, miss-streak pips (`lapLength` boxes, `missStreak` filled,
+  label `OHNE TREFFER`, playing only) and the mic lamp.
+- Scanlines 2 px / 2 px at ~16 %; vignette; 8 s flicker (off with reduced motion).
+- Miss: one white-hot ✕ stamp over a darkened screen for ~0.9 s. Duplicate: inverted
+  `SCHON GENANNT` plate for ~1.5 s. Both stay in the amber family (no red/yellow).
+- Round end: total bar shows `RUNDENSIEG <avatar> ANNA +96` (or `GLEICHSTAND`, `KEINE PUNKTE`);
+  remaining answers reveal dimmed in sequence.
+- Game over: `ENDSTAND`, the winner avatar(s) large in a glowing frame, `ANNA GEWINNT` or
+  `UNENTSCHIEDEN` with the tied names, then the final standings (two columns above five players).
+- Title wall: our own large VT323 lettering **FAMILIEN / QUIZ** in amber, `DRÜCKT N ZUM START`.
 
-`idle` is a renderer mode, **not** a new `BoardEvent` variant. Resolve modes
-from the existing `BoardView.lastEvent` and phase; do not change shared types.
+## Player podiums
+
+- A centred row of cards; width `min(15.5 cqw, fit)`; at 9–10 players a compact variant
+  (smaller avatar, name and digits). Names shrink to fit, then ellipsis.
+- Card: dark bronze arcade panel with bevel, corner screws and a foot; rank badge top-left
+  (`1.` gold-inverted); avatar in a small amber CRT window; name plate (bold sans, uppercase);
+  score in a recessed LED window, VT323, 3 digits with dimmed leading zeros.
+- Current player: lifted, glowing amber frame, `DRAN` tab; others slightly dimmed.
+- Reveal: `+points` pops over the guesser's card (~1.6 s) and the LED score counts up.
+- Round end: every card shows its round gain chip (top-right); leaders lifted with `RUNDENSIEG` tab.
+- Game over: winners lifted with a pulsing `SIEG` tab and warmer panel.
+
+## Bulb modes
+
+`idle`, `reveal`, `miss`, `roundEnd`, `gameOver` are renderer modes derived from `lastEvent` + phase.
 
 | Mode | Trigger | Standard motion | Reduced motion |
 | --- | --- | --- | --- |
-| `idle` | No fresh transient event | Slow perimeter chase | Static warm bulbs |
-| `reveal` | Fresh `reveal` event | Quick sparkle, then idle | Static bright highlight |
-| `strike` | Fresh `strike` event | All bulbs flash red exactly twice, then idle | Static red state cue, no flashes |
-| `roundWin` | Fresh `roundWin` event | Fast chase in `lastEvent.team` colour | Static winner-colour bulbs |
-| `gameOver` | `gameOver` phase/event | Full rainbow chase | Static rainbow ring |
+| `idle` | no fresh event | slow warm chase | static warm bulbs |
+| `reveal` | fresh `reveal` | white sparkle on every third bulb, 0.8 s | static highlight |
+| `miss` | fresh `miss` (or a lap-ending miss) | all bulbs flash white-hot twice | static white |
+| `roundEnd` | fresh `roundEnd` | fast chase, alternate bulbs white | static alternating |
+| `gameOver` | `gameOver` phase/event | gold chase with white sparkles | static gold + white |
 
-Transient effects expire locally; a retained `lastEvent` must not make a strike
-flash or reveal sound repeat on every snapshot. Use `seq` to deduplicate within
-the connected game. Treat the first snapshot after reconnect as state restoration,
-not a backlog of sounds. Clear local effect state on a new game/connection.
-Undo/restored snapshots must not replay old events.
-
-`duplicate` shows “SCHON GENANNT”; only the confirmed `strike` event causes the
-red flash. `steal` retains its yellow “KLAUEN!” cue without inventing another
-bulb mode. Round intro is detected from the phase/round transition, since the
-contract has no `roundIntro` event.
-
-### Podiums (replace the old score boxes)
-
-- Two podiums left/right of the board. Large bold sans-serif name plate, white
-  text on the team's colour; score displayed as an LED-style counter.
-- Team A: warm orange `--team-a`. Team B: electric blue `--team-b`.
-- Light the podium and its edge bulbs when `teams[i].hasControl` is true.
-- Keep strikes, current player, mic lamp and live transcript in a compact status
-  strip associated with the screen. They remain visible and do not occupy rows.
-- Winning team podium celebrates on round win; retain legibility during score
-  changes. Control and winner are distinct states.
-- Long names wrap or truncate in the name plate rather than compressing the CRT.
-
-### Face-off buzzer moment
-
-During `faceOff`, show two small dot-matrix-light pillars under the board.
-Light the active answering team's pillar from `BoardView.activeTeam`; the host
-marks the responding side through the existing face-off action. Do not add
-physical/phone buzzers or a new field to `types.ts`.
-
-This is a visual cue for the selected answering team, not independently measured
-buzzer hardware. `activeTeam === null` leaves both pillars neutral. Hide the
-pillars outside face-off.
-
-## CRT screen (preserved)
-
-### Type and structure
-
-- **VT323**, fallback `"Courier New", monospace`.
-- Uppercase screen copy. Rows: `N.` + label + dotted leader + right-aligned points.
-- Hidden row: `N.` + dotted leader + `--`. Hidden slots must not acquire labels
-  or points from fixtures, DOM attributes, reflection data or aria text.
-- Render 4–8 rows; no scroll. Lime digits approximately 2.5× the row size.
-- Keep the existing yellow round information bar, typed question, SUMME and
-  lime total bar. Do not recolour the inner screen with team colours.
-
-### CRT treatment
-
-- Scanlines: repeating 2px dark / 2px transparent bands at about 12% opacity.
-- Text glow: `0 0 2px var(--phosphor), 0 0 8px rgba(239,231,176,.35)`.
-- Radial vignette; subtle opacity 0.97–1 flicker over 8s.
-- Reduced motion disables flicker completely.
-
-### Screen motion
-
-- Question: typewriter, approximately 30ms/character; tick every second character.
-- Reveal: label types at approximately 40ms/character, points count up, then ding.
-  SUMME and lime total count up after the points land.
-- Strike: red ✕ overlay for 900ms, then corresponding strike box remains red.
-- Round end: remaining hidden answers reveal in sequence, dimmed and without
-  adding points; score award remains the reducer's responsibility.
-- Steal: yellow “KLAUEN! TEAM …” status cue.
-- Reduced motion: instant text/counts, static state cues; no blinking or pulsing.
-
-## Title wall
-
-Keep our own pixel lettering **FAMILIEN-QUIZ** inside the gold bulb marquee
-against the studio gradient, replacing the plain black backdrop.
-
-Use the existing 5×7-style lettering idea and LED on/off colours, rendered with
-CSS or the permitted small canvas. No original show logo, target/disc shape or
-oval board silhouette. Normal motion may sweep the lettering on and chase the
-border; reduced motion shows the completed lettering and static bulbs.
-
-Round intro shows “RUNDE n” and the multiplier. Game over shows the winning
-team, or a clear “UNENTSCHIEDEN” state for a tie; the marquee uses rainbow mode.
-Never select an arbitrary winner colour when `winner === null`.
-
-## Sound
-
-WebAudio synthesis only; preserve tick, reveal ding, strike buzzer and soft
-end-reveal sounds. Add:
-
-- Round intro: short upbeat rising major arpeggio.
-- Round win: cheerful “ta-da”.
-- Round end: light filtered-noise crowd swell that fades away, no samples.
-
-Audio follows the same event/phase deduplication as visuals. Do not play on
-every render, in the reflection or as catch-up after reconnect.
-Respect existing volume/mute behavior and browser gesture requirements. Demo
-mode may offer a clearly labelled “Ton aktivieren” button; no /host redesign is
-part of this redirect. When autoplay is blocked, visual playback still works.
-Reduced motion does not override mute preferences.
+Events: `reveal` → ding + count-up ticks + pop; `miss` → buzzer + ✕; `duplicate` → two dull blips
++ plate; `roundEnd` → ta-da + crowd (a clearing hit first plays its reveal, a full lap of misses first
+plays the miss); `gameOver` → rising chord swell; round intro → arpeggio + typewriter ticks.
+Deduplicate by `seq`; the first snapshot after (re)connect restores state silently; re-sent snapshots
+never restart effects; mute (`fq:muted`) and the "Ton aktivieren" unlock apply. Reduced motion: no
+chase/flicker/typewriter/float; pops and overlays are static; counts are instant.
 
 ## Demo and acceptance
 
-`/board?demo=1` cycles safe hard-coded `BoardView` fixtures with arrow keys.
-Fixtures cover setup/title, round intro, both face-off teams, reveal, playing,
-each strike count, duplicate, steal, both round winners, game over and a tie.
-Include 4/6/8 answers and long team names. Label demo state/mode outside the CRT
-or in a collapsible demo-only panel.
+`/board?demo=1` cycles fixtures with arrow keys (compact panel top-left): title, round intro,
+playing with 2/4/8/10 players and 4/6/8 answers, reveal (4 and 10 players), miss streak 2/4 and 4/6,
+duplicate, round end with a leader and a tie, game over single winner and tie.
 
-- [ ] Every bulb mode is observable and returns to its correct resting state.
-- [ ] Repeated identical snapshots do not replay animation/audio.
-- [ ] All rows, question and total are readable at 1280×720 and 1920×1080.
-- [ ] Reduced motion is tested: no chase, pulse, flicker, flashing or typewriter;
-      floor reflection stays.
-- [ ] Side-by-side CRT check against `board-original.png`.
-- [ ] Side-by-side studio mood check against `set-us-2000s.png`: layered blue
-      light panels, warm perimeter bulbs, oversized name plates and glossy floor;
-      do not reproduce its oval silhouette or logos.
-- [ ] Capture screenshots of title, eight-answer board, strike, face-off and
-      game over, plus one reduced-motion state.
-- [ ] Target sustained 60fps on a normal laptop driving a TV over HDMI. Record
-      hardware/browser/display resolution and a performance trace; a headless
-      screenshot or CSS inspection alone is not proof of this target.
-- [ ] Confirm no host redesign, shared-type change, copied logo or new image asset.
+- [x] Readable at 1280×720 and 1920×1080; no overflow or scrolling (Playwright screenshots).
+- [x] Contrast: main text ≥ 7:1, dimmed/hidden ≥ 4.5:1 (computed, see tokens).
+- [ ] Sustained 60 fps on the real TV laptop over HDMI (not measured headless).
 
 ## Host screen (`/host`)
 
