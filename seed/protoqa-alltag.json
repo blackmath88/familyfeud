@@ -1,0 +1,2742 @@
+{
+  "pack": {
+    "id": "alltag",
+    "name": "Alltag",
+    "source": "protoqa"
+  },
+  "questions": [
+    {
+      "id": "pqa-r1q5",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man normalerweise tut, bevor man zur Arbeit aufbricht.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Zähne putzen",
+          "points": 44,
+          "aliases": [
+            "zähneputzen",
+            "duschen",
+            "dusche",
+            "waschen",
+            "aufs klo",
+            "toilette",
+            "morgentoilette",
+            "baden"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Frühstücken",
+          "points": 31,
+          "aliases": [
+            "frühstück",
+            "essen",
+            "kaffee trinken",
+            "kaffee",
+            "etwas essen",
+            "zmorge"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Anziehen",
+          "points": 7,
+          "aliases": [
+            "sich anziehen",
+            "umziehen",
+            "kleider",
+            "kleider anziehen",
+            "sich kleiden"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schlüssel nehmen",
+          "points": 7,
+          "aliases": [
+            "schlüssel",
+            "abschliessen",
+            "tür zumachen",
+            "tür abschliessen",
+            "licht löschen",
+            "handy einpacken",
+            "haus abschliessen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Haare kämmen",
+          "points": 5,
+          "aliases": [
+            "kämmen",
+            "bürsten",
+            "spiegel",
+            "in den spiegel schauen",
+            "frisieren",
+            "schminken"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Verabschieden",
+          "points": 4,
+          "aliases": [
+            "tschüss sagen",
+            "auf wiedersehen sagen",
+            "abschied nehmen",
+            "winken",
+            "küssen",
+            "adieu sagen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q5\",\"en\":\"Name something that people usually do before they leave the house for work?\",\"totalcount\":98,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q14",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das sich in den Haaren verfangen kann.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kaugummi",
+          "points": 24,
+          "aliases": [
+            "gummi",
+            "bubble gum",
+            "kaugummis",
+            "kaugummi kleben"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kamm",
+          "points": 22,
+          "aliases": [
+            "bürste",
+            "haarbürste",
+            "haarkamm",
+            "kämme"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Haarspange",
+          "points": 17,
+          "aliases": [
+            "spange",
+            "haargummi",
+            "haarband",
+            "ohrring",
+            "kette",
+            "brille",
+            "mütze",
+            "stirnband"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Läuse",
+          "points": 10,
+          "aliases": [
+            "laus",
+            "kopfläuse",
+            "flöhe",
+            "insekten",
+            "ungeziefer",
+            "biene",
+            "käfer"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Staub",
+          "points": 10,
+          "aliases": [
+            "dreck",
+            "sand",
+            "schmutz",
+            "schnee",
+            "rauch",
+            "puder",
+            "asche"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Blätter",
+          "points": 7,
+          "aliases": [
+            "blatt",
+            "laub",
+            "zweige",
+            "gras",
+            "äste",
+            "pflanzen"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Schuppen",
+          "points": 6,
+          "aliases": [
+            "kopfschuppen",
+            "schuppe",
+            "hautschuppen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q14\",\"en\":\"Name something that gets caught in your hair.\",\"totalcount\":96,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q18",
+      "packId": "alltag",
+      "text": "Nennen Sie ein Kleidungsstück, das man niemandem ausleihen würde.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Unterwäsche",
+          "points": 87,
+          "aliases": [
+            "unterhose",
+            "slip",
+            "boxershorts",
+            "unterhosen",
+            "büstenhalter",
+            "bh",
+            "dessous",
+            "badehose"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Pullover",
+          "points": 5,
+          "aliases": [
+            "pulli",
+            "hemd",
+            "t-shirt",
+            "shirt",
+            "lieblingspullover",
+            "jacke"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Socken",
+          "points": 5,
+          "aliases": [
+            "socke",
+            "strümpfe",
+            "strumpf",
+            "söckchen",
+            "strumpfhose"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Accessoires",
+          "points": 3,
+          "aliases": [
+            "uhr",
+            "krawatte",
+            "sonnenbrille",
+            "schmuck",
+            "brille",
+            "schal"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q18\",\"en\":\"Name an item of clothing that you would not lend to someone.\",\"totalcount\":97,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q20",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das Geschäfte gratis abgeben, um Kunden anzulocken.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Süssigkeiten",
+          "points": 36,
+          "aliases": [
+            "bonbons",
+            "guetzli",
+            "kostproben",
+            "häppchen",
+            "wurst",
+            "kekse",
+            "schöggeli",
+            "kuchen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Gratismuster",
+          "points": 27,
+          "aliases": [
+            "muster",
+            "probe",
+            "probepackung",
+            "produktprobe",
+            "gratisprobe",
+            "warenprobe",
+            "gratisprodukte"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Gutschein",
+          "points": 15,
+          "aliases": [
+            "rabatt",
+            "coupon",
+            "gutscheine",
+            "geschenkkarte",
+            "rabattkarte",
+            "angebot",
+            "coupons"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Getränk",
+          "points": 7,
+          "aliases": [
+            "wasser",
+            "kaffee",
+            "saft",
+            "gratisgetränk",
+            "tee",
+            "getränke"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Prospekte",
+          "points": 5,
+          "aliases": [
+            "flyer",
+            "broschüre",
+            "kalender",
+            "katalog",
+            "werbung",
+            "plakate",
+            "prospekt"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Duft",
+          "points": 4,
+          "aliases": [
+            "parfum",
+            "duftprobe",
+            "parfümprobe",
+            "geruch",
+            "raumduft"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Tragtasche",
+          "points": 4,
+          "aliases": [
+            "plastiktasche",
+            "tasche",
+            "stift",
+            "kugelschreiber",
+            "t-shirt",
+            "spielzeug",
+            "werbegeschenk"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q20\",\"en\":\"Name something they give away free to attract customers to a store.\",\"totalcount\":95,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q4",
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, warum jemand Handschuhe trägt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kälte",
+          "points": 40,
+          "aliases": [
+            "kalt",
+            "winter",
+            "frieren",
+            "schnee",
+            "kaltes wetter",
+            "heisse sachen anfassen",
+            "ofenhandschuhe",
+            "hitze"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Hygiene",
+          "points": 14,
+          "aliases": [
+            "operation",
+            "arzt",
+            "krankenschwester",
+            "keime",
+            "bakterien",
+            "allergie",
+            "ärztin",
+            "untersuchung"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Putzen",
+          "points": 13,
+          "aliases": [
+            "sauber machen",
+            "abwaschen",
+            "geschirr spülen",
+            "reinigen",
+            "müll aufsammeln",
+            "putzen mit handschuhen",
+            "wc putzen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schutz",
+          "points": 9,
+          "aliases": [
+            "handschutz",
+            "hände schützen",
+            "handpflege",
+            "schützen",
+            "verletzung vermeiden",
+            "sicherheit"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Arbeit",
+          "points": 8,
+          "aliases": [
+            "handwerk",
+            "schweissen",
+            "gefährliche stoffe",
+            "chemikalien",
+            "berufsarbeit",
+            "bauarbeit",
+            "gartenarbeit"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Sport",
+          "points": 7,
+          "aliases": [
+            "boxen",
+            "gewichtheben",
+            "training",
+            "fitness",
+            "skifahren",
+            "goalie",
+            "torhüter"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Nicht schmutzig",
+          "points": 5,
+          "aliases": [
+            "schmutz",
+            "dreck",
+            "sauber bleiben",
+            "keine dreckigen hände",
+            "schmutzig werden"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q4\",\"en\":\"Name a reason why someone would wear gloves.\",\"totalcount\":95,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q27",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man beim Zahnarzt macht, während man untersucht wird.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Mund öffnen",
+          "points": 25,
+          "aliases": [
+            "mund aufmachen",
+            "maul aufmachen",
+            "aufmachen",
+            "ausspucken",
+            "spucken",
+            "mund auf",
+            "aaa sagen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Entspannen",
+          "points": 23,
+          "aliases": [
+            "augen schliessen",
+            "ruhig bleiben",
+            "ruhig atmen",
+            "atmen",
+            "liegen",
+            "schlafen",
+            "lächeln",
+            "ausruhen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Nachdenken",
+          "points": 16,
+          "aliases": [
+            "beten",
+            "denken",
+            "lesen",
+            "grübeln",
+            "träumen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Reden",
+          "points": 11,
+          "aliases": [
+            "plaudern",
+            "quatschen",
+            "erzählen",
+            "sich beschweren",
+            "stöhnen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Angst haben",
+          "points": 10,
+          "aliases": [
+            "schreien",
+            "weinen",
+            "nervös sein",
+            "zittern",
+            "sich fürchten",
+            "schmerzen haben",
+            "jammern"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Aufs Handy schauen",
+          "points": 7,
+          "aliases": [
+            "handy",
+            "handy benutzen",
+            "handy checken",
+            "smartphone",
+            "natel",
+            "telefon"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Warten",
+          "points": 4,
+          "aliases": [
+            "sitzen",
+            "sich langweilen",
+            "langweilen",
+            "dasitzen",
+            "abwarten"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Zur Decke schauen",
+          "points": 3,
+          "aliases": [
+            "lampe anschauen",
+            "decke anschauen",
+            "an die decke starren",
+            "ins licht schauen",
+            "fernsehen",
+            "tv schauen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q27\",\"en\":\"Name something people do while getting checked by their dentist.\",\"totalcount\":92,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q30",
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, warum man beim Autofahren am Strassenrand anhalten muss.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Autopanne",
+          "points": 30,
+          "aliases": [
+            "panne",
+            "reifenpanne",
+            "platten",
+            "plattfuss",
+            "defekt",
+            "motor überhitzt",
+            "motorschaden",
+            "pannenstreifen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Telefonieren",
+          "points": 16,
+          "aliases": [
+            "anruf",
+            "telefonanruf",
+            "handy",
+            "telefonat",
+            "telefon",
+            "anruf annehmen",
+            "natel"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Unfall",
+          "points": 13,
+          "aliases": [
+            "unfälle",
+            "autounfall",
+            "verkehrsunfall",
+            "crash",
+            "kollision"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Dringend aufs WC",
+          "points": 11,
+          "aliases": [
+            "pinkeln",
+            "pipi machen",
+            "toilette",
+            "wc",
+            "pause",
+            "austreten",
+            "pissen",
+            "musste aufs klo"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Polizeikontrolle",
+          "points": 6,
+          "aliases": [
+            "polizei",
+            "kontrolle",
+            "anhalten lassen",
+            "verkehrskontrolle",
+            "bussen",
+            "blitzer",
+            "radar"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Notfall",
+          "points": 3,
+          "aliases": [
+            "krankenwagen",
+            "rettungswagen",
+            "ambulanz",
+            "blaulicht",
+            "feuerwehr",
+            "einsatzfahrzeug"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Tier auf Strasse",
+          "points": 3,
+          "aliases": [
+            "wildtier",
+            "reh",
+            "kuh",
+            "hirsch",
+            "tier",
+            "kuh auf der strasse",
+            "tier auf der fahrbahn"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Müdigkeit",
+          "points": 3,
+          "aliases": [
+            "müde",
+            "einschlafen",
+            "schlafen",
+            "power nap",
+            "sekundenschlaf",
+            "pause machen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q30\",\"en\":\"Name a reason why someone might have to pull off to the side of the road while driving.\",\"totalcount\":94,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q38",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man kauft und das sehr lange hält.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Elektronik",
+          "points": 21,
+          "aliases": [
+            "fernseher",
+            "tv",
+            "computer",
+            "handy",
+            "laptop",
+            "uhr",
+            "elektrogerät"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Haus",
+          "points": 15,
+          "aliases": [
+            "eigenheim",
+            "wohnung",
+            "immobilie",
+            "häuser",
+            "villa"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Auto",
+          "points": 9,
+          "aliases": [
+            "wagen",
+            "autos",
+            "oldtimer",
+            "fahrzeug",
+            "pw"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kleidung",
+          "points": 9,
+          "aliases": [
+            "kleider",
+            "jacke",
+            "schuhe",
+            "mantel",
+            "klamotten"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Kühlschrank",
+          "points": 7,
+          "aliases": [
+            "waschmaschine",
+            "kühlschränke",
+            "haushaltsgerät",
+            "geschirrspüler",
+            "herd"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Küche",
+          "points": 6,
+          "aliases": [
+            "einbauküche",
+            "küchen",
+            "kochfeld",
+            "küchenmöbel"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q38\",\"en\":\"Name something people buy that lasts a long time.\",\"totalcount\":97,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q45",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, wodurch man abnehmen kann.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Sport",
+          "points": 37,
+          "aliases": [
+            "training",
+            "joggen",
+            "laufen",
+            "fitness",
+            "bewegung",
+            "fitnessstudio",
+            "velofahren"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Diät",
+          "points": 32,
+          "aliases": [
+            "hungern",
+            "weniger essen",
+            "fasten",
+            "nichts essen",
+            "abnehmkur",
+            "verzicht auf zucker"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Kummer",
+          "points": 13,
+          "aliases": [
+            "liebeskummer",
+            "traurigkeit",
+            "trauer",
+            "depression",
+            "sorgen",
+            "enttäuschung"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Krankheit",
+          "points": 6,
+          "aliases": [
+            "krank sein",
+            "krank",
+            "magendarm",
+            "grippe",
+            "bandwurm"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Stress",
+          "points": 4,
+          "aliases": [
+            "stressig",
+            "hektik",
+            "überlastung",
+            "zeitdruck"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q45\",\"en\":\"Name something in your life that could cause you to lose weight.\",\"totalcount\":95,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q46",
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, weshalb man einem Kellner ein gutes Trinkgeld gibt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Guter Service",
+          "points": 38,
+          "aliases": [
+            "service",
+            "gute bedienung",
+            "bedienung",
+            "exzellenter service",
+            "gute leistung",
+            "tolle arbeit"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Aufmerksamkeit",
+          "points": 30,
+          "aliases": [
+            "aufmerksam",
+            "aufmerksamer service",
+            "gute betreuung",
+            "zuvorkommend",
+            "kundenorientiert"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Freundlichkeit",
+          "points": 20,
+          "aliases": [
+            "freundlich",
+            "nett",
+            "höflichkeit",
+            "höflich",
+            "lächeln",
+            "sympathisch",
+            "gute manieren"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schnelligkeit",
+          "points": 5,
+          "aliases": [
+            "schnell",
+            "schneller service",
+            "effizient",
+            "flott",
+            "zügig"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q46\",\"en\":\"Name a reason why you might give a waiter a good tip.\",\"totalcount\":96,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q49",
+      "packId": "alltag",
+      "text": "Nennen Sie einen Ort, wo man sich länger mit jemandem unterhält, der dort arbeitet.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Café oder Bar",
+          "points": 33,
+          "aliases": [
+            "café",
+            "bar",
+            "restaurant",
+            "beiz",
+            "kneipe",
+            "pub",
+            "cafeteria",
+            "club"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Arztpraxis",
+          "points": 15,
+          "aliases": [
+            "arzt",
+            "spital",
+            "krankenhaus",
+            "therapeut",
+            "psychologe",
+            "praxis",
+            "berater"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Bank",
+          "points": 13,
+          "aliases": [
+            "bankschalter",
+            "bankberater",
+            "kundenberater",
+            "sparkasse",
+            "kantonalbank"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Geschäft",
+          "points": 7,
+          "aliases": [
+            "laden",
+            "kleiderladen",
+            "einkaufszentrum",
+            "supermarkt",
+            "boutique",
+            "shop",
+            "kleidergeschäft"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Coiffeur",
+          "points": 1,
+          "aliases": [
+            "friseur",
+            "haarschneider",
+            "barbier",
+            "frisör",
+            "frisiersalon"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q49\",\"en\":\"Name a place where you might have a long conversation with someone who works there.\",\"totalcount\":94,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-train-q94",
+      "packId": "alltag",
+      "text": "Welchen Körperteil seift man unter der Dusche zuerst ein?",
+      "surveySize": 100,
+      "difficulty": 3,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Arme",
+          "points": 26,
+          "aliases": [
+            "arm",
+            "die arme",
+            "unterarme",
+            "oberarme"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Bauch",
+          "points": 17,
+          "aliases": [
+            "bauchbereich",
+            "magen",
+            "bauchnabel"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Gesicht",
+          "points": 15,
+          "aliases": [
+            "kopf",
+            "gesichtshaut",
+            "die haare",
+            "haare",
+            "wangen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Brust",
+          "points": 15,
+          "aliases": [
+            "brustkorb",
+            "oberkörper",
+            "die brust",
+            "busen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Achseln",
+          "points": 15,
+          "aliases": [
+            "achselhöhle",
+            "achselhöhlen",
+            "unterarm",
+            "achsel",
+            "armbeuge"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Hände",
+          "points": 12,
+          "aliases": [
+            "hand",
+            "die hände",
+            "finger",
+            "handflächen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q94\",\"en\":\"In the shower, which part of the body is soaped first?\",\"totalcount\":81,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q415",
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, weshalb man ewig braucht, bis man den Supermarkt verlässt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Lange Schlangen",
+          "points": 56,
+          "aliases": [
+            "schlange",
+            "warteschlange",
+            "kassenschlange",
+            "anstehen",
+            "lange wartezeit",
+            "kasse",
+            "wartezeit"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kinder dabei",
+          "points": 16,
+          "aliases": [
+            "kinder",
+            "einkaufen mit kindern",
+            "quengelnde kinder",
+            "kinder im wagen",
+            "mit kindern"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Grosser Andrang",
+          "points": 13,
+          "aliases": [
+            "viele leute",
+            "überfüllt",
+            "volles geschäft",
+            "menschenmenge",
+            "gedränge",
+            "stosszeit",
+            "zu voll"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Plaudern",
+          "points": 10,
+          "aliases": [
+            "schwatzen",
+            "quatschen",
+            "bekannte treffen",
+            "gespräch",
+            "tratschen",
+            "reden",
+            "plausch"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Aktionen",
+          "points": 4,
+          "aliases": [
+            "angebote",
+            "sonderangebote",
+            "rabatte",
+            "schnäppchen",
+            "aktion",
+            "preisreduktion"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q415\",\"en\":\"Name A Reason Why It Takes You Forever To Get Out Of The Grocery Store.\",\"totalcount\":97,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q727",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man oft auf Kredit kauft.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Auto",
+          "points": 52,
+          "aliases": [
+            "wagen",
+            "autos",
+            "fahrzeug",
+            "neuwagen",
+            "auto leasen",
+            "leasing"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Haus",
+          "points": 16,
+          "aliases": [
+            "eigenheim",
+            "wohnung",
+            "immobilie",
+            "hypothek",
+            "häuser",
+            "eigentumswohnung"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Kleidung",
+          "points": 11,
+          "aliases": [
+            "kleider",
+            "klamotten",
+            "mode",
+            "schuhe",
+            "bekleidung"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Möbel",
+          "points": 9,
+          "aliases": [
+            "sofa",
+            "einrichtung",
+            "couch",
+            "möbelstück",
+            "wohnzimmer",
+            "schrank"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Haushaltsgeräte",
+          "points": 7,
+          "aliases": [
+            "elektrogeräte",
+            "kühlschrank",
+            "waschmaschine",
+            "geräte",
+            "fernseher",
+            "elektronik"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Benzin",
+          "points": 5,
+          "aliases": [
+            "treibstoff",
+            "sprit",
+            "tanken",
+            "diesel",
+            "tankfüllung"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q727\",\"en\":\"Name something people often buy on credit.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1048",
+      "packId": "alltag",
+      "text": "Nennen Sie eine Kopfbedeckung aus dem Ausland.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Baskenmütze",
+          "points": 66,
+          "aliases": [
+            "barett",
+            "beret",
+            "baske",
+            "französische mütze",
+            "baskenmuetze"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Sombrero",
+          "points": 18,
+          "aliases": [
+            "mexikanischer hut",
+            "mexikanerhut",
+            "mexiko hut",
+            "strohhut"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Zylinder",
+          "points": 5,
+          "aliases": [
+            "zylinderhut",
+            "top hat",
+            "englischer hut",
+            "hut"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Fes",
+          "points": 4,
+          "aliases": [
+            "fez",
+            "türkischer hut",
+            "türkenmütze",
+            "türkische mütze"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Cowboyhut",
+          "points": 4,
+          "aliases": [
+            "cowboy",
+            "stetson",
+            "westernhut",
+            "cowboy hut",
+            "texashut"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Melone",
+          "points": 3,
+          "aliases": [
+            "bowler",
+            "bowlerhut",
+            "melonenhut",
+            "englische melone"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1048\",\"en\":\"Name a foreign type of hat.\",\"totalcount\":80,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1125",
+      "packId": "alltag",
+      "text": "Nennen Sie ein jährliches Ereignis, auf das Sie sich nicht freuen.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Geburtstag",
+          "points": 27,
+          "aliases": [
+            "eigener geburtstag",
+            "älter werden",
+            "mein geburtstag",
+            "geburtstagsfeier"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Steuererklärung",
+          "points": 24,
+          "aliases": [
+            "steuern",
+            "steuerzeit",
+            "steuer",
+            "steuerrechnung",
+            "steuern zahlen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Familientreffen",
+          "points": 22,
+          "aliases": [
+            "familienfest",
+            "verwandtenbesuch",
+            "familienfeier",
+            "verwandte",
+            "familientreff"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Weihnachten",
+          "points": 18,
+          "aliases": [
+            "weihnachtsstress",
+            "weihnachtsfeier",
+            "heiligabend",
+            "xmas",
+            "weihnachtszeit"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Arzttermin",
+          "points": 9,
+          "aliases": [
+            "arztbesuch",
+            "zahnarzt",
+            "check-up",
+            "arzt",
+            "vorsorgeuntersuchung",
+            "zahnarztbesuch"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1125\",\"en\":\"Name an annual event that you do not look forward to.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1656",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das auf Kleider genäht wird.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Knöpfe",
+          "points": 61,
+          "aliases": [
+            "knopf",
+            "kleiderknöpfe",
+            "knoepfe",
+            "hemdknöpfe",
+            "druckknöpfe"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Flicken",
+          "points": 31,
+          "aliases": [
+            "aufnäher",
+            "patches",
+            "patch",
+            "flicken aufnähen",
+            "stoffflicken",
+            "abzeichen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Namensschild",
+          "points": 5,
+          "aliases": [
+            "name",
+            "namensetikett",
+            "etikett",
+            "label",
+            "namen",
+            "namensband"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Reissverschluss",
+          "points": 3,
+          "aliases": [
+            "reisverschluss",
+            "zipper",
+            "zip",
+            "reissverschlüsse",
+            "reissverschluss annähen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1656\",\"en\":\"Name Something That Gets Sewn Onto Clothes\",\"totalcount\":98,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3551",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man so voll stopft, wie es nur geht.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Truthahn",
+          "points": 46,
+          "aliases": [
+            "pute",
+            "puter",
+            "weihnachtsbraten",
+            "braten",
+            "gans",
+            "weihnachtsgans",
+            "poulet",
+            "huhn"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Abfalleimer",
+          "points": 16,
+          "aliases": [
+            "mülleimer",
+            "müllsack",
+            "kehrichtsack",
+            "abfallsack",
+            "kübel",
+            "mülltonne"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Kissen",
+          "points": 7,
+          "aliases": [
+            "kopfkissen",
+            "kissenbezug",
+            "kopfkissenbezug",
+            "polster",
+            "kissenhülle"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Koffer",
+          "points": 7,
+          "aliases": [
+            "reisekoffer",
+            "reisetasche",
+            "gepäck",
+            "rucksack",
+            "reisegepäck",
+            "trolley"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Nikolausstiefel",
+          "points": 7,
+          "aliases": [
+            "weihnachtsstrumpf",
+            "weihnachtssocke",
+            "nikolaussack",
+            "chlaussack",
+            "samichlaus-säckli",
+            "stiefel",
+            "socke",
+            "nikolaussocke"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Teddybär",
+          "points": 6,
+          "aliases": [
+            "teddy",
+            "stofftier",
+            "kuscheltier",
+            "plüschtier",
+            "bär"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Handtasche",
+          "points": 6,
+          "aliases": [
+            "tasche",
+            "handtäschli",
+            "geldbeutel",
+            "damentasche",
+            "einkaufstasche"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Bauch",
+          "points": 5,
+          "aliases": [
+            "magen",
+            "wanst",
+            "mund",
+            "bauch voll",
+            "wampe",
+            "kropf"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3551\",\"en\":\"Name something you stuff just as full as you can get it.\",\"totalcount\":85,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4344",
+      "packId": "alltag",
+      "text": "Nennen Sie das Erste, was Sie tun würden, wenn Sie nach 20 Jahren Schlaf aufwachen.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Essen",
+          "points": 44,
+          "aliases": [
+            "etwas essen",
+            "frühstücken",
+            "frühstück",
+            "hunger stillen",
+            "etwas zu essen",
+            "mahlzeit"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Aufs WC gehen",
+          "points": 31,
+          "aliases": [
+            "wc",
+            "toilette",
+            "klo",
+            "pinkeln",
+            "pipi machen",
+            "aufs klo"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Duschen",
+          "points": 12,
+          "aliases": [
+            "dusche",
+            "waschen",
+            "baden",
+            "sich waschen",
+            "unter die dusche",
+            "körperpflege"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Fernsehen",
+          "points": 5,
+          "aliases": [
+            "tv",
+            "tv schauen",
+            "fernseher einschalten",
+            "tv einschalten",
+            "fernseher",
+            "tele",
+            "glotze"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Familie suchen",
+          "points": 4,
+          "aliases": [
+            "familie finden",
+            "angehörige suchen",
+            "familie",
+            "verwandte suchen",
+            "familie anrufen",
+            "familie besuchen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4344\",\"en\":\"If you woke up from a 20 year sleep, name the first thing you might do.\",\"totalcount\":77,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4598",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man in Flaschen kaufen kann.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Süssgetränk",
+          "points": 31,
+          "aliases": [
+            "limonade",
+            "cola",
+            "softdrink",
+            "sprudel",
+            "limo",
+            "eistee",
+            "fanta"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Bier",
+          "points": 26,
+          "aliases": [
+            "biere",
+            "bierflasche",
+            "gerstensaft"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Parfum",
+          "points": 21,
+          "aliases": [
+            "parfüm",
+            "duft",
+            "eau de toilette",
+            "duftwasser",
+            "deo"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Milch",
+          "points": 13,
+          "aliases": [
+            "milchflasche",
+            "babymilch",
+            "schoppen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Shampoo",
+          "points": 9,
+          "aliases": [
+            "haarshampoo",
+            "haarwaschmittel",
+            "duschgel",
+            "haarpflege"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4598\",\"en\":\"Name Something That Comes In A Bottle\",\"totalcount\":94,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5160",
+      "packId": "alltag",
+      "text": "Nennen Sie einen Ort in einer Grossstadt, wo man sich um Taxis streitet.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Flughafen",
+          "points": 49,
+          "aliases": [
+            "airport",
+            "flugplatz",
+            "am flughafen",
+            "flieger"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kino",
+          "points": 23,
+          "aliases": [
+            "theater",
+            "kinosaal",
+            "im kino",
+            "film",
+            "nach dem kino"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Hotel",
+          "points": 9,
+          "aliases": [
+            "im hotel",
+            "hotels",
+            "herberge"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Bahnhof",
+          "points": 9,
+          "aliases": [
+            "hauptbahnhof",
+            "busbahnhof",
+            "bus",
+            "zugbahnhof",
+            "busterminal",
+            "bahnstation"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Restaurant",
+          "points": 6,
+          "aliases": [
+            "lokal",
+            "beiz",
+            "gaststätte",
+            "gasthaus",
+            "essen gehen"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Einkaufszentrum",
+          "points": 2,
+          "aliases": [
+            "shoppingcenter",
+            "einkaufscenter",
+            "mall",
+            "shoppingmall",
+            "einkaufszentren"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5160\",\"en\":\"Name a place in a big city where people fight over taxis:\",\"totalcount\":95,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5248",
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, warum man sich die Nase zuhält.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Gestank",
+          "points": 62,
+          "aliases": [
+            "schlechter geruch",
+            "stinkt",
+            "es stinkt",
+            "übler geruch",
+            "geruch",
+            "stinken"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Tauchen",
+          "points": 16,
+          "aliases": [
+            "unter wasser",
+            "untertauchen",
+            "ins wasser springen",
+            "schwimmen",
+            "kopfsprung"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Niesen",
+          "points": 11,
+          "aliases": [
+            "nieser",
+            "niesreiz",
+            "man muss niesen",
+            "heuschnupfen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Nasenbluten",
+          "points": 8,
+          "aliases": [
+            "blutende nase",
+            "blutnase",
+            "nase blutet",
+            "bluten"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Nase putzen",
+          "points": 3,
+          "aliases": [
+            "schnäuzen",
+            "naseschnäuzen",
+            "schneuzen",
+            "naseputzen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5248\",\"en\":\"Name a reason you might hold your nose.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5420",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, wodurch die Haut rot wird.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Sonnenbrand",
+          "points": 38,
+          "aliases": [
+            "sonne",
+            "sonnenstrahlen",
+            "verbrennung",
+            "zu viel sonne",
+            "sonnenlicht"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Ausschlag",
+          "points": 26,
+          "aliases": [
+            "allergie",
+            "hautausschlag",
+            "allergische reaktion",
+            "juckreiz",
+            "pickel"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Verlegenheit",
+          "points": 19,
+          "aliases": [
+            "scham",
+            "peinlichkeit",
+            "schämen",
+            "erröten",
+            "rot werden",
+            "peinlich"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Alkohol",
+          "points": 11,
+          "aliases": [
+            "wein",
+            "bier",
+            "betrunken",
+            "rausch",
+            "schnaps"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Sport",
+          "points": 6,
+          "aliases": [
+            "anstrengung",
+            "training",
+            "bewegung",
+            "joggen",
+            "laufen",
+            "schwitzen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5420\",\"en\":\"Tell Me Something That Causes Skin To Turn Red.\",\"totalcount\":97,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5507",
+      "packId": "alltag",
+      "text": "Nennen Sie ein Wort, das man beim Zahnarzt nicht hören möchte.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Loch",
+          "points": 44,
+          "aliases": [
+            "karies",
+            "kariös",
+            "zahnloch",
+            "sie haben ein loch",
+            "löcher"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Bohren",
+          "points": 34,
+          "aliases": [
+            "bohrer",
+            "wir müssen bohren",
+            "zahnbohrer",
+            "bohrmaschine"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Wurzelbehandlung",
+          "points": 15,
+          "aliases": [
+            "wurzel",
+            "wurzelkanal",
+            "wurzelbehandeln",
+            "zahnwurzel",
+            "nerv ziehen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Hoppla",
+          "points": 7,
+          "aliases": [
+            "ups",
+            "oops",
+            "oh",
+            "huch",
+            "oje",
+            "autsch"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5507\",\"en\":\"Which Words Do You Dread Hearing At The Dentists Office\",\"totalcount\":87,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5698",
+      "packId": "alltag",
+      "text": "Wenn Sie ein einfacheres Leben führen wollten: Was würden Sie als Erstes loswerden?",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Fernseher",
+          "points": 31,
+          "aliases": [
+            "fernsehen",
+            "tv",
+            "television",
+            "glotze",
+            "flimmerkiste",
+            "tv-gerät"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Handy",
+          "points": 23,
+          "aliases": [
+            "smartphone",
+            "telefon",
+            "mobiltelefon",
+            "natel",
+            "mobile",
+            "festnetz"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Computer",
+          "points": 17,
+          "aliases": [
+            "pc",
+            "laptop",
+            "rechner",
+            "internet",
+            "notebook"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Auto",
+          "points": 11,
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "pkw",
+            "zweitwagen",
+            "karre"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Haus",
+          "points": 10,
+          "aliases": [
+            "wohnung",
+            "eigenheim",
+            "immobilie",
+            "hypothek",
+            "villa"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Job",
+          "points": 8,
+          "aliases": [
+            "arbeit",
+            "stelle",
+            "beruf",
+            "arbeitsstelle",
+            "anstellung"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5698\",\"en\":\"If you decided to live a simpler life, what's the first thing you'd get rid of?\",\"totalcount\":71,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5777",
+      "packId": "alltag",
+      "text": "Nennen Sie eine Ausrede, mit der sich jemand an der Kasse vordrängeln will.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Es eilig haben",
+          "points": 44,
+          "aliases": [
+            "eile",
+            "in eile",
+            "zeitdruck",
+            "keine zeit",
+            "ich bin in eile",
+            "stress"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Fühlt sich unwohl",
+          "points": 16,
+          "aliases": [
+            "krank",
+            "nicht gut",
+            "übel",
+            "schwindel",
+            "unwohlsein",
+            "schlecht",
+            "nicht wohl"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Zu spät dran",
+          "points": 11,
+          "aliases": [
+            "spät",
+            "verspätung",
+            "termin",
+            "zu spät",
+            "muss zur arbeit",
+            "arzttermin"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Notfall",
+          "points": 10,
+          "aliases": [
+            "notlage",
+            "dringend",
+            "es ist dringend",
+            "ernstfall",
+            "familiennotfall"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Nur wenig Artikel",
+          "points": 7,
+          "aliases": [
+            "nur eine sache",
+            "nur ein teil",
+            "wenige sachen",
+            "nur ein artikel",
+            "nur eine kleinigkeit",
+            "nur milch"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Kinder dabei",
+          "points": 6,
+          "aliases": [
+            "kinder",
+            "baby",
+            "kleinkind",
+            "mit kindern",
+            "kleine kinder"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Muss aufs WC",
+          "points": 5,
+          "aliases": [
+            "toilette",
+            "wc",
+            "klo",
+            "muss dringend",
+            "muss mal",
+            "aufs klo"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5777\",\"en\":\"Name An Excuse Someone Might Give To Get Ahead Of You In The Check Out Line\",\"totalcount\":96,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q6096",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas zum Anziehen, für das man nie mehr als 20 Franken ausgeben sollte.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Socken",
+          "points": 33,
+          "aliases": [
+            "strümpfe",
+            "söckchen",
+            "strumpf",
+            "kniestrümpfe",
+            "sockenpaar"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Unterwäsche",
+          "points": 30,
+          "aliases": [
+            "unterhose",
+            "unterhosen",
+            "slip",
+            "boxershorts",
+            "bh"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "T-Shirt",
+          "points": 12,
+          "aliases": [
+            "tshirt",
+            "t shirt",
+            "shirt",
+            "leibchen",
+            "oberteil",
+            "hemd"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Mütze",
+          "points": 8,
+          "aliases": [
+            "hut",
+            "kappe",
+            "cap",
+            "haube",
+            "wollmütze",
+            "käppi"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Make-up",
+          "points": 7,
+          "aliases": [
+            "makeup",
+            "schminke",
+            "kosmetik",
+            "lippenstift",
+            "mascara",
+            "puder"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Sonnenbrille",
+          "points": 5,
+          "aliases": [
+            "brille",
+            "sonnenbrillen",
+            "sonnengläser",
+            "sunglasses"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Krawatte",
+          "points": 4,
+          "aliases": [
+            "schlips",
+            "binder",
+            "fliege",
+            "krawatten",
+            "halsbinde"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6096\",\"en\":\"Name something you wear that you should never spend more than $20 on?\",\"totalcount\":97,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q6240",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas auf der Autobahn, das sich nicht bewegt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Verkehrsschild",
+          "points": 64,
+          "aliases": [
+            "schild",
+            "temposchild",
+            "signal",
+            "wegweiser",
+            "tafel",
+            "signalisation"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Fahrbahn",
+          "points": 14,
+          "aliases": [
+            "strasse",
+            "asphalt",
+            "belag",
+            "autobahn",
+            "teer"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Markierung",
+          "points": 13,
+          "aliases": [
+            "linien",
+            "strassenmarkierung",
+            "streifen",
+            "mittelstreifen",
+            "fahrbahnmarkierung",
+            "striche"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Leitplanke",
+          "points": 8,
+          "aliases": [
+            "leitplanken",
+            "planke",
+            "barriere",
+            "begrenzung",
+            "absperrung",
+            "schutzplanke"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6240\",\"en\":\"Name something on the highway that doesn't move.\",\"totalcount\":90,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7844",
+      "packId": "alltag",
+      "text": "Nennen Sie das Aufregendste, was man kaufen kann.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kleider",
+          "points": 64,
+          "aliases": [
+            "kleidung",
+            "schuhe",
+            "klamotten",
+            "mode",
+            "outfit",
+            "kleider und schuhe",
+            "bekleidung"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Auto",
+          "points": 18,
+          "aliases": [
+            "wagen",
+            "neuwagen",
+            "fahrzeug",
+            "automobil",
+            "sportwagen",
+            "töff"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Haus",
+          "points": 8,
+          "aliases": [
+            "wohnung",
+            "eigenheim",
+            "immobilie",
+            "villa",
+            "eigentumswohnung",
+            "häuschen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schmuck",
+          "points": 6,
+          "aliases": [
+            "juwelen",
+            "ring",
+            "uhr",
+            "halskette",
+            "gold",
+            "diamanten",
+            "juwelier"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Essen",
+          "points": 2,
+          "aliases": [
+            "lebensmittel",
+            "nahrung",
+            "einkauf",
+            "esswaren",
+            "verpflegung",
+            "food"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Computer",
+          "points": 2,
+          "aliases": [
+            "pc",
+            "laptop",
+            "elektronik",
+            "notebook",
+            "technik",
+            "handy",
+            "rechner"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7844\",\"en\":\"Name the most exciting thing to shop for.\",\"totalcount\":135,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8182",
+      "packId": "alltag",
+      "text": "Nennen Sie einen Ort, an dem man Schliessfächer mieten kann.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Fitnessstudio",
+          "points": 33,
+          "aliases": [
+            "fitness",
+            "fitnesscenter",
+            "gym",
+            "fitnessclub",
+            "sportstudio",
+            "turnhalle"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Schwimmbad",
+          "points": 31,
+          "aliases": [
+            "badi",
+            "hallenbad",
+            "freibad",
+            "schwimmhalle",
+            "pool",
+            "bad"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Bahnhof",
+          "points": 20,
+          "aliases": [
+            "hauptbahnhof",
+            "bahnstation",
+            "sbb",
+            "zugstation",
+            "bahnhofshalle"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Flughafen",
+          "points": 15,
+          "aliases": [
+            "flugplatz",
+            "airport",
+            "flughafengebäude",
+            "terminal"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8182\",\"en\":\"Name a place where they have lockers you can rent.\",\"totalcount\":93,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q9277",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man um den Hals trägt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Halskette",
+          "points": 50,
+          "aliases": [
+            "kette",
+            "perlenkette",
+            "collier",
+            "anhänger",
+            "goldkette",
+            "halsschmuck"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Schal",
+          "points": 32,
+          "aliases": [
+            "halstuch",
+            "foulard",
+            "winterschal",
+            "tuch",
+            "schals",
+            "wollschal"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Krawatte",
+          "points": 11,
+          "aliases": [
+            "schlips",
+            "binder",
+            "fliege",
+            "krawatten",
+            "tie",
+            "kravatte"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Trillerpfeife",
+          "points": 7,
+          "aliases": [
+            "pfeife",
+            "schiedsrichterpfeife",
+            "flöte",
+            "trillerpfiff",
+            "signalpfeife"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q9277\",\"en\":\"Name something you wear around your neck.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q9431",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das Ihnen einen Schlag oder einen Energieschub geben kann.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Strom",
+          "points": 60,
+          "aliases": [
+            "elektrizität",
+            "stromschlag",
+            "steckdose",
+            "elektrizitaet",
+            "schlag"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kaffee",
+          "points": 28,
+          "aliases": [
+            "espresso",
+            "koffein",
+            "kaffi",
+            "kaffeetasse",
+            "energy drink",
+            "red bull"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Blitz",
+          "points": 4,
+          "aliases": [
+            "blitzschlag",
+            "gewitter",
+            "blitzeinschlag",
+            "blitze",
+            "donner"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Batterie",
+          "points": 3,
+          "aliases": [
+            "akku",
+            "batterien",
+            "autobatterie",
+            "akkumulator",
+            "9-volt-batterie"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Taser",
+          "points": 2,
+          "aliases": [
+            "elektroschocker",
+            "elektroschockpistole",
+            "teaser",
+            "tazer",
+            "schocker",
+            "paralysator"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Scharfes Essen",
+          "points": 2,
+          "aliases": [
+            "chili",
+            "peperoni",
+            "pfeffer",
+            "scharf",
+            "wasabi",
+            "curry",
+            "senf"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q9431\",\"en\":\"Name something that might give you a jolt.\",\"totalcount\":89,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q9515",
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das Sie jeden Tag benutzen.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Zahnbürste",
+          "points": 39,
+          "aliases": [
+            "zahnbuerste",
+            "zähne putzen",
+            "zahnpasta",
+            "zahnputzzeug",
+            "zahnpaste"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Toilette",
+          "points": 18,
+          "aliases": [
+            "wc",
+            "badezimmer",
+            "bad",
+            "klo",
+            "abort",
+            "toi toi",
+            "lokus"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Telefon",
+          "points": 14,
+          "aliases": [
+            "handy",
+            "smartphone",
+            "natel",
+            "mobiltelefon",
+            "festnetz",
+            "telefone"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Auto",
+          "points": 13,
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "pw",
+            "personenwagen",
+            "autos"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Wasser",
+          "points": 9,
+          "aliases": [
+            "leitungswasser",
+            "wasserhahn",
+            "dusche",
+            "mineralwasser",
+            "trinkwasser"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Seife",
+          "points": 7,
+          "aliases": [
+            "handseife",
+            "duschgel",
+            "flüssigseife",
+            "seifen",
+            "shampoo"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q9515\",\"en\":\"Name something you use everyday.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    }
+  ]
+}

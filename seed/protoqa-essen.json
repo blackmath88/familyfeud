@@ -1,0 +1,1022 @@
+{
+  "pack": {
+    "id": "essen",
+    "name": "Essen & Trinken",
+    "source": "protoqa"
+  },
+  "questions": [
+    {
+      "id": "pqa-r1q6",
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man wahrscheinlich macht, wenn man Milch, Eier, Zucker und Rahm kauft.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kuchen",
+          "points": 77,
+          "aliases": [
+            "torte",
+            "gebäck",
+            "kuchen backen",
+            "cake",
+            "biskuit",
+            "sandkuchen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Wähe",
+          "points": 9,
+          "aliases": [
+            "tarte",
+            "obstkuchen",
+            "apfelkuchen",
+            "wähen",
+            "pie",
+            "quiche"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Glace",
+          "points": 7,
+          "aliases": [
+            "dessert",
+            "eis",
+            "eiscreme",
+            "pudding",
+            "crème",
+            "vanillecreme",
+            "flan"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Pfannkuchen",
+          "points": 6,
+          "aliases": [
+            "crêpes",
+            "crepes",
+            "waffeln",
+            "palatschinken",
+            "omelette",
+            "eierkuchen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q6\",\"en\":\"Name something you are likely making if you buy milk, eggs, sugar and cream.\",\"totalcount\":97,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q7",
+      "packId": "essen",
+      "text": "Nennen Sie ein Gemüse, das ungefähr so gross ist wie Ihr Kopf.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kürbis",
+          "points": 55,
+          "aliases": [
+            "kürbisse",
+            "halloweenkürbis",
+            "riesenkürbis",
+            "hokkaido"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kohl",
+          "points": 21,
+          "aliases": [
+            "kabis",
+            "weisskohl",
+            "kohlkopf",
+            "salat",
+            "kopfsalat",
+            "wirsing",
+            "rotkohl",
+            "eisbergsalat"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Melone",
+          "points": 17,
+          "aliases": [
+            "wassermelone",
+            "zuckermelone",
+            "honigmelone",
+            "cantaloupe"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Zucchetti",
+          "points": 4,
+          "aliases": [
+            "zucchini",
+            "gurke",
+            "salatgurke",
+            "courgette"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Blumenkohl",
+          "points": 1,
+          "aliases": [
+            "karfiol",
+            "broccoli",
+            "brokkoli",
+            "romanesco"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Kartoffel",
+          "points": 1,
+          "aliases": [
+            "härdöpfel",
+            "erdapfel",
+            "kartoffeln",
+            "grosse kartoffel"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Tomate",
+          "points": 1,
+          "aliases": [
+            "tomaten",
+            "fleischtomate",
+            "ochsenherz",
+            "paradeiser"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q7\",\"en\":\"Name a vegetable that is about as big as your head.\",\"totalcount\":99,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q17",
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das eine Sportlerin nicht in ihrem Kühlschrank hat.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Junkfood",
+          "points": 40,
+          "aliases": [
+            "pommes",
+            "schokolade",
+            "pizza",
+            "burger",
+            "glace",
+            "kuchen",
+            "fast food",
+            "chips"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kleidung",
+          "points": 26,
+          "aliases": [
+            "schuhe",
+            "socken",
+            "trikot",
+            "unterwäsche",
+            "sportschuhe",
+            "handschuhe",
+            "sport-bh",
+            "wäsche"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Cola oder Alkohol",
+          "points": 26,
+          "aliases": [
+            "cola",
+            "bier",
+            "alkohol",
+            "limonade",
+            "softdrink",
+            "kaffee",
+            "wein",
+            "schnaps"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Pokale",
+          "points": 8,
+          "aliases": [
+            "medaillen",
+            "pokal",
+            "trophäe",
+            "ball",
+            "handtasche",
+            "medaille",
+            "schläger"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q17\",\"en\":\"Name something that an athelete would not keep in her refrigerator.\",\"totalcount\":91,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q3",
+      "packId": "essen",
+      "text": "Nennen Sie ein beliebtes Gericht mit Käse.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Pizza",
+          "points": 28,
+          "aliases": [
+            "pizzen",
+            "pizza margherita",
+            "pizza margarita",
+            "calzone",
+            "flammkuchen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Käsemakkaroni",
+          "points": 26,
+          "aliases": [
+            "mac and cheese",
+            "mac n cheese",
+            "älplermagronen",
+            "magronen",
+            "makkaroni",
+            "hörnli",
+            "käsehörnli",
+            "überbackene makkaroni"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Cheeseburger",
+          "points": 11,
+          "aliases": [
+            "burger",
+            "hamburger",
+            "hotdog",
+            "käsebrot",
+            "toast",
+            "sandwich",
+            "käsetoast",
+            "croque monsieur"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Käsekuchen",
+          "points": 9,
+          "aliases": [
+            "cheesecake",
+            "käsetorte",
+            "käsewähe",
+            "chäschüechli",
+            "käsegebäck"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Lasagne",
+          "points": 8,
+          "aliases": [
+            "pasta",
+            "spaghetti",
+            "teigwaren",
+            "nudeln",
+            "überbackene pasta",
+            "ravioli",
+            "gratin"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Fondue",
+          "points": 3,
+          "aliases": [
+            "käsefondue",
+            "fondue moitié-moitié",
+            "caquelon",
+            "fonduestück",
+            "fondue chinoise"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Nachos",
+          "points": 2,
+          "aliases": [
+            "nacho",
+            "tortillachips",
+            "nachos mit käse",
+            "quesadilla",
+            "tacos"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q3\",\"en\":\"Name a popular dish made with cheese.\",\"totalcount\":96,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q20",
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man im Supermarkt im selben Regal wie die Cornflakes findet.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Guetzli",
+          "points": 41,
+          "aliases": [
+            "kekse",
+            "biskuits",
+            "süssigkeiten",
+            "bonbons",
+            "plätzchen",
+            "gebäck",
+            "cookies"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Milch",
+          "points": 27,
+          "aliases": [
+            "milchpulver",
+            "kakao",
+            "kakaopulver",
+            "h-milch",
+            "uht-milch",
+            "trinkmilch"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Haferflocken",
+          "points": 14,
+          "aliases": [
+            "müesli",
+            "müsli",
+            "getreide",
+            "hafer",
+            "porridge",
+            "flocken",
+            "getreideflocken"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Brot",
+          "points": 3,
+          "aliases": [
+            "toast",
+            "zopf",
+            "brötchen",
+            "knäckebrot",
+            "toastbrot"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Nüsse",
+          "points": 3,
+          "aliases": [
+            "nuss",
+            "samen",
+            "kerne",
+            "mandeln",
+            "studentenfutter",
+            "nussmischung"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Schokolade",
+          "points": 2,
+          "aliases": [
+            "schoggi",
+            "schokoriegel",
+            "schokotafel",
+            "tafelschokolade",
+            "nuss-nougat-creme"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Müsliriegel",
+          "points": 2,
+          "aliases": [
+            "riegel",
+            "proteinriegel",
+            "energieriegel",
+            "getreideriegel",
+            "fitnessriegel"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q20\",\"en\":\"Name something at the store you would find on the same aisle as cereal.\",\"totalcount\":96,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q21",
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man braucht, um eine Pizza zu machen.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Käse",
+          "points": 48,
+          "aliases": [
+            "mozzarella",
+            "mozarella",
+            "reibkäse",
+            "pizzakäse",
+            "cheddar",
+            "emmentaler"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Mehl",
+          "points": 33,
+          "aliases": [
+            "teig",
+            "pizzateig",
+            "weizenmehl",
+            "hefeteig",
+            "mehl und wasser"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Tomatensauce",
+          "points": 13,
+          "aliases": [
+            "tomaten",
+            "tomatensosse",
+            "sugo",
+            "sauce",
+            "passata"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Salami",
+          "points": 2,
+          "aliases": [
+            "pepperoni",
+            "wurst",
+            "salami-scheiben",
+            "pizzasalami"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Butter",
+          "points": 1,
+          "aliases": [
+            "öl",
+            "olivenöl",
+            "fett",
+            "margarine"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Schinken",
+          "points": 1,
+          "aliases": [
+            "kochschinken",
+            "rohschinken",
+            "prosciutto",
+            "hinterschinken"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Hefe",
+          "points": 1,
+          "aliases": [
+            "trockenhefe",
+            "frischhefe",
+            "backhefe",
+            "germ"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q21\",\"en\":\"Name something you need to make a pizza.\",\"totalcount\":98,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-train-q2129",
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man auf Pasta gibt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Sauce",
+          "points": 49,
+          "aliases": [
+            "tomatensauce",
+            "sosse",
+            "tomatensosse",
+            "pastasauce",
+            "bolognese",
+            "tomatensugo"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Käse",
+          "points": 26,
+          "aliases": [
+            "parmesan",
+            "reibkäse",
+            "geriebener käse",
+            "sbrinz",
+            "reibkaese",
+            "emmentaler"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Fleischbällchen",
+          "points": 17,
+          "aliases": [
+            "hackbällchen",
+            "fleischbälle",
+            "meatballs",
+            "hackfleisch",
+            "fleischkügelchen",
+            "hackbälle"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Poulet",
+          "points": 8,
+          "aliases": [
+            "huhn",
+            "hähnchen",
+            "pouletstücke",
+            "pouletbrust",
+            "hühnchen",
+            "chicken"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q2129\",\"en\":\"Name something people put on pasta.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3330",
+      "packId": "essen",
+      "text": "Nennen Sie etwas Essbares, das man sich von den Fingern leckt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Poulet",
+          "points": 31,
+          "aliases": [
+            "huhn",
+            "hähnchen",
+            "chicken",
+            "pouletflügeli",
+            "chicken wings",
+            "wings",
+            "pouletschenkel",
+            "güggeli"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Sauce",
+          "points": 29,
+          "aliases": [
+            "sosse",
+            "bbq sauce",
+            "bbq",
+            "ketchup",
+            "dip",
+            "bratensauce",
+            "tomatensauce"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Schokolade",
+          "points": 15,
+          "aliases": [
+            "schoggi",
+            "schoko",
+            "schokoriegel",
+            "schokocreme",
+            "schokoladenkuchen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Zuckerguss",
+          "points": 10,
+          "aliases": [
+            "glasur",
+            "zuckerglasur",
+            "guss",
+            "kuchenglasur",
+            "zuckerguss auf kuchen",
+            "buttercreme",
+            "creme"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Pizza",
+          "points": 5,
+          "aliases": [
+            "pizzastück",
+            "pizzastueck",
+            "pizzaschnitte",
+            "käse",
+            "pizzarand"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Glace",
+          "points": 5,
+          "aliases": [
+            "eis",
+            "eiscreme",
+            "speiseeis",
+            "eiskrem",
+            "ice cream",
+            "eiscrème"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Donuts",
+          "points": 2,
+          "aliases": [
+            "donut",
+            "berliner",
+            "krapfen",
+            "doughnuts",
+            "doughnut",
+            "kreppel"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Nachos",
+          "points": 2,
+          "aliases": [
+            "nacho",
+            "tortilla chips",
+            "tortillachips",
+            "chips mit käse",
+            "käsesauce"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3330\",\"en\":\"Name a food you lick off you fingers.\",\"totalcount\":93,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3720",
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das dickflüssig aus der Flasche oder dem Behälter fliesst.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Sirup",
+          "points": 62,
+          "aliases": [
+            "ahornsirup",
+            "zuckersirup",
+            "schoko sirup",
+            "maple syrup",
+            "hustensirup",
+            "himbeersirup"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Ketchup",
+          "points": 20,
+          "aliases": [
+            "ketschup",
+            "tomatenketchup",
+            "tomatensauce",
+            "ketchup aus der flasche",
+            "tomatensosse"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Honig",
+          "points": 7,
+          "aliases": [
+            "bienenhonig",
+            "blütenhonig",
+            "waldhonig",
+            "honig im glas"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Beton",
+          "points": 3,
+          "aliases": [
+            "zement",
+            "flüssiger beton",
+            "mörtel",
+            "gips",
+            "betonmischung"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Bratensauce",
+          "points": 2,
+          "aliases": [
+            "sauce",
+            "sosse",
+            "jus",
+            "braten sauce",
+            "gravy",
+            "bratensosse",
+            "fleischsauce"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3720\",\"en\":\"Name something that pours out thick.\",\"totalcount\":86,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3884",
+      "packId": "essen",
+      "text": "Nennen Sie einen Aufschnitt, den man aufs Brot legt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Schinken",
+          "points": 37,
+          "aliases": [
+            "kochschinken",
+            "hinterschinken",
+            "rohschinken",
+            "ham",
+            "schinkli",
+            "bündnerfleisch"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Trutenbrust",
+          "points": 29,
+          "aliases": [
+            "truthahn",
+            "pute",
+            "putenbrust",
+            "turkey",
+            "putenaufschnitt",
+            "truthahnbrust",
+            "puten"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Mortadella",
+          "points": 16,
+          "aliases": [
+            "lyoner",
+            "fleischkäse",
+            "fleischwurst",
+            "bologna",
+            "gelbwurst",
+            "leberkäse",
+            "wurst"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Salami",
+          "points": 10,
+          "aliases": [
+            "salamiwurst",
+            "mailänder",
+            "salametti",
+            "salamischeibe",
+            "pepperoni"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Pouletbrust",
+          "points": 8,
+          "aliases": [
+            "poulet",
+            "hähnchenbrust",
+            "huhn",
+            "hühnerbrust",
+            "chicken",
+            "hähnchen",
+            "pouletaufschnitt"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3884\",\"en\":\"Name a kind of lunchmeat that matches your mate's personality.\",\"totalcount\":94,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7932",
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man vor einer Zahnkontrolle nicht essen sollte.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Süssigkeiten",
+          "points": 68,
+          "aliases": [
+            "schokolade",
+            "bonbons",
+            "zucker",
+            "süsses",
+            "gummibärchen",
+            "naschen",
+            "täfeli",
+            "zuckerzeug"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Knoblauch",
+          "points": 13,
+          "aliases": [
+            "knobli",
+            "knoblauchbrot",
+            "knoblauchzehe",
+            "knoblauchsauce",
+            "knofel"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Zwiebeln",
+          "points": 9,
+          "aliases": [
+            "zwiebel",
+            "zwiebelring",
+            "zibele",
+            "lauch",
+            "zwiebelsuppe"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kaugummi",
+          "points": 6,
+          "aliases": [
+            "gummi",
+            "kaugummis",
+            "kaugummi kauen",
+            "kaugummis kauen",
+            "kaugi"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Nüsse",
+          "points": 4,
+          "aliases": [
+            "nuss",
+            "erdnüsse",
+            "erdnussbutter",
+            "haselnüsse",
+            "mandeln",
+            "nussmischung"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7932\",\"en\":\"Name something you shouldn't eat before a dental checkup.\",\"totalcount\":80,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8541",
+      "packId": "essen",
+      "text": "Ein Kind führt sein eigenes Restaurant. Nennen Sie etwas, das auf der Speisekarte stehen könnte.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Pizza",
+          "points": 34,
+          "aliases": [
+            "pizzen",
+            "pizzas",
+            "pitza",
+            "margherita"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Süssigkeiten",
+          "points": 18,
+          "aliases": [
+            "bonbons",
+            "schleckzeug",
+            "zältli",
+            "schokolade",
+            "gummibärchen",
+            "candy",
+            "süsses"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Hotdogs",
+          "points": 15,
+          "aliases": [
+            "hot dog",
+            "hotdog",
+            "würstchen",
+            "wurst",
+            "cervelat",
+            "wienerli"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Glace",
+          "points": 11,
+          "aliases": [
+            "eis",
+            "eiscreme",
+            "ice cream",
+            "eiscrème",
+            "speiseeis",
+            "gelati"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Hamburger",
+          "points": 9,
+          "aliases": [
+            "burger",
+            "hamburgers",
+            "cheeseburger",
+            "burgers"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Pommes frites",
+          "points": 5,
+          "aliases": [
+            "pommes",
+            "frites",
+            "fritten",
+            "french fries",
+            "chips",
+            "pommes-frites"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8541\",\"en\":\"If A YearOld Ran His Own Restaurant Name Something You Might See On The Menu\",\"totalcount\":91,\"source\":\"scraped\"}"
+    }
+  ]
+}

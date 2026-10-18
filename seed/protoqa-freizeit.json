@@ -1,0 +1,1582 @@
+{
+  "pack": {
+    "id": "freizeit",
+    "name": "Freizeit & Sport",
+    "source": "protoqa"
+  },
+  "questions": [
+    {
+      "id": "pqa-r1q8",
+      "packId": "freizeit",
+      "text": "Nennen Sie einen Luxus, auf den man beim Reisen verzichten muss.",
+      "surveySize": 100,
+      "difficulty": 3,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Eigenes Bett",
+          "points": 24,
+          "aliases": [
+            "bett",
+            "weiches bett",
+            "matratze",
+            "zuhause",
+            "daheim",
+            "ausschlafen",
+            "eigenes zuhause"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Eigenes Auto",
+          "points": 16,
+          "aliases": [
+            "auto",
+            "wagen",
+            "fahrzeug",
+            "autofahren",
+            "luxusauto"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Fernseher",
+          "points": 15,
+          "aliases": [
+            "tv",
+            "computer",
+            "kopfhörer",
+            "handy",
+            "lesen",
+            "bücher",
+            "laptop"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Eigenes Bad",
+          "points": 13,
+          "aliases": [
+            "badezimmer",
+            "toilette",
+            "wc",
+            "dusche",
+            "badewanne",
+            "eigene toilette"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Schmuck",
+          "points": 8,
+          "aliases": [
+            "kleider",
+            "uhr",
+            "sonnenbrille",
+            "armband",
+            "kleidung",
+            "pyjama",
+            "kette"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Komfort",
+          "points": 6,
+          "aliases": [
+            "bequemlichkeit",
+            "klimaanlage",
+            "klima",
+            "gemütlichkeit",
+            "luxus"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Gutes Essen",
+          "points": 4,
+          "aliases": [
+            "essen",
+            "wein",
+            "hausmannskost",
+            "getränke",
+            "mamas essen",
+            "eigene küche"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q8\",\"en\":\"Name a luxury people give up while traveling.\",\"totalcount\":96,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q9",
+      "packId": "freizeit",
+      "text": "Nennen Sie eine Sportart, für die man viel Ausrüstung braucht.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "American Football",
+          "points": 36,
+          "aliases": [
+            "football",
+            "rugby",
+            "nfl",
+            "amerikanischer football",
+            "touchdown"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Eishockey",
+          "points": 23,
+          "aliases": [
+            "hockey",
+            "icehockey",
+            "puck",
+            "eis hockey",
+            "streethockey"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Fussball",
+          "points": 14,
+          "aliases": [
+            "fussball spielen",
+            "kicken",
+            "soccer",
+            "fussballspielen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Baseball",
+          "points": 8,
+          "aliases": [
+            "softball",
+            "baseballspielen",
+            "schläger"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Golf",
+          "points": 5,
+          "aliases": [
+            "golfen",
+            "golfspielen",
+            "minigolf",
+            "golfschläger"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Motocross",
+          "points": 4,
+          "aliases": [
+            "motorsport",
+            "formel 1",
+            "autorennen",
+            "rennsport",
+            "motorrad",
+            "rennen"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Basketball",
+          "points": 2,
+          "aliases": [
+            "korbball",
+            "basket",
+            "streetball"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Fechten",
+          "points": 2,
+          "aliases": [
+            "degen",
+            "florett",
+            "säbel",
+            "fechter"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q9\",\"en\":\"Name a sport that requires a lot of equipment.\",\"totalcount\":99,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q9",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, worüber sich Leute bei Fitnesstrainern beschweren.",
+      "surveySize": 100,
+      "difficulty": 3,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Zu streng",
+          "points": 44,
+          "aliases": [
+            "streng",
+            "zu hart",
+            "anstrengend",
+            "zu anspruchsvoll",
+            "fordernd",
+            "schinderei",
+            "drill"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Unaufmerksam",
+          "points": 16,
+          "aliases": [
+            "zu wenig aufmerksamkeit",
+            "kümmern sich nicht",
+            "desinteressiert",
+            "langweilig",
+            "am handy",
+            "keine zeit",
+            "zu wenig betreuung"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Unfreundlich",
+          "points": 14,
+          "aliases": [
+            "unhöflich",
+            "frech",
+            "gemein",
+            "schlecht gelaunt",
+            "respektlos",
+            "arrogant",
+            "pampig"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schlecht erklärt",
+          "points": 11,
+          "aliases": [
+            "schlechte erklärung",
+            "falsche übungen",
+            "schlecht vorbereitet",
+            "schlechtes training",
+            "zeigen übungen falsch",
+            "unvorbereitet"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Nervig",
+          "points": 3,
+          "aliases": [
+            "nerven",
+            "aufdringlich",
+            "lästig",
+            "penetrant",
+            "anstrengende art"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q9\",\"en\":\"Name a complaint people have about their gym instructors.\",\"totalcount\":94,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q42",
+      "packId": "freizeit",
+      "text": "Nennen Sie einen Grund, weshalb jemand seinen Rückflug umbucht.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Familiennotfall",
+          "points": 36,
+          "aliases": [
+            "notfall",
+            "todesfall",
+            "todesfall in der familie",
+            "familie",
+            "krankheit in der familie",
+            "dringender anruf"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Unwetter",
+          "points": 32,
+          "aliases": [
+            "sturm",
+            "schlechtes wetter",
+            "schneesturm",
+            "wetter",
+            "gewitter",
+            "orkan",
+            "unwetterwarnung"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Krankheit",
+          "points": 8,
+          "aliases": [
+            "krank werden",
+            "krank",
+            "erkältung",
+            "unfall",
+            "grippe"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Flugverspätung",
+          "points": 7,
+          "aliases": [
+            "verspätung",
+            "flug verspätet",
+            "verspätetes flugzeug",
+            "flugausfall",
+            "streik"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Arbeit",
+          "points": 7,
+          "aliases": [
+            "job",
+            "geschäftstermin",
+            "neuer job",
+            "meeting",
+            "arbeitstermin",
+            "chef ruft an"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Geldmangel",
+          "points": 3,
+          "aliases": [
+            "kein geld",
+            "geld",
+            "billigerer flug",
+            "günstigerer flug",
+            "zu teuer"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q42\",\"en\":\"Name something that would make someone change their return flight.\",\"totalcount\":91,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-train-q0",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das einen am Strand vor der Sonne schützt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Sonnenschirm",
+          "points": 38,
+          "aliases": [
+            "schirm",
+            "regenschirm",
+            "parasol",
+            "sonnenschutz",
+            "strandschirm"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Sonnencreme",
+          "points": 36,
+          "aliases": [
+            "sonnenmilch",
+            "sonnenschutzcreme",
+            "sonnenöl",
+            "lichtschutzfaktor",
+            "sonnenschutzmittel",
+            "creme"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Sonnenhut",
+          "points": 14,
+          "aliases": [
+            "hut",
+            "mütze",
+            "kappe",
+            "cap",
+            "strohhut",
+            "kopfbedeckung"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Sonnenbrille",
+          "points": 5,
+          "aliases": [
+            "brille",
+            "sonnenbrillen",
+            "sonnengläser"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Kleidung",
+          "points": 3,
+          "aliases": [
+            "t-shirt",
+            "tuch",
+            "strandtuch",
+            "sarong",
+            "überwurf",
+            "badetuch",
+            "hemd"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Schatten",
+          "points": 3,
+          "aliases": [
+            "schattenplatz",
+            "baum",
+            "zelt",
+            "strandmuschel",
+            "im schatten"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q0\",\"en\":\"At The Beach, Name Something That Might Protect You From Sun.\",\"totalcount\":99,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q255",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, worüber man sich auf einem Kreuzfahrtschiff Sorgen machen könnte.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Schiff sinkt",
+          "points": 52,
+          "aliases": [
+            "untergehen",
+            "sinken",
+            "schiffbruch",
+            "untergang",
+            "titanic",
+            "kentern",
+            "schiffsunglück"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Eisberg",
+          "points": 15,
+          "aliases": [
+            "eisberge",
+            "kollision",
+            "zusammenstoss",
+            "eis"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Zu viel essen",
+          "points": 10,
+          "aliases": [
+            "zunehmen",
+            "überessen",
+            "übergewicht",
+            "buffet",
+            "völlerei",
+            "dick werden"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Ertrinken",
+          "points": 8,
+          "aliases": [
+            "ertrinken im meer",
+            "über bord fallen",
+            "wasser",
+            "untergehen im wasser",
+            "überbord gehen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Seekrankheit",
+          "points": 7,
+          "aliases": [
+            "seekrank",
+            "übelkeit",
+            "schlecht werden",
+            "reisekrankheit",
+            "erbrechen"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Sturm",
+          "points": 5,
+          "aliases": [
+            "unwetter",
+            "hurrikan",
+            "orkan",
+            "wellengang",
+            "hoher wellengang",
+            "taifun"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Feuer",
+          "points": 3,
+          "aliases": [
+            "brand",
+            "schiffsbrand",
+            "feuer an bord",
+            "feueralarm"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q255\",\"en\":\"Name Something You Might Worry About While On A Cruise Ship\",\"totalcount\":92,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1207",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das man tun kann, um zu beweisen, dass man keine Höhenangst hat.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Fallschirmspringen",
+          "points": 47,
+          "aliases": [
+            "skydiving",
+            "fallschirm",
+            "skydive",
+            "fallschirmsprung",
+            "abspringen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Bungee-Jumping",
+          "points": 28,
+          "aliases": [
+            "bungee",
+            "bungeejumping",
+            "bungy",
+            "bungee jump",
+            "gummiseil springen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Klettern",
+          "points": 13,
+          "aliases": [
+            "bergsteigen",
+            "felsklettern",
+            "bergklettern",
+            "berg besteigen",
+            "klettersteig"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Leiter hochsteigen",
+          "points": 7,
+          "aliases": [
+            "leiter",
+            "auf die leiter",
+            "leiter hinaufsteigen",
+            "leiter klettern"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Gleitschirmfliegen",
+          "points": 5,
+          "aliases": [
+            "paragliding",
+            "gleitschirm",
+            "drachenfliegen",
+            "gleitschirmfliegen",
+            "paraglider"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1207\",\"en\":\"Tell Me An Activity You Might Do To Prove You Arent Afraid Of Heights\",\"totalcount\":92,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1730",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das Sie niemals zum Training im Fitnessstudio anziehen würden.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "High Heels",
+          "points": 25,
+          "aliases": [
+            "highheels",
+            "stöckelschuhe",
+            "absatzschuhe",
+            "pumps",
+            "stöckel",
+            "hohe schuhe"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Jeans",
+          "points": 24,
+          "aliases": [
+            "jeanshose",
+            "jeanshosen",
+            "denim",
+            "blue jeans",
+            "röhrenjeans"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Kleid oder Rock",
+          "points": 22,
+          "aliases": [
+            "kleid",
+            "rock",
+            "abendkleid",
+            "minirock",
+            "röcke",
+            "sommerkleid"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Badeanzug",
+          "points": 13,
+          "aliases": [
+            "badehose",
+            "bikini",
+            "badekleid",
+            "badekleidung",
+            "badi-kleidung"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Anzug",
+          "points": 11,
+          "aliases": [
+            "businessanzug",
+            "business",
+            "krawatte",
+            "smoking",
+            "kostüm",
+            "büro-outfit"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Stiefel",
+          "points": 5,
+          "aliases": [
+            "boots",
+            "winterstiefel",
+            "gummistiefel",
+            "cowboystiefel",
+            "stiefeletten"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1730\",\"en\":\"Name Something You’d Never Wear To Work Out At The Gym.\",\"totalcount\":96,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q2701",
+      "packId": "freizeit",
+      "text": "Nennen Sie einen Zaubertrick, der gefährlich wäre, wenn der Zauberer ein Schwindler wäre.",
+      "surveySize": 100,
+      "difficulty": 3,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Frau zersägen",
+          "points": 54,
+          "aliases": [
+            "zersägen",
+            "person zersägen",
+            "zersägte jungfrau",
+            "zersägen einer frau",
+            "in zwei teile sägen",
+            "durchsägen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Schwertschlucken",
+          "points": 20,
+          "aliases": [
+            "schwert schlucken",
+            "schwert",
+            "schwerter schlucken",
+            "degen schlucken",
+            "säbel schlucken"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Verschwinden",
+          "points": 15,
+          "aliases": [
+            "verschwindetrick",
+            "verschwinden lassen",
+            "verschwindenlassen",
+            "person verschwinden",
+            "verschwindekabine"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Messerwerfen",
+          "points": 11,
+          "aliases": [
+            "messer werfen",
+            "messer",
+            "messerwerfer",
+            "messer werfen auf person",
+            "messerwurf"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q2701\",\"en\":\"Which Magic Trick Would Become Dangerous If The Magician Was A Phony?\",\"totalcount\":96,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3964",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das man gewinnen kann, ohne intelligent sein zu müssen.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Lotto",
+          "points": 28,
+          "aliases": [
+            "lotterie",
+            "lotto spielen",
+            "los",
+            "rubbellos",
+            "euromillions",
+            "swisslos",
+            "tombola"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kartenspiel",
+          "points": 23,
+          "aliases": [
+            "karten",
+            "jassen",
+            "jass",
+            "poker",
+            "uno",
+            "kartenspiele",
+            "mau-mau",
+            "schwarzer peter"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Bingo",
+          "points": 21,
+          "aliases": [
+            "bingospiel",
+            "bingo spielen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Sportspiel",
+          "points": 14,
+          "aliases": [
+            "sport",
+            "fussball",
+            "match",
+            "ballspiel",
+            "sportwettkampf",
+            "wettkampf",
+            "turnier"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Rennen",
+          "points": 7,
+          "aliases": [
+            "wettrennen",
+            "wettlauf",
+            "autorennen",
+            "rennbahn",
+            "laufen",
+            "sprint"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Quizshow",
+          "points": 4,
+          "aliases": [
+            "gameshow",
+            "game show",
+            "quiz",
+            "fernsehshow",
+            "spielshow",
+            "tv show",
+            "tv-show"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Wettessen",
+          "points": 3,
+          "aliases": [
+            "esswettbewerb",
+            "essen wettbewerb",
+            "hotdog essen",
+            "wettessen gewinnen",
+            "fresswettbewerb",
+            "wettbewerb"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3964\",\"en\":\"Name something you don’t have to be intelligent to win.\",\"totalcount\":97,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4992",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das man an einem schönen Tag macht.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Sonnenbaden",
+          "points": 46,
+          "aliases": [
+            "sonnen",
+            "an der sonne liegen",
+            "sonne tanken",
+            "sich sonnen",
+            "liegen",
+            "sonnenbad"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Gartenarbeit",
+          "points": 31,
+          "aliases": [
+            "garten",
+            "gärtnern",
+            "im garten arbeiten",
+            "gartenarbeiten",
+            "blumen giessen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Velofahren",
+          "points": 15,
+          "aliases": [
+            "velo",
+            "fahrrad",
+            "fahrradfahren",
+            "radfahren",
+            "radeln",
+            "velotour",
+            "bike"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schwimmen gehen",
+          "points": 8,
+          "aliases": [
+            "schwimmen",
+            "baden",
+            "badi",
+            "ins schwimmbad",
+            "an den see"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4992\",\"en\":\"Name something people do on a nice day.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5331",
+      "packId": "freizeit",
+      "text": "Nennen Sie eine Art von Fernsehsendung.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Quizshow",
+          "points": 43,
+          "aliases": [
+            "gameshow",
+            "quiz",
+            "spielshow",
+            "ratespiel",
+            "game show",
+            "familienduell"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Sitcom",
+          "points": 29,
+          "aliases": [
+            "comedy",
+            "comedyserie",
+            "sitcoms",
+            "komödie",
+            "humor"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Drama",
+          "points": 14,
+          "aliases": [
+            "dramaserie",
+            "krimi",
+            "serie",
+            "thriller",
+            "krimiserie"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Reality-TV",
+          "points": 11,
+          "aliases": [
+            "reality",
+            "realityshow",
+            "reality tv",
+            "dschungelcamp",
+            "doku-soap"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Seifenoper",
+          "points": 3,
+          "aliases": [
+            "soap",
+            "daily soap",
+            "telenovela",
+            "soap opera",
+            "soaps"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5331\",\"en\":\"Name a type of TV show.\",\"totalcount\":93,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5607",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas ausser Fernsehen und Film, das man sich anschaut.",
+      "surveySize": 100,
+      "difficulty": 3,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Sport",
+          "points": 58,
+          "aliases": [
+            "fussball",
+            "sportspiel",
+            "sportübertragung",
+            "match",
+            "spiel",
+            "sportanlass"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kinder",
+          "points": 12,
+          "aliases": [
+            "kinder beobachten",
+            "kinder anschauen",
+            "den kindern zuschauen",
+            "kids",
+            "nachwuchs"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Leute",
+          "points": 12,
+          "aliases": [
+            "menschen",
+            "passanten",
+            "leute beobachten",
+            "personen",
+            "menschen beobachten"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Theater",
+          "points": 9,
+          "aliases": [
+            "theaterstück",
+            "ein stück",
+            "schauspiel",
+            "musical",
+            "bühne",
+            "oper"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Uhr",
+          "points": 9,
+          "aliases": [
+            "zeit",
+            "die uhr",
+            "armbanduhr",
+            "wecker",
+            "wanduhr",
+            "auf die uhr schauen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5607\",\"en\":\"Apart from TV and film, name something you watch.\",\"totalcount\":69,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q6328",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das man im Urlaub in den Tropen macht.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Sonnenbaden",
+          "points": 37,
+          "aliases": [
+            "sonnen",
+            "sich sonnen",
+            "sonne tanken",
+            "bräunen",
+            "sonnenbad",
+            "an der sonne liegen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Entspannen",
+          "points": 36,
+          "aliases": [
+            "relaxen",
+            "faulenzen",
+            "ausruhen",
+            "chillen",
+            "nichts tun",
+            "erholen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Schwimmen",
+          "points": 17,
+          "aliases": [
+            "baden",
+            "planschen",
+            "im meer baden",
+            "ins meer",
+            "bademeister",
+            "swimmen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Cocktails trinken",
+          "points": 6,
+          "aliases": [
+            "cocktail",
+            "drinks",
+            "cocktails",
+            "trinken",
+            "drink",
+            "longdrink"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Schnorcheln",
+          "points": 4,
+          "aliases": [
+            "tauchen",
+            "schnorchel",
+            "schnorchelt",
+            "unterwasser",
+            "korallen anschauen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6328\",\"en\":\"Name something people do on a tropical getaway.\",\"totalcount\":89,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7194",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas an einer Zeichentrickfigur, das knallbunt sein kann.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kleidung",
+          "points": 42,
+          "aliases": [
+            "kleider",
+            "outfit",
+            "klamotten",
+            "anzug",
+            "kostüm",
+            "gewand",
+            "hose"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Haare",
+          "points": 37,
+          "aliases": [
+            "haar",
+            "frisur",
+            "haarfarbe",
+            "mähne",
+            "locken",
+            "zöpfe"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Augen",
+          "points": 12,
+          "aliases": [
+            "auge",
+            "augenfarbe",
+            "pupillen",
+            "blick",
+            "kulleraugen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Haut",
+          "points": 9,
+          "aliases": [
+            "hautfarbe",
+            "körper",
+            "fell",
+            "gesicht",
+            "teint",
+            "hautton"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7194\",\"en\":\"Name Something About A Cartoon Character That Might Be Brightly Colored\",\"totalcount\":98,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7524",
+      "packId": "freizeit",
+      "text": "Nennen Sie ein Musikinstrument mit einem traurigen Klang.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Geige",
+          "points": 26,
+          "aliases": [
+            "violine",
+            "fiedel",
+            "streichinstrument",
+            "geigen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Saxophon",
+          "points": 25,
+          "aliases": [
+            "sax",
+            "saxofon",
+            "saxophone",
+            "blasinstrument"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Oboe",
+          "points": 15,
+          "aliases": [
+            "oboen",
+            "holzblasinstrument",
+            "englischhorn"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Cello",
+          "points": 15,
+          "aliases": [
+            "violoncello",
+            "celli",
+            "cellos"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Trompete",
+          "points": 10,
+          "aliases": [
+            "trompeten",
+            "tuba",
+            "horn",
+            "blech",
+            "posaune",
+            "flügelhorn"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Harfe",
+          "points": 9,
+          "aliases": [
+            "harfen",
+            "zupfinstrument",
+            "harfenspiel",
+            "harp"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7524\",\"en\":\"Name a musical instrument with a mournful sound.\",\"totalcount\":61,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8257",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, womit eine Comicfigur fliegen kann, ausser mit einem Flugzeug.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Flügel",
+          "points": 49,
+          "aliases": [
+            "fluegel",
+            "engelsflügel",
+            "schwingen",
+            "federn"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Arme",
+          "points": 19,
+          "aliases": [
+            "arm",
+            "mit den armen",
+            "armflattern",
+            "flattern",
+            "händen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Vogel",
+          "points": 14,
+          "aliases": [
+            "vögel",
+            "adler",
+            "storch",
+            "auf einem vogel",
+            "grosser vogel"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Ballon",
+          "points": 9,
+          "aliases": [
+            "luftballon",
+            "heissluftballon",
+            "ballone",
+            "luftballons",
+            "ballöner"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Drachen",
+          "points": 4,
+          "aliases": [
+            "flugdrachen",
+            "drachenfliegen",
+            "drache",
+            "gleitschirm",
+            "papierdrachen"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Fliegender Teppich",
+          "points": 4,
+          "aliases": [
+            "zauberteppich",
+            "teppich",
+            "flugteppich",
+            "magischer teppich"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8257\",\"en\":\"Other Than An Airplane, What Might A Cartoon Character Use To Help Them Fly?\",\"totalcount\":93,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8344",
+      "packId": "freizeit",
+      "text": "Was könnte passieren, sodass ein Rockkonzert plötzlich abgebrochen wird?",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Schlägerei",
+          "points": 37,
+          "aliases": [
+            "gewalt",
+            "prügelei",
+            "streit",
+            "schlägereien",
+            "krawall",
+            "ausschreitungen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Schlechtes Wetter",
+          "points": 33,
+          "aliases": [
+            "unwetter",
+            "regen",
+            "gewitter",
+            "sturm",
+            "hagel",
+            "blitz"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Feuer",
+          "points": 26,
+          "aliases": [
+            "brand",
+            "feueralarm",
+            "bühnenbrand",
+            "feuerausbruch",
+            "es brennt"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Stromausfall",
+          "points": 3,
+          "aliases": [
+            "strom weg",
+            "blackout",
+            "kein strom",
+            "stromunterbruch",
+            "stromstörung"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8344\",\"en\":\"What Might Happen To Cause A Rock Concert To End Abruptly?\",\"totalcount\":99,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8954",
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, auf dem oder in dem Sie in Ihrem Leben erst ein paar Mal gefahren, geritten oder geflogen sind.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Pferd",
+          "points": 33,
+          "aliases": [
+            "ponys",
+            "reiten",
+            "pony",
+            "reittier",
+            "ross",
+            "gaul"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Flugzeug",
+          "points": 31,
+          "aliases": [
+            "flieger",
+            "jet",
+            "fliegen",
+            "flug",
+            "linienflug",
+            "airplane"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Achterbahn",
+          "points": 20,
+          "aliases": [
+            "rollercoaster",
+            "berg- und talbahn",
+            "bergbahn",
+            "bahn",
+            "achterbahnen",
+            "rutschbahn"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Motorrad",
+          "points": 13,
+          "aliases": [
+            "töff",
+            "motorrad fahren",
+            "motorroller",
+            "harley",
+            "mofa",
+            "motorbike"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8954\",\"en\":\"Name Something You’ve Ridden On Only A Handful Of Times In Your Life.\",\"totalcount\":107,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q9594",
+      "packId": "freizeit",
+      "text": "Nennen Sie eine Situation, in der man eine Landkarte benutzt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Reisen",
+          "points": 30,
+          "aliases": [
+            "verreisen",
+            "reise",
+            "unterwegs",
+            "ausflug",
+            "rundreise",
+            "wandern",
+            "reisen planen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Verirrt sein",
+          "points": 27,
+          "aliases": [
+            "verloren",
+            "sich verlaufen",
+            "verfahren",
+            "verlaufen",
+            "verirrt",
+            "orientierungslos"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Autofahren",
+          "points": 24,
+          "aliases": [
+            "fahren",
+            "autofahrt",
+            "roadtrip",
+            "auto fahren",
+            "strasse",
+            "fahrt"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Ferien",
+          "points": 14,
+          "aliases": [
+            "urlaub",
+            "ferienreise",
+            "urlaubsreise",
+            "ferienort",
+            "sommerferien"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Weg erfragen",
+          "points": 5,
+          "aliases": [
+            "weg fragen",
+            "wegbeschreibung",
+            "den weg suchen",
+            "orientieren",
+            "weg suchen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q9594\",\"en\":\"Name a situation where you would use a map.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    }
+  ]
+}

@@ -1,0 +1,1435 @@
+{
+  "batch": 4,
+  "items": [
+    {
+      "protoqaId": "train_q886",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, in dem meistens mehr Frauen als Männer arbeiten.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Krankenpflege",
+          "aliases": [
+            "pflegefachfrau",
+            "krankenschwester",
+            "pflegerin",
+            "pflege",
+            "krankenpflegerin",
+            "nurse"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Lehrerin",
+          "aliases": [
+            "lehrer",
+            "lehrerin",
+            "kindergärtnerin",
+            "lehrperson",
+            "kindergarten",
+            "primarlehrerin"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Putzfrau",
+          "aliases": [
+            "reinigungskraft",
+            "reinigung",
+            "raumpflegerin",
+            "haushälterin",
+            "zimmermädchen",
+            "putzfee"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Friseurin",
+          "aliases": [
+            "coiffeuse",
+            "friseur",
+            "coiffeur",
+            "haarstylistin",
+            "frisörin"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: maid -> Putzfrau; hairdresser -> Friseurin/Coiffeuse"
+      ]
+    },
+    {
+      "protoqaId": "train_q967",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie ein Ereignis, auf das sich Frauen mehr freuen als ihre Männer.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Hochzeit",
+          "aliases": [
+            "heiraten",
+            "trauung",
+            "hochzeitsfeier",
+            "eigene hochzeit"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Schlussverkauf",
+          "aliases": [
+            "ausverkauf",
+            "sale",
+            "rabattaktion",
+            "shopping",
+            "black friday",
+            "aktion"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Valentinstag",
+          "aliases": [
+            "valentin",
+            "valentine",
+            "valentins tag",
+            "tag der liebe"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Muttertag",
+          "aliases": [
+            "mutter tag",
+            "muttertags",
+            "tag der mutter"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Jahrestag",
+          "aliases": [
+            "hochzeitstag",
+            "jubiläum",
+            "hochzeitsjubiläum",
+            "kennenlerntag"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: sale -> Schlussverkauf",
+        "Hochzeitstag listed as alias of both Hochzeit and Jahrestag; unsure whether dedupe needed"
+      ]
+    },
+    {
+      "protoqaId": "train_q1048",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie eine Kopfbedeckung aus dem Ausland.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Baskenmütze",
+          "aliases": [
+            "barett",
+            "beret",
+            "baske",
+            "französische mütze",
+            "baskenmuetze"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Sombrero",
+          "aliases": [
+            "mexikanischer hut",
+            "mexikanerhut",
+            "mexiko hut",
+            "strohhut"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Zylinder",
+          "aliases": [
+            "zylinderhut",
+            "top hat",
+            "englischer hut",
+            "hut"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Fes",
+          "aliases": [
+            "fez",
+            "türkischer hut",
+            "türkenmütze",
+            "türkische mütze"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Cowboyhut",
+          "aliases": [
+            "cowboy",
+            "stetson",
+            "westernhut",
+            "cowboy hut",
+            "texashut"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Melone",
+          "aliases": [
+            "bowler",
+            "bowlerhut",
+            "melonenhut",
+            "englische melone"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: foreign -> aus dem Ausland (from Swiss view)"
+      ]
+    },
+    {
+      "protoqaId": "train_q1125",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie ein jährliches Ereignis, auf das Sie sich nicht freuen.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Geburtstag",
+          "aliases": [
+            "eigener geburtstag",
+            "älter werden",
+            "mein geburtstag",
+            "geburtstagsfeier"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Steuererklärung",
+          "aliases": [
+            "steuern",
+            "steuerzeit",
+            "steuer",
+            "steuerrechnung",
+            "steuern zahlen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Familientreffen",
+          "aliases": [
+            "familienfest",
+            "verwandtenbesuch",
+            "familienfeier",
+            "verwandte",
+            "familientreff"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Weihnachten",
+          "aliases": [
+            "weihnachtsstress",
+            "weihnachtsfeier",
+            "heiligabend",
+            "xmas",
+            "weihnachtszeit"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Arzttermin",
+          "aliases": [
+            "arztbesuch",
+            "zahnarzt",
+            "check-up",
+            "arzt",
+            "vorsorgeuntersuchung",
+            "zahnarztbesuch"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: tax time -> Steuererklärung"
+      ]
+    },
+    {
+      "protoqaId": "train_q1207",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das man tun kann, um zu beweisen, dass man keine Höhenangst hat.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Fallschirmspringen",
+          "aliases": [
+            "skydiving",
+            "fallschirm",
+            "skydive",
+            "fallschirmsprung",
+            "abspringen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Bungee-Jumping",
+          "aliases": [
+            "bungee",
+            "bungeejumping",
+            "bungy",
+            "bungee jump",
+            "gummiseil springen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Klettern",
+          "aliases": [
+            "bergsteigen",
+            "felsklettern",
+            "bergklettern",
+            "berg besteigen",
+            "klettersteig"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Leiter hochsteigen",
+          "aliases": [
+            "leiter",
+            "auf die leiter",
+            "leiter hinaufsteigen",
+            "leiter klettern"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Gleitschirmfliegen",
+          "aliases": [
+            "paragliding",
+            "gleitschirm",
+            "drachenfliegen",
+            "gleitschirmfliegen",
+            "paraglider"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q1291",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Welchen Namen würden Sie Ihrer Tochter geben, wenn Sie sie nach einer Königin benennen wollten?",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Elisabeth",
+          "aliases": [
+            "elizabeth",
+            "elisabetta",
+            "lisbeth",
+            "elizabeth die zweite",
+            "sissi",
+            "elisa"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Victoria",
+          "aliases": [
+            "viktoria",
+            "queen victoria",
+            "viktoria von england"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Maria",
+          "aliases": [
+            "mary",
+            "marie",
+            "maria stuart",
+            "mary stuart",
+            "maria theresia"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Kleopatra",
+          "aliases": [
+            "cleopatra",
+            "kleo",
+            "cleo",
+            "ägyptische königin"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Anna",
+          "aliases": [
+            "anne",
+            "anne boleyn",
+            "anna boleyn",
+            "anne von england"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: Elizabeth -> Elisabeth, Mary -> Maria, Anne -> Anna"
+      ]
+    },
+    {
+      "protoqaId": "train_q1391",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Was ist das Schäbigste, was Sie besitzen?",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Kleider",
+          "aliases": [
+            "kleidung",
+            "klamotten",
+            "alte kleider",
+            "hose",
+            "pullover",
+            "schuhe",
+            "t-shirt"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "karre",
+            "automobil",
+            "alter wagen",
+            "fahrzeug"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Möbel",
+          "aliases": [
+            "sofa",
+            "couch",
+            "stuhl",
+            "alte möbel",
+            "schrank",
+            "sessel"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Zimmer",
+          "aliases": [
+            "kinderzimmer",
+            "wohnung",
+            "schlafzimmer",
+            "raum",
+            "mein zimmer"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Vorhänge",
+          "aliases": [
+            "vorhang",
+            "gardinen",
+            "store",
+            "storen",
+            "vorhaenge"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 3 (family member, joke answer)",
+        "unsure: question is humorous; 'Zimmer' answer weak"
+      ]
+    },
+    {
+      "protoqaId": "train_q1486",
+      "keep": false,
+      "reason": "celebrity names (James Brown/Dean/Stewart/Garner) mostly unknown here"
+    },
+    {
+      "protoqaId": "train_q1575",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie etwas, das man als Privatdetektiv braucht.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Fernglas",
+          "aliases": [
+            "feldstecher",
+            "binokular",
+            "ferngläser",
+            "fernrohr",
+            "teleskop",
+            "binoculars"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kamera",
+          "aliases": [
+            "fotoapparat",
+            "foto",
+            "fotokamera",
+            "fotoapparate",
+            "teleobjektiv",
+            "kameras"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "fahrbarer untersatz",
+            "pkw"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Kunden",
+          "aliases": [
+            "klienten",
+            "auftraggeber",
+            "aufträge",
+            "auftrag",
+            "kundschaft"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Notizblock",
+          "aliases": [
+            "stift und papier",
+            "block",
+            "notizbuch",
+            "papier und stift",
+            "stift",
+            "notizen"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 2 (gun, unsuitable for kids)",
+        "adapted: private eye -> Privatdetektiv"
+      ]
+    },
+    {
+      "protoqaId": "train_q1656",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das auf Kleider genäht wird.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Knöpfe",
+          "aliases": [
+            "knopf",
+            "kleiderknöpfe",
+            "knoepfe",
+            "hemdknöpfe",
+            "druckknöpfe"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Flicken",
+          "aliases": [
+            "aufnäher",
+            "patches",
+            "patch",
+            "flicken aufnähen",
+            "stoffflicken",
+            "abzeichen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Namensschild",
+          "aliases": [
+            "name",
+            "namensetikett",
+            "etikett",
+            "label",
+            "namen",
+            "namensband"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Reissverschluss",
+          "aliases": [
+            "reisverschluss",
+            "zipper",
+            "zip",
+            "reissverschlüsse",
+            "reissverschluss annähen"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "exactly 4 answers"
+      ]
+    },
+    {
+      "protoqaId": "train_q1730",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das Sie niemals zum Training im Fitnessstudio anziehen würden.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "High Heels",
+          "aliases": [
+            "highheels",
+            "stöckelschuhe",
+            "absatzschuhe",
+            "pumps",
+            "stöckel",
+            "hohe schuhe"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Jeans",
+          "aliases": [
+            "jeanshose",
+            "jeanshosen",
+            "denim",
+            "blue jeans",
+            "röhrenjeans"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Kleid oder Rock",
+          "aliases": [
+            "kleid",
+            "rock",
+            "abendkleid",
+            "minirock",
+            "röcke",
+            "sommerkleid"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Badeanzug",
+          "aliases": [
+            "badehose",
+            "bikini",
+            "badekleid",
+            "badekleidung",
+            "badi-kleidung"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Anzug",
+          "aliases": [
+            "businessanzug",
+            "business",
+            "krawatte",
+            "smoking",
+            "kostüm",
+            "büro-outfit"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Stiefel",
+          "aliases": [
+            "boots",
+            "winterstiefel",
+            "gummistiefel",
+            "cowboystiefel",
+            "stiefeletten"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q1809",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas im Haus, das man nicht eingeschaltet lassen sollte, wenn man weggeht.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Licht",
+          "aliases": [
+            "lampen",
+            "beleuchtung",
+            "lampe",
+            "lichter",
+            "lichtschalter"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Herd",
+          "aliases": [
+            "backofen",
+            "ofen",
+            "kochherd",
+            "kochfeld",
+            "herdplatte",
+            "kochplatte"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Kaffeemaschine",
+          "aliases": [
+            "kaffeemaschinen",
+            "kaffeeautomat",
+            "nespresso",
+            "kaffee",
+            "kaffeemaschine"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Fernseher",
+          "aliases": [
+            "tv",
+            "fernsehen",
+            "tv-gerät",
+            "glotze",
+            "fernsehgerät"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Bügeleisen",
+          "aliases": [
+            "bügeleisen",
+            "bügelstation",
+            "bügeln",
+            "eisen",
+            "plätteisen"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "merged oven into Herd (Backofen/Herd are one answer when speaking)"
+      ]
+    },
+    {
+      "protoqaId": "train_q1890",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie jemanden, dem Kinder Briefe schreiben.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Christkind",
+          "aliases": [
+            "weihnachtsmann",
+            "samichlaus",
+            "nikolaus",
+            "santa",
+            "santa claus",
+            "chlaus"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Eltern",
+          "aliases": [
+            "mama",
+            "papa",
+            "mutter",
+            "vater",
+            "mami",
+            "papi"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Grosseltern",
+          "aliases": [
+            "oma",
+            "opa",
+            "grossmutter",
+            "grossvater",
+            "grosi",
+            "grosspapi"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Freunde",
+          "aliases": [
+            "freund",
+            "freundin",
+            "freunde und freundinnen",
+            "kollegen",
+            "kameraden"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Brieffreund",
+          "aliases": [
+            "brieffreundin",
+            "brieffreunde",
+            "pen pal",
+            "penfriend",
+            "brieffreundschaft"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: Santa -> Christkind/Samichlaus",
+        "dropped cluster 5 (president, no Swiss equivalent that fits)"
+      ]
+    },
+    {
+      "protoqaId": "train_q2050",
+      "keep": false,
+      "reason": "celebrity (Janet Jackson doll) and adult wardrobe-malfunction joke"
+    },
+    {
+      "protoqaId": "train_q2129",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man auf Pasta gibt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Sauce",
+          "aliases": [
+            "tomatensauce",
+            "sosse",
+            "tomatensosse",
+            "pastasauce",
+            "bolognese",
+            "tomatensugo"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Käse",
+          "aliases": [
+            "parmesan",
+            "reibkäse",
+            "geriebener käse",
+            "sbrinz",
+            "reibkaese",
+            "emmentaler"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Fleischbällchen",
+          "aliases": [
+            "hackbällchen",
+            "fleischbälle",
+            "meatballs",
+            "hackfleisch",
+            "fleischkügelchen",
+            "hackbälle"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Poulet",
+          "aliases": [
+            "huhn",
+            "hähnchen",
+            "pouletstücke",
+            "pouletbrust",
+            "hühnchen",
+            "chicken"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "exactly 4 answers"
+      ]
+    },
+    {
+      "protoqaId": "train_q2206",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie etwas, das ein Kind in den Kindergarten mitnimmt, um es den anderen zu zeigen.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Haustier",
+          "aliases": [
+            "tier",
+            "hund",
+            "katze",
+            "meerschweinchen",
+            "hamster",
+            "kaninchen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Spielzeug",
+          "aliases": [
+            "spielsachen",
+            "spiel",
+            "puppe",
+            "teddy",
+            "plüschtier",
+            "lieblingsspielzeug",
+            "stofftier"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Foto",
+          "aliases": [
+            "fotos",
+            "bild",
+            "fotografie",
+            "familienfoto",
+            "bilder"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Buch",
+          "aliases": [
+            "bücher",
+            "lieblingsbuch",
+            "bilderbuch",
+            "geschichtenbuch",
+            "comic"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Muschel",
+          "aliases": [
+            "muscheln",
+            "stein",
+            "steine",
+            "schneckenhaus",
+            "ferienandenken",
+            "souvenir"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: show-and-tell -> in den Kindergarten mitnehmen/zeigen (not a common Swiss school routine)"
+      ]
+    },
+    {
+      "protoqaId": "train_q2282",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie jemanden, der für Sie angibt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Eltern",
+          "aliases": [
+            "mama",
+            "papa",
+            "mutter",
+            "vater",
+            "mami",
+            "papi"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Ehepartner",
+          "aliases": [
+            "partner",
+            "ehemann",
+            "ehefrau",
+            "mann",
+            "frau",
+            "partnerin",
+            "gatte"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Freund",
+          "aliases": [
+            "freunde",
+            "freundin",
+            "kollege",
+            "kumpel",
+            "bester freund",
+            "beste freundin"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Kinder",
+          "aliases": [
+            "sohn",
+            "tochter",
+            "nachwuchs",
+            "kind",
+            "söhne",
+            "töchter"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Geschwister",
+          "aliases": [
+            "bruder",
+            "schwester",
+            "bruder oder schwester",
+            "geschwisterchen",
+            "brüder",
+            "schwestern"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Grosseltern",
+          "aliases": [
+            "oma",
+            "opa",
+            "grossmutter",
+            "grossvater",
+            "grosi",
+            "grosspapi"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: 'angeben' (brag) fits, alternative 'prahlen'"
+      ]
+    },
+    {
+      "protoqaId": "train_q2365",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man kurze Hosen zur Arbeit trägt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Bademeister",
+          "aliases": [
+            "bademeisterin",
+            "rettungsschwimmer",
+            "badmeister",
+            "schwimmlehrer",
+            "lifeguard",
+            "bademeister im schwimmbad"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Briefträger",
+          "aliases": [
+            "postbote",
+            "pöstler",
+            "pöstlerin",
+            "briefträgerin",
+            "postbotin",
+            "post",
+            "paketbote"
+          ],
+          "clusters": [
+            1,
+            2
+          ]
+        },
+        {
+          "label": "Sportler",
+          "aliases": [
+            "athlet",
+            "sportlerin",
+            "profisportler",
+            "fussballer",
+            "leichtathlet",
+            "athletin"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Sportlehrer",
+          "aliases": [
+            "turnlehrer",
+            "sportlehrerin",
+            "turnlehrerin",
+            "fitnesstrainer",
+            "sportunterricht",
+            "trainer"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "merged 1+2: mail carrier/postman are one answer in German",
+        "exactly 4 answers"
+      ]
+    },
+    {
+      "protoqaId": "train_q2449",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man mit einem Zündholz anzündet.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Kerzen",
+          "aliases": [
+            "kerze",
+            "adventskranz",
+            "teelicht",
+            "teelichter",
+            "kerzen anzünden"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Zigaretten",
+          "aliases": [
+            "zigarette",
+            "zigi",
+            "zigarre",
+            "pfeife",
+            "zigarren",
+            "tabak"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Grill",
+          "aliases": [
+            "grillfeuer",
+            "holzkohle",
+            "grillkohle",
+            "barbecue",
+            "bbq",
+            "grillieren"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Feuer",
+          "aliases": [
+            "lagerfeuer",
+            "cheminée",
+            "cheminéefeuer",
+            "kamin",
+            "kaminfeuer",
+            "feuerstelle",
+            "brennholz"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Zündflamme",
+          "aliases": [
+            "gasherd",
+            "gas",
+            "gasofen",
+            "gasflamme",
+            "gasheizung",
+            "gasbrenner"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: match -> Zündholz; pilot light -> Zündflamme/Gasherd",
+        "unsure: cigarettes kept (mild for kids)"
+      ]
+    },
+    {
+      "protoqaId": "train_q2531",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie einen Ort, an dem Sie Ihre Zahnbürste nicht aufbewahren möchten.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Toilette",
+          "aliases": [
+            "wc",
+            "klo",
+            "auf dem klo",
+            "in der toilette",
+            "toilettenschüssel",
+            "klosett"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Boden",
+          "aliases": [
+            "auf dem boden",
+            "fussboden",
+            "am boden",
+            "bodenbelag",
+            "auf dem fussboden"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Küche",
+          "aliases": [
+            "in der küche",
+            "kueche",
+            "spülbecken",
+            "küchenschublade",
+            "abwaschbecken"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Handtasche",
+          "aliases": [
+            "tasche",
+            "rucksack",
+            "handtäschchen",
+            "einkaufstasche",
+            "schultasche"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Hosentasche",
+          "aliases": [
+            "jackentasche",
+            "in der hose",
+            "hosensack",
+            "hosentaschen",
+            "jackensack"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Garage",
+          "aliases": [
+            "in der garage",
+            "werkstatt",
+            "keller",
+            "werkzeugkasten",
+            "autogarage"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: purse -> Handtasche, pocket -> Hosentasche"
+      ]
+    }
+  ]
+}

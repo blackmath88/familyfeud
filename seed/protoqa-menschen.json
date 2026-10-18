@@ -1,0 +1,2709 @@
+{
+  "pack": {
+    "id": "menschen",
+    "name": "Menschen & Beziehungen",
+    "source": "protoqa"
+  },
+  "questions": [
+    {
+      "id": "pqa-r1q1",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das man bei einer neuen Bekanntschaft nur schwer erraten kann.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Alter",
+          "points": 36,
+          "aliases": [
+            "wie alt",
+            "geburtstag",
+            "geburtsdatum",
+            "jahrgang",
+            "sternzeichen",
+            "jahre"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Gedanken",
+          "points": 29,
+          "aliases": [
+            "lieblingsfarbe",
+            "lieblingsessen",
+            "was er denkt",
+            "gefühle",
+            "interessen",
+            "musikgeschmack",
+            "charakter",
+            "hobbys"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Nachname",
+          "points": 12,
+          "aliases": [
+            "name",
+            "familienname",
+            "wie er heisst",
+            "zuname"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Beruf",
+          "points": 11,
+          "aliases": [
+            "job",
+            "lohn",
+            "gehalt",
+            "religion",
+            "ausbildung",
+            "vergangenheit",
+            "wohnort"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Eltern",
+          "points": 6,
+          "aliases": [
+            "familie",
+            "vater",
+            "mutter",
+            "namen der eltern",
+            "partner"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Gewicht",
+          "points": 5,
+          "aliases": [
+            "grösse",
+            "körpergrösse",
+            "iq",
+            "allergien",
+            "intelligenz"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q1\",\"en\":\"Name something that is hard to guess about a person you are just meeting.\",\"totalcount\":98,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q3",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das ein Mönch wahrscheinlich nicht besitzt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Waffe",
+          "points": 23,
+          "aliases": [
+            "waffen",
+            "pistole",
+            "gewehr",
+            "schwert",
+            "messer",
+            "revolver"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Handy",
+          "points": 17,
+          "aliases": [
+            "smartphone",
+            "auto",
+            "natel",
+            "fernseher",
+            "computer",
+            "spielkonsole",
+            "uhr"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Alkohol",
+          "points": 12,
+          "aliases": [
+            "bier",
+            "drogen",
+            "zigaretten",
+            "wein",
+            "zigarren",
+            "gras",
+            "schnaps"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Ehefrau",
+          "points": 9,
+          "aliases": [
+            "frau",
+            "freundin",
+            "beziehung",
+            "partnerin",
+            "familie",
+            "kinder"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Geld",
+          "points": 8,
+          "aliases": [
+            "schmuck",
+            "gold",
+            "reichtum",
+            "luxus",
+            "juwelen",
+            "vermögen"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Haare",
+          "points": 3,
+          "aliases": [
+            "frisur",
+            "haarpracht",
+            "locken",
+            "lange haare"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q3\",\"en\":\"Name something a monk probably would not own.\",\"totalcount\":95,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q11",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das Kinder schützt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kindersitz / Helm",
+          "points": 41,
+          "aliases": [
+            "gurt",
+            "sicherheitsgurt",
+            "helm",
+            "velohelm",
+            "autositz",
+            "anschnallgurt",
+            "sicherheitssitz"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Eltern",
+          "points": 14,
+          "aliases": [
+            "mama",
+            "papa",
+            "aufsicht",
+            "babysitter",
+            "kindergarten",
+            "erwachsene",
+            "familie"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Polizei",
+          "points": 10,
+          "aliases": [
+            "notruf",
+            "117",
+            "144",
+            "polizist",
+            "feuerwehr"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kinderbett",
+          "points": 8,
+          "aliases": [
+            "gitterbett",
+            "wiege",
+            "babybett",
+            "kuscheltier",
+            "teddy",
+            "kissen",
+            "spielzeug"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Zaun",
+          "points": 7,
+          "aliases": [
+            "gitter",
+            "treppengitter",
+            "türschloss",
+            "schloss",
+            "geländer",
+            "steckdosenschutz",
+            "tür"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Regeln",
+          "points": 7,
+          "aliases": [
+            "aufpassen",
+            "vorsicht",
+            "verbote",
+            "fremden nicht folgen",
+            "gemüse essen",
+            "schlafen"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Kleidung",
+          "points": 5,
+          "aliases": [
+            "jacke",
+            "windeln",
+            "mantel",
+            "warme kleider",
+            "schnuggi",
+            "schoppen"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Impfungen",
+          "points": 4,
+          "aliases": [
+            "arzt",
+            "medizin",
+            "medikamente",
+            "impfung",
+            "doktor",
+            "kinderarzt"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q11\",\"en\":\"Name something that keeps children safe.\",\"totalcount\":97,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q19",
+      "packId": "menschen",
+      "text": "Nennen Sie einen Zweck, für den Sie wahrscheinlich spenden würden.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Krebsforschung",
+          "points": 37,
+          "aliases": [
+            "krebs",
+            "krebshilfe",
+            "krebsliga",
+            "brustkrebs",
+            "krebskranke",
+            "krebsbekämpfung"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kinderhilfe",
+          "points": 17,
+          "aliases": [
+            "kinder",
+            "kinder in not",
+            "waisenkinder",
+            "strassenkinder",
+            "unicef",
+            "hungernde kinder",
+            "arme kinder"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Hunger und Armut",
+          "points": 11,
+          "aliases": [
+            "armut",
+            "hunger",
+            "flüchtlinge",
+            "obdachlose",
+            "kriegsopfer",
+            "essen",
+            "hilfswerk",
+            "winterhilfe"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Rotes Kreuz",
+          "points": 8,
+          "aliases": [
+            "rotkreuz",
+            "blutspende",
+            "blut",
+            "rotes kreuz schweiz",
+            "sanität"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Aidshilfe",
+          "points": 6,
+          "aliases": [
+            "aids",
+            "hiv",
+            "aidskranke",
+            "aidsopfer",
+            "tote",
+            "hospiz"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Umweltschutz",
+          "points": 4,
+          "aliases": [
+            "klima",
+            "klimaschutz",
+            "greenpeace",
+            "erdbeben",
+            "naturkatastrophen",
+            "wwf",
+            "katastrophenhilfe"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q19\",\"en\":\"Name a cause you are likely to donate to.\",\"totalcount\":93,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q5",
+      "packId": "menschen",
+      "text": "Nennen Sie ein Zeichen dafür, dass zwei Menschen befreundet sind.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Umarmen",
+          "points": 38,
+          "aliases": [
+            "umarmung",
+            "lächeln",
+            "küssen",
+            "körperkontakt",
+            "begrüssungskuss",
+            "liebe",
+            "herzlichkeit",
+            "wangenküsschen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Vertrauen",
+          "points": 21,
+          "aliases": [
+            "loyalität",
+            "treue",
+            "geheimnisse teilen",
+            "geheimnisse",
+            "zuverlässigkeit",
+            "ehrlichkeit"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Reden",
+          "points": 16,
+          "aliases": [
+            "miteinander reden",
+            "gespräche",
+            "telefonieren",
+            "kommunikation",
+            "quatschen",
+            "plaudern",
+            "anrufen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Zeit zusammen",
+          "points": 13,
+          "aliases": [
+            "zusammen abhängen",
+            "immer zusammen",
+            "gemeinsame zeit",
+            "treffen",
+            "zusammen unterwegs",
+            "ausgehen",
+            "zusammen spazieren"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Lachen",
+          "points": 4,
+          "aliases": [
+            "witze",
+            "witze erzählen",
+            "gemeinsam lachen",
+            "spass haben",
+            "scherzen",
+            "blödeln"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Begrüssen",
+          "points": 3,
+          "aliases": [
+            "grüssen",
+            "hallo sagen",
+            "händeschütteln",
+            "handschlag",
+            "begrüssung",
+            "winken"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Unterstützen",
+          "points": 2,
+          "aliases": [
+            "helfen",
+            "unterstützung",
+            "füreinander da sein",
+            "beistehen",
+            "zusammenhalten"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q5\",\"en\":\"Name a sign that two people are friends.\",\"totalcount\":91,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q7",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das Eltern ihren Kindern verbieten.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Auf Betten hüpfen",
+          "points": 33,
+          "aliases": [
+            "herumtoben",
+            "toben",
+            "laut sein",
+            "schreien",
+            "rumhüpfen",
+            "hüpfen",
+            "mit schere rennen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Rauchen, Alkohol",
+          "points": 12,
+          "aliases": [
+            "rauchen",
+            "alkohol",
+            "alkohol trinken",
+            "drogen",
+            "drogen nehmen",
+            "kiffen",
+            "zigaretten"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Streiten",
+          "points": 12,
+          "aliases": [
+            "prügeln",
+            "schlagen",
+            "raufen",
+            "zanken",
+            "sich schlagen",
+            "kämpfen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Stehlen",
+          "points": 9,
+          "aliases": [
+            "klauen",
+            "diebstahl",
+            "stibitzen",
+            "mitlaufen lassen",
+            "rauben"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Rennen",
+          "points": 9,
+          "aliases": [
+            "herumrennen",
+            "rumrennen",
+            "im kreis rennen",
+            "herumlaufen",
+            "sprinten"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Lügen",
+          "points": 8,
+          "aliases": [
+            "lüge",
+            "schwindeln",
+            "flunkern",
+            "nicht die wahrheit sagen"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Schimpfwörter",
+          "points": 4,
+          "aliases": [
+            "fluchen",
+            "schimpfen",
+            "böse wörter",
+            "schlimme wörter",
+            "kraftausdrücke"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Mit Fremden reden",
+          "points": 4,
+          "aliases": [
+            "fremde ansprechen",
+            "mit fremden gehen",
+            "mit fremden sprechen",
+            "zu fremden ins auto",
+            "fremde"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q7\",\"en\":\"Name something parents tell their kids not to do\",\"totalcount\":95,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q11",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das man mit engen Freunden tut, aber nicht mit Fremden.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Etwas unternehmen",
+          "points": 30,
+          "aliases": [
+            "ausgehen",
+            "party machen",
+            "feiern",
+            "verreisen",
+            "ins kino gehen",
+            "spazieren",
+            "zusammen verreisen",
+            "filme schauen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Geheimnisse teilen",
+          "points": 15,
+          "aliases": [
+            "geheimnisse",
+            "probleme besprechen",
+            "über liebe reden",
+            "sich anvertrauen",
+            "privates erzählen",
+            "vertraulich reden"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Umarmen",
+          "points": 14,
+          "aliases": [
+            "umarmung",
+            "knuddeln",
+            "drücken",
+            "küssen",
+            "necken",
+            "scherzen",
+            "witze erzählen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Zusammen essen",
+          "points": 13,
+          "aliases": [
+            "essen",
+            "trinken",
+            "bier trinken",
+            "znacht",
+            "abendessen",
+            "gemeinsam essen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Übernachten",
+          "points": 8,
+          "aliases": [
+            "zusammen schlafen",
+            "im selben zimmer schlafen",
+            "pyjamaparty",
+            "übernachtung",
+            "bei freunden schlafen"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Reden",
+          "points": 6,
+          "aliases": [
+            "quatschen",
+            "plaudern",
+            "unterhalten",
+            "tratschen",
+            "offen reden",
+            "schwatzen"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Furzen",
+          "points": 5,
+          "aliases": [
+            "pupsen",
+            "schlafanzug tragen",
+            "weinen",
+            "lachen",
+            "pyjama tragen",
+            "rülpsen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q11\",\"en\":\"Name something people do with close friends that they wouldn't do with a stranger.\",\"totalcount\":97,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q15",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, woran man sich auch im hohen Alter noch lange erinnert.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Erste Liebe",
+          "points": 32,
+          "aliases": [
+            "erster kuss",
+            "der erste kuss",
+            "hochzeit",
+            "grosse liebe",
+            "erste freundin",
+            "erster freund",
+            "verliebtsein"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Familie",
+          "points": 21,
+          "aliases": [
+            "mutter",
+            "eltern",
+            "kinder",
+            "geburt",
+            "freunde",
+            "grossmutter",
+            "haustiere",
+            "ehepartner"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Namen",
+          "points": 15,
+          "aliases": [
+            "name",
+            "alter",
+            "familienname",
+            "geburtsdatum",
+            "vornamen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kindheit",
+          "points": 15,
+          "aliases": [
+            "jugend",
+            "kindheitserinnerungen",
+            "schulzeit",
+            "als kind",
+            "jugendzeit",
+            "kinderzeit"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Geburtstag",
+          "points": 6,
+          "aliases": [
+            "geburtstage",
+            "geburtstagsfeier",
+            "geburtstagsfest",
+            "der geburtstag"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Ferien",
+          "points": 5,
+          "aliases": [
+            "reisen",
+            "reise",
+            "urlaub",
+            "glückliche momente",
+            "ferienreisen",
+            "ausflüge"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Unfälle",
+          "points": 2,
+          "aliases": [
+            "unfall",
+            "schlechte erfahrungen",
+            "schlimme erlebnisse",
+            "schicksalsschläge",
+            "schlimmes erlebnis"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q15\",\"en\":\"Name something that people often remember for a long time, even when they get old.\",\"totalcount\":95,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q32",
+      "packId": "menschen",
+      "text": "Nennen Sie einen Grund, warum ein Kind nicht mit einem anderen Kind befreundet sein will.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Ist gemein",
+          "points": 49,
+          "aliases": [
+            "gemein",
+            "fies",
+            "mobbing",
+            "mobben",
+            "schlägt",
+            "hänselt",
+            "teilt nicht",
+            "egoistisch"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Mag ihn nicht",
+          "points": 9,
+          "aliases": [
+            "unsympathisch",
+            "sympathie fehlt",
+            "mögen sich nicht",
+            "hasst ihn",
+            "kann ihn nicht leiden",
+            "antipathie"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Schüchternheit",
+          "points": 9,
+          "aliases": [
+            "schüchtern",
+            "zu schüchtern",
+            "scheu",
+            "zurückhaltend",
+            "verlegen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Streit",
+          "points": 8,
+          "aliases": [
+            "streiten",
+            "zoff",
+            "sie streiten",
+            "sie haben sich gestritten",
+            "krach",
+            "auseinandersetzung"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Neid",
+          "points": 5,
+          "aliases": [
+            "eifersucht",
+            "eifersüchtig",
+            "neidisch",
+            "missgunst"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q32\",\"en\":\"Name a reason why a child may not want to be friends with another child.\",\"totalcount\":85,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q37",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, weshalb Sie nicht mehr mit Ihrem besten Freund reden würden.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Verrat",
+          "points": 47,
+          "aliases": [
+            "betrug",
+            "verraten",
+            "lügen",
+            "lüge",
+            "hintergehen",
+            "vertrauensbruch",
+            "unehrlichkeit",
+            "fremdgehen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Streit",
+          "points": 22,
+          "aliases": [
+            "krach",
+            "zoff",
+            "beleidigungen",
+            "beleidigen",
+            "auseinandersetzung",
+            "konflikt",
+            "schlägerei"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Partner ausspannen",
+          "points": 9,
+          "aliases": [
+            "freundin ausspannen",
+            "ex-partner",
+            "ex",
+            "tratsch",
+            "klatsch",
+            "lästern",
+            "freundin"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Geld",
+          "points": 4,
+          "aliases": [
+            "schulden",
+            "geld schulden",
+            "geldstreit",
+            "geld nicht zurückzahlen",
+            "kohle"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q37\",\"en\":\"Name something that would cause you to stop speaking to your best friend.\",\"totalcount\":91,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q40",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, wovor sich Kinder fürchten, aber später nicht mehr.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Dunkelheit",
+          "points": 28,
+          "aliases": [
+            "dunkel",
+            "finsternis",
+            "die dunkelheit",
+            "nacht",
+            "schatten"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Monster",
+          "points": 18,
+          "aliases": [
+            "monster unter dem bett",
+            "schrankmonster",
+            "ungeheuer",
+            "schwarzer mann",
+            "buhmann",
+            "bölima"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Geister",
+          "points": 15,
+          "aliases": [
+            "gespenster",
+            "geist",
+            "gespenst",
+            "spuk"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Clowns",
+          "points": 10,
+          "aliases": [
+            "clown",
+            "die clowns",
+            "harlekin",
+            "zirkusclown"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Spinnen",
+          "points": 5,
+          "aliases": [
+            "spinne",
+            "krabbeltiere",
+            "achtbeiner",
+            "insekten"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q40\",\"en\":\"Name something scary that people are no longer scared of when they get older.\",\"totalcount\":93,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-train-q647",
+      "packId": "menschen",
+      "text": "Nennen Sie ein Wort für «Auf Wiedersehen» in einer Fremdsprache.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Adiós",
+          "points": 30,
+          "aliases": [
+            "adios",
+            "hasta luego",
+            "hasta la vista",
+            "adios amigos",
+            "hasta mañana",
+            "spanisch"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Ciao",
+          "points": 22,
+          "aliases": [
+            "tschau",
+            "arrivederci",
+            "ciao ciao",
+            "tschao",
+            "a presto",
+            "italienisch"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Au revoir",
+          "points": 18,
+          "aliases": [
+            "aurevoir",
+            "adieu",
+            "à bientôt",
+            "a bientot",
+            "französisch",
+            "salut",
+            "ade"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Sayonara",
+          "points": 16,
+          "aliases": [
+            "sajonara",
+            "japanisch",
+            "mata ne",
+            "ja ne",
+            "mata ashita"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Aloha",
+          "points": 14,
+          "aliases": [
+            "hawaiianisch",
+            "alohaa",
+            "a hui hou",
+            "mahalo"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q647\",\"en\":\"Name a way of saying goodbye in another language other than English.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q808",
+      "packId": "menschen",
+      "text": "Nennen Sie einen Anlass, für den man eine Rede schreibt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Hochzeit",
+          "points": 45,
+          "aliases": [
+            "hochzeitsrede",
+            "trauung",
+            "heirat",
+            "polterabend",
+            "trauzeuge",
+            "hochzeitsfeier"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Abschlussfeier",
+          "points": 29,
+          "aliases": [
+            "abschluss",
+            "diplomfeier",
+            "schulabschluss",
+            "graduation",
+            "diplomübergabe",
+            "maturafeier",
+            "abschlussrede"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Wahl",
+          "points": 17,
+          "aliases": [
+            "wahlkampf",
+            "wahlen",
+            "wahlrede",
+            "politik",
+            "kandidatur",
+            "abstimmung",
+            "kampagne"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Beerdigung",
+          "points": 9,
+          "aliases": [
+            "trauerfeier",
+            "bestattung",
+            "trauerrede",
+            "begräbnis",
+            "abdankung",
+            "todesfall"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q808\",\"en\":\"Name an event for writing a speech.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q967",
+      "packId": "menschen",
+      "text": "Nennen Sie ein Ereignis, auf das sich Frauen mehr freuen als ihre Männer.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Hochzeit",
+          "points": 54,
+          "aliases": [
+            "heiraten",
+            "trauung",
+            "hochzeitsfeier",
+            "eigene hochzeit"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Schlussverkauf",
+          "points": 23,
+          "aliases": [
+            "ausverkauf",
+            "sale",
+            "rabattaktion",
+            "shopping",
+            "black friday",
+            "aktion"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Valentinstag",
+          "points": 14,
+          "aliases": [
+            "valentin",
+            "valentine",
+            "valentins tag",
+            "tag der liebe"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Muttertag",
+          "points": 5,
+          "aliases": [
+            "mutter tag",
+            "muttertags",
+            "tag der mutter"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Jahrestag",
+          "points": 4,
+          "aliases": [
+            "hochzeitstag",
+            "jubiläum",
+            "hochzeitsjubiläum",
+            "kennenlerntag"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q967\",\"en\":\"Name an event that wives get more excited about than their husbands.\",\"totalcount\":93,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1291",
+      "packId": "menschen",
+      "text": "Welchen Namen würden Sie Ihrer Tochter geben, wenn Sie sie nach einer Königin benennen wollten?",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Elisabeth",
+          "points": 62,
+          "aliases": [
+            "elizabeth",
+            "elisabetta",
+            "lisbeth",
+            "elizabeth die zweite",
+            "sissi",
+            "elisa"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Victoria",
+          "points": 15,
+          "aliases": [
+            "viktoria",
+            "queen victoria",
+            "viktoria von england"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Maria",
+          "points": 13,
+          "aliases": [
+            "mary",
+            "marie",
+            "maria stuart",
+            "mary stuart",
+            "maria theresia"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kleopatra",
+          "points": 5,
+          "aliases": [
+            "cleopatra",
+            "kleo",
+            "cleo",
+            "ägyptische königin"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Anna",
+          "points": 4,
+          "aliases": [
+            "anne",
+            "anne boleyn",
+            "anna boleyn",
+            "anne von england"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1291\",\"en\":\"What Name Would You Give Your Daughter If You Wanted To Name Her After A Queen\",\"totalcount\":91,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1890",
+      "packId": "menschen",
+      "text": "Nennen Sie jemanden, dem Kinder Briefe schreiben.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Christkind",
+          "points": 65,
+          "aliases": [
+            "weihnachtsmann",
+            "samichlaus",
+            "nikolaus",
+            "santa",
+            "santa claus",
+            "chlaus"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Eltern",
+          "points": 12,
+          "aliases": [
+            "mama",
+            "papa",
+            "mutter",
+            "vater",
+            "mami",
+            "papi"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Grosseltern",
+          "points": 10,
+          "aliases": [
+            "oma",
+            "opa",
+            "grossmutter",
+            "grossvater",
+            "grosi",
+            "grosspapi"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Freunde",
+          "points": 5,
+          "aliases": [
+            "freund",
+            "freundin",
+            "freunde und freundinnen",
+            "kollegen",
+            "kameraden"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Brieffreund",
+          "points": 5,
+          "aliases": [
+            "brieffreundin",
+            "brieffreunde",
+            "pen pal",
+            "penfriend",
+            "brieffreundschaft"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1890\",\"en\":\"Name Someone Kids Write Letters To.\",\"totalcount\":94,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q2282",
+      "packId": "menschen",
+      "text": "Nennen Sie jemanden, der für Sie angibt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Eltern",
+          "points": 60,
+          "aliases": [
+            "mama",
+            "papa",
+            "mutter",
+            "vater",
+            "mami",
+            "papi"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Ehepartner",
+          "points": 24,
+          "aliases": [
+            "partner",
+            "ehemann",
+            "ehefrau",
+            "mann",
+            "frau",
+            "partnerin",
+            "gatte"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Freund",
+          "points": 6,
+          "aliases": [
+            "freunde",
+            "freundin",
+            "kollege",
+            "kumpel",
+            "bester freund",
+            "beste freundin"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kinder",
+          "points": 5,
+          "aliases": [
+            "sohn",
+            "tochter",
+            "nachwuchs",
+            "kind",
+            "söhne",
+            "töchter"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Geschwister",
+          "points": 2,
+          "aliases": [
+            "bruder",
+            "schwester",
+            "bruder oder schwester",
+            "geschwisterchen",
+            "brüder",
+            "schwestern"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Grosseltern",
+          "points": 2,
+          "aliases": [
+            "oma",
+            "opa",
+            "grossmutter",
+            "grossvater",
+            "grosi",
+            "grosspapi"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q2282\",\"en\":\"Name someone who does your bragging for you.\",\"totalcount\":96,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q2979",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das einen plötzlich an den Partner oder die Partnerin denken lässt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Lied",
+          "points": 60,
+          "aliases": [
+            "song",
+            "musik",
+            "melodie",
+            "schlager",
+            "liebeslied"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Geruch",
+          "points": 14,
+          "aliases": [
+            "duft",
+            "parfum",
+            "parfüm",
+            "gestank",
+            "aftershave",
+            "riechen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Film",
+          "points": 13,
+          "aliases": [
+            "kinofilm",
+            "liebesfilm",
+            "serie",
+            "kino",
+            "filmszene"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Foto",
+          "points": 12,
+          "aliases": [
+            "bild",
+            "fotografie",
+            "photo",
+            "bilder",
+            "fotos",
+            "porträt"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q2979\",\"en\":\"Name Something That Can Make A Person Suddenly Think Of Their Partner.\",\"totalcount\":98,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3235",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, dessen Verlust ein Kind zum Weinen bringen kann.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Spielzeug",
+          "points": 26,
+          "aliases": [
+            "spielsachen",
+            "spielsache",
+            "puppe",
+            "auto",
+            "lieblingsspielzeug",
+            "legofigur"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Schmusedecke",
+          "points": 21,
+          "aliases": [
+            "decke",
+            "schmusetuch",
+            "kuscheldecke",
+            "schnuffeltuch",
+            "tüchlein",
+            "nuscheli",
+            "nuggi"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Haustier",
+          "points": 19,
+          "aliases": [
+            "tier",
+            "hund",
+            "katze",
+            "hamster",
+            "meerschweinchen",
+            "kaninchen",
+            "büsi"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Teddybär",
+          "points": 14,
+          "aliases": [
+            "teddy",
+            "kuscheltier",
+            "stofftier",
+            "plüschtier",
+            "bär",
+            "teddybaer"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Zahn",
+          "points": 11,
+          "aliases": [
+            "milchzahn",
+            "zähne",
+            "zahnverlust",
+            "wackelzahn"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Spiel",
+          "points": 9,
+          "aliases": [
+            "videospiel",
+            "gameboy",
+            "spielkonsole",
+            "game",
+            "gesellschaftsspiel",
+            "match"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3235\",\"en\":\"Name Something A Child Might Cry Over Losing.\",\"totalcount\":94,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3802",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das man gern einen Tag lang mit der besten Freundin tauschen würde.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kleider",
+          "points": 48,
+          "aliases": [
+            "kleidung",
+            "schuhe",
+            "klamotten",
+            "outfit",
+            "kleiderschrank",
+            "garderobe",
+            "kleider und schuhe"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Partner",
+          "points": 14,
+          "aliases": [
+            "mann",
+            "ehemann",
+            "freund",
+            "partnerin",
+            "lebenspartner",
+            "gatte"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Auto",
+          "points": 13,
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "pkw",
+            "sportwagen",
+            "automobil"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schmuck",
+          "points": 11,
+          "aliases": [
+            "juwelen",
+            "ringe",
+            "halskette",
+            "kette",
+            "ring",
+            "ohrringe",
+            "armband"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Kinder",
+          "points": 11,
+          "aliases": [
+            "kind",
+            "kids",
+            "nachwuchs",
+            "söhne",
+            "töchter",
+            "kinder tauschen"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Geheimnisse",
+          "points": 2,
+          "aliases": [
+            "geheimnis",
+            "secrets",
+            "tagebuch",
+            "vertrauliches"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3802\",\"en\":\"Name something a woman might consider trading with her best friend for one day.\",\"totalcount\":99,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4054",
+      "packId": "menschen",
+      "text": "Nennen Sie einen Ort, an dem man garantiert Eltern sieht, die ihre Kinder anschreien.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Supermarkt",
+          "points": 37,
+          "aliases": [
+            "laden",
+            "einkaufen",
+            "migros",
+            "coop",
+            "einkaufsladen",
+            "lebensmittelgeschäft",
+            "aldi",
+            "denner"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Sportanlass",
+          "points": 21,
+          "aliases": [
+            "fussballspiel",
+            "sportplatz",
+            "sportveranstaltung",
+            "match",
+            "fussballplatz",
+            "spiel",
+            "turnier"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Einkaufszentrum",
+          "points": 16,
+          "aliases": [
+            "shoppingcenter",
+            "shopping center",
+            "mall",
+            "einkaufscenter",
+            "kaufhaus",
+            "shoppingmall"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Restaurant",
+          "points": 14,
+          "aliases": [
+            "gasthaus",
+            "beiz",
+            "lokal",
+            "gaststätte",
+            "café",
+            "fastfood"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Zuhause",
+          "points": 12,
+          "aliases": [
+            "daheim",
+            "zu hause",
+            "wohnung",
+            "haus",
+            "kinderzimmer",
+            "heim"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4054\",\"en\":\"Tell me a kind of place where you can be sure to see parents yelling at their kids.\",\"totalcount\":63,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4247",
+      "packId": "menschen",
+      "text": "An welchem Ort wird ein Promi besonders gut behandelt?",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Restaurant",
+          "points": 30,
+          "aliases": [
+            "gourmetrestaurant",
+            "lokal",
+            "essen gehen",
+            "beiz",
+            "sternerestaurant",
+            "gasthaus"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Hotel",
+          "points": 15,
+          "aliases": [
+            "luxushotel",
+            "fünfsternehotel",
+            "hotelsuite",
+            "suite",
+            "grandhotel",
+            "fünf sterne hotel"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Geschäft",
+          "points": 14,
+          "aliases": [
+            "laden",
+            "boutique",
+            "shop",
+            "kaufhaus",
+            "einkaufen",
+            "shoppen",
+            "modegeschäft",
+            "juwelier"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Nachtclub",
+          "points": 13,
+          "aliases": [
+            "club",
+            "disco",
+            "disko",
+            "nachtlokal",
+            "bar",
+            "klub"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Spital",
+          "points": 11,
+          "aliases": [
+            "krankenhaus",
+            "klinik",
+            "arzt",
+            "arztpraxis",
+            "notaufnahme",
+            "privatklinik"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Gefängnis",
+          "points": 8,
+          "aliases": [
+            "knast",
+            "gefängniszelle",
+            "jail",
+            "haft",
+            "strafanstalt",
+            "kittchen",
+            "zelle"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4247\",\"en\":\"At what place might a celebrity get special treatment?\",\"totalcount\":92,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4681",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das man an Weihnachten tut, aber an anderen Feiertagen nicht.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Geschenke machen",
+          "points": 43,
+          "aliases": [
+            "geschenke",
+            "bescherung",
+            "schenken",
+            "geschenke auspacken",
+            "beschenken",
+            "geschenke austauschen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Lieder singen",
+          "points": 31,
+          "aliases": [
+            "singen",
+            "weihnachtslieder",
+            "weihnachtslieder singen",
+            "lieder",
+            "stille nacht"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Zur Kirche gehen",
+          "points": 22,
+          "aliases": [
+            "kirche",
+            "gottesdienst",
+            "kirchgang",
+            "christmette",
+            "mitternachtsmesse"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schmücken",
+          "points": 4,
+          "aliases": [
+            "dekorieren",
+            "christbaum schmücken",
+            "weihnachtsbaum schmücken",
+            "baum schmücken",
+            "dekoration",
+            "tannenbaum"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4681\",\"en\":\"Name Some Activities People Do On Christmas That They Dont Do On Other Holidays\",\"totalcount\":98,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4906",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, bei dem sich ein Risiko lohnt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Liebe",
+          "points": 60,
+          "aliases": [
+            "beziehung",
+            "die liebe",
+            "verlieben",
+            "partnerschaft",
+            "romantik"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Lotto",
+          "points": 27,
+          "aliases": [
+            "lotterie",
+            "lottospielen",
+            "euromillions",
+            "swisslos",
+            "glücksspiel",
+            "jackpot"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Das Leben",
+          "points": 8,
+          "aliases": [
+            "leben",
+            "abenteuer",
+            "sich etwas trauen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Neuer Job",
+          "points": 5,
+          "aliases": [
+            "jobwechsel",
+            "neue stelle",
+            "stellenwechsel",
+            "karriere",
+            "selbstständigkeit",
+            "neue arbeit"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4906\",\"en\":\"Name something that’s worth taking a chance on.\",\"totalcount\":97,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5937",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, worüber sich normalerweise nur alte Menschen körperlich beklagen.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Falten",
+          "points": 51,
+          "aliases": [
+            "runzeln",
+            "faltig",
+            "gesichtsfalten",
+            "altersfalten",
+            "krähenfüsse"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Arthritis",
+          "points": 26,
+          "aliases": [
+            "arthrose",
+            "gelenkschmerzen",
+            "gelenke",
+            "rheuma",
+            "gicht",
+            "steife gelenke"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Graue Haare",
+          "points": 8,
+          "aliases": [
+            "grau",
+            "weisse haare",
+            "haarausfall",
+            "ergrauen",
+            "silberne haare"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Hängende Haut",
+          "points": 8,
+          "aliases": [
+            "schlaffe haut",
+            "hängebauch",
+            "erschlaffung",
+            "schlaffheit",
+            "hängebrust",
+            "hautlappen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Rückenschmerzen",
+          "points": 7,
+          "aliases": [
+            "rücken",
+            "rückenweh",
+            "kreuzschmerzen",
+            "hexenschuss",
+            "rückenprobleme",
+            "bandscheibe"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5937\",\"en\":\"Name Something That Happens To An Old Persons Body That Youd Be Surprised To Hear A teen Complaining About\",\"totalcount\":98,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q6014",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas von Ihnen, in dem Ihr Partner nicht herumschnüffeln soll.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Tagebuch",
+          "points": 47,
+          "aliases": [
+            "diary",
+            "notizbuch",
+            "geheimes tagebuch",
+            "aufzeichnungen",
+            "notizen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Portemonnaie",
+          "points": 27,
+          "aliases": [
+            "handtasche",
+            "geldbeutel",
+            "geldbörse",
+            "tasche",
+            "börse",
+            "damentasche"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Handy",
+          "points": 10,
+          "aliases": [
+            "smartphone",
+            "mobiltelefon",
+            "natel",
+            "telefon",
+            "nachrichten",
+            "whatsapp"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Unterwäsche",
+          "points": 5,
+          "aliases": [
+            "unterwäschefach",
+            "wäscheschublade",
+            "unterhosen",
+            "schublade",
+            "kommode",
+            "unterwäscheschublade"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Online-Konten",
+          "points": 4,
+          "aliases": [
+            "konten",
+            "accounts",
+            "social media",
+            "email",
+            "e-mail",
+            "facebook",
+            "instagram"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Bankkonto",
+          "points": 4,
+          "aliases": [
+            "konto",
+            "kontoauszug",
+            "bankauszug",
+            "finanzen",
+            "bankunterlagen",
+            "ersparnisse"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Post",
+          "points": 3,
+          "aliases": [
+            "briefe",
+            "briefpost",
+            "korrespondenz",
+            "briefkasten",
+            "mail",
+            "umschläge"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6014\",\"en\":\"Name Something Of Yours That You’d Be Angry To Find A Partner Snooped Into\",\"totalcount\":94,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q6579",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, woraus man entlassen wird.",
+      "surveySize": 100,
+      "difficulty": 3,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Schule",
+          "points": 43,
+          "aliases": [
+            "unterricht",
+            "klasse",
+            "schulzimmer",
+            "schulstunde",
+            "pause",
+            "schulhaus"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Arbeit",
+          "points": 38,
+          "aliases": [
+            "job",
+            "stelle",
+            "arbeitsstelle",
+            "firma",
+            "anstellung",
+            "arbeitsplatz",
+            "work"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Gericht",
+          "points": 14,
+          "aliases": [
+            "gerichtsverhandlung",
+            "prozess",
+            "gerichtssaal",
+            "verhandlung",
+            "geschworene",
+            "jury",
+            "gerichtsdienst"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Militär",
+          "points": 5,
+          "aliases": [
+            "armee",
+            "rekrutenschule",
+            "rs",
+            "wk",
+            "dienst",
+            "militärdienst",
+            "zivilschutz"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6579\",\"en\":\"Name something people get dismissed from.\",\"totalcount\":98,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q6817",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, dessen Verlust einen Mann ausrasten lässt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Portemonnaie",
+          "points": 32,
+          "aliases": [
+            "geldbeutel",
+            "geldbörse",
+            "geld",
+            "portmonee",
+            "börse",
+            "wallet",
+            "brieftasche"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Schlüssel",
+          "points": 23,
+          "aliases": [
+            "schlüsselbund",
+            "autoschlüssel",
+            "hausschlüssel",
+            "schlüssel verlieren",
+            "schlüsseli"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Ehering",
+          "points": 13,
+          "aliases": [
+            "ring",
+            "trauring",
+            "ehe ring",
+            "hochzeitsring",
+            "eheringe"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Haare",
+          "points": 12,
+          "aliases": [
+            "haar",
+            "haarausfall",
+            "glatze",
+            "haarpracht",
+            "frisur",
+            "locken"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Arbeitsstelle",
+          "points": 6,
+          "aliases": [
+            "job",
+            "stelle",
+            "arbeit",
+            "arbeitsplatz",
+            "anstellung",
+            "arbeitslos"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Partnerin",
+          "points": 6,
+          "aliases": [
+            "frau",
+            "freundin",
+            "ehefrau",
+            "liebste",
+            "partner",
+            "gattin",
+            "braut"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6817\",\"en\":\"Name something a man might lose that would cause him to freak out.\",\"totalcount\":78,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7440",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, bei dem Sie überrascht wären, dass ein Star es selbst macht.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kochen",
+          "points": 40,
+          "aliases": [
+            "essen machen",
+            "selber kochen",
+            "kochen und backen",
+            "backen",
+            "essen zubereiten",
+            "küche"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Putzen",
+          "points": 20,
+          "aliases": [
+            "saubermachen",
+            "aufräumen",
+            "reinigen",
+            "haushalt",
+            "wischen",
+            "abstauben",
+            "staubsaugen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Haare stylen",
+          "points": 13,
+          "aliases": [
+            "frisieren",
+            "haare machen",
+            "frisur",
+            "haare",
+            "föhnen",
+            "haarstyling"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Autofahren",
+          "points": 10,
+          "aliases": [
+            "fahren",
+            "auto fahren",
+            "selber fahren",
+            "chauffieren",
+            "steuern",
+            "auto"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Wäsche waschen",
+          "points": 7,
+          "aliases": [
+            "waschen",
+            "wäsche",
+            "bügeln",
+            "waschmaschine",
+            "kleider waschen"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Schminken",
+          "points": 5,
+          "aliases": [
+            "make up",
+            "make-up",
+            "makeup",
+            "sich schminken",
+            "styling",
+            "kosmetik"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Einkaufen",
+          "points": 5,
+          "aliases": [
+            "shoppen",
+            "einkaufen gehen",
+            "einkauf",
+            "poschten",
+            "lebensmittel kaufen",
+            "besorgungen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7440\",\"en\":\"Name Something Youd Be Surprised To Hear That A Celebrity Did For Herself\",\"totalcount\":96,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7684",
+      "packId": "menschen",
+      "text": "Nennen Sie einen Ort, an dem Eltern sich für ihre schlecht benehmenden Kinder schämen.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Supermarkt",
+          "points": 46,
+          "aliases": [
+            "laden",
+            "geschäft",
+            "einkaufen",
+            "migros",
+            "coop",
+            "einkaufszentrum",
+            "markt",
+            "kaufhaus"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Restaurant",
+          "points": 28,
+          "aliases": [
+            "beizli",
+            "gaststätte",
+            "café",
+            "wirtschaft",
+            "essen gehen",
+            "lokal",
+            "beiz"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Kirche",
+          "points": 22,
+          "aliases": [
+            "gottesdienst",
+            "kapelle",
+            "beerdigung",
+            "hochzeit",
+            "kirchgang",
+            "kathedrale"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schule/Kita",
+          "points": 4,
+          "aliases": [
+            "schule",
+            "kita",
+            "kindergarten",
+            "krippe",
+            "kinderkrippe",
+            "elternabend",
+            "hort"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7684\",\"en\":\"Name a kind of place where parents are embarrassed by their misbehaving children.\",\"totalcount\":87,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8788",
+      "packId": "menschen",
+      "text": "Nennen Sie etwas von ihrem Kind, das eine Mutter für immer aufbewahrt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Haarlocke",
+          "points": 41,
+          "aliases": [
+            "locke",
+            "haare",
+            "babyhaare",
+            "haarsträhne",
+            "erste haare",
+            "haarlöckchen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Fotos",
+          "points": 28,
+          "aliases": [
+            "bilder",
+            "fotoalbum",
+            "fotografien",
+            "babyfotos",
+            "foto",
+            "album"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Milchzähne",
+          "points": 18,
+          "aliases": [
+            "zähne",
+            "milchzahn",
+            "babyzähne",
+            "zahn",
+            "erster zahn"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kleider",
+          "points": 5,
+          "aliases": [
+            "babykleider",
+            "kleidung",
+            "strampler",
+            "erste schuhe",
+            "schühli",
+            "baby kleidung"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Schmusetuch",
+          "points": 5,
+          "aliases": [
+            "decke",
+            "babydecke",
+            "nuscheli",
+            "schmusedecke",
+            "tuch",
+            "kuscheldecke"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Zeichnungen",
+          "points": 3,
+          "aliases": [
+            "gemalte bilder",
+            "kunstwerke",
+            "gemälde",
+            "basteleien",
+            "gebasteltes",
+            "malereien",
+            "kinderzeichnungen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8788\",\"en\":\"Name Something Of Her Child’s That A Mom Would Save Forever.\",\"totalcount\":98,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q9116",
+      "packId": "menschen",
+      "text": "Nennen Sie einen Grund, warum Sie vermuten würden, dass Ihr Babysitter in Wahrheit Mary Poppins ist.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Regenschirm",
+          "points": 57,
+          "aliases": [
+            "schirm",
+            "umbrella",
+            "fliegender schirm",
+            "parapluie",
+            "regenschirme"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Singt gern",
+          "points": 31,
+          "aliases": [
+            "singen",
+            "lieder",
+            "singt",
+            "singt viel",
+            "musik",
+            "gesang",
+            "singt oft"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Englischer Akzent",
+          "points": 8,
+          "aliases": [
+            "britischer akzent",
+            "akzent",
+            "englisch",
+            "spricht englisch",
+            "britisch",
+            "englische aussprache"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Gleiches Kleid",
+          "points": 3,
+          "aliases": [
+            "kleid",
+            "immer dasselbe kleid",
+            "gleiche kleidung",
+            "dasselbe kleid",
+            "gleiche kleider"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q9116\",\"en\":\"Name a reason you’d suspect that your babysitter was actually Mary Poppins.\",\"totalcount\":86,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q9195",
+      "packId": "menschen",
+      "text": "Nennen Sie eine moderne Annehmlichkeit, ohne die die meisten Teenager nicht leben zu können glauben.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Handy",
+          "points": 72,
+          "aliases": [
+            "smartphone",
+            "telefon",
+            "natel",
+            "mobiltelefon",
+            "iphone",
+            "gsm",
+            "mobile"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Computer",
+          "points": 12,
+          "aliases": [
+            "internet",
+            "pc",
+            "laptop",
+            "wlan",
+            "wifi",
+            "tablet",
+            "netz"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Fernseher",
+          "points": 8,
+          "aliases": [
+            "tv",
+            "fernsehen",
+            "tele",
+            "glotze",
+            "flimmerkiste",
+            "streaming"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Auto",
+          "points": 7,
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "autos",
+            "mofa",
+            "töffli"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q9195\",\"en\":\"Name a modern convenience most teenagers think they couldn't live without.\",\"totalcount\":83,\"source\":\"scraped\"}"
+    }
+  ]
+}

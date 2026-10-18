@@ -1,0 +1,805 @@
+{
+  "commit": "9fb72b4e…",
+  "entries": [
+    {
+      "id": "r1q1",
+      "status": "used",
+      "questionId": "pqa-r1q1"
+    },
+    {
+      "id": "r1q2",
+      "status": "used",
+      "questionId": "pqa-r1q2"
+    },
+    {
+      "id": "r1q3",
+      "status": "used",
+      "questionId": "pqa-r1q3"
+    },
+    {
+      "id": "r1q5",
+      "status": "used",
+      "questionId": "pqa-r1q5"
+    },
+    {
+      "id": "r1q6",
+      "status": "used",
+      "questionId": "pqa-r1q6"
+    },
+    {
+      "id": "r1q7",
+      "status": "used",
+      "questionId": "pqa-r1q7"
+    },
+    {
+      "id": "r1q8",
+      "status": "used",
+      "questionId": "pqa-r1q8"
+    },
+    {
+      "id": "r1q9",
+      "status": "used",
+      "questionId": "pqa-r1q9"
+    },
+    {
+      "id": "r1q10",
+      "status": "used",
+      "questionId": "pqa-r1q10"
+    },
+    {
+      "id": "r1q11",
+      "status": "used",
+      "questionId": "pqa-r1q11"
+    },
+    {
+      "id": "r1q12",
+      "status": "dropped",
+      "reason": "wordplay that does not survive translation (pole = Mast / Pol / Stange; strip club cluster unsuitable for kids)"
+    },
+    {
+      "id": "r1q14",
+      "status": "used",
+      "questionId": "pqa-r1q14"
+    },
+    {
+      "id": "r1q16",
+      "status": "used",
+      "questionId": "pqa-r1q16"
+    },
+    {
+      "id": "r1q17",
+      "status": "used",
+      "questionId": "pqa-r1q17"
+    },
+    {
+      "id": "r1q18",
+      "status": "used",
+      "questionId": "pqa-r1q18"
+    },
+    {
+      "id": "r1q19",
+      "status": "used",
+      "questionId": "pqa-r1q19"
+    },
+    {
+      "id": "r1q20",
+      "status": "used",
+      "questionId": "pqa-r1q20"
+    },
+    {
+      "id": "r2q3",
+      "status": "used",
+      "questionId": "pqa-r2q3"
+    },
+    {
+      "id": "r2q4",
+      "status": "used",
+      "questionId": "pqa-r2q4"
+    },
+    {
+      "id": "r2q5",
+      "status": "used",
+      "questionId": "pqa-r2q5"
+    },
+    {
+      "id": "r2q6",
+      "status": "used",
+      "questionId": "pqa-r2q6"
+    },
+    {
+      "id": "r2q7",
+      "status": "used",
+      "questionId": "pqa-r2q7"
+    },
+    {
+      "id": "r2q8",
+      "status": "used",
+      "questionId": "pqa-r2q8"
+    },
+    {
+      "id": "r2q9",
+      "status": "used",
+      "questionId": "pqa-r2q9"
+    },
+    {
+      "id": "r2q10",
+      "status": "dropped",
+      "reason": "Question is incoherent in German and clusters are a mix of drugs, guns, money and chores with no common answer"
+    },
+    {
+      "id": "r2q11",
+      "status": "used",
+      "questionId": "pqa-r2q11"
+    },
+    {
+      "id": "r2q12",
+      "status": "used",
+      "questionId": "pqa-r2q12"
+    },
+    {
+      "id": "r2q15",
+      "status": "used",
+      "questionId": "pqa-r2q15"
+    },
+    {
+      "id": "r2q18",
+      "status": "dropped",
+      "reason": "Dominant cluster is violence, abuse and sex; unsuitable for kids and the question is too abstract"
+    },
+    {
+      "id": "r2q19",
+      "status": "used",
+      "questionId": "pqa-r2q19"
+    },
+    {
+      "id": "r2q20",
+      "status": "used",
+      "questionId": "pqa-r2q20"
+    },
+    {
+      "id": "r2q21",
+      "status": "used",
+      "questionId": "pqa-r2q21"
+    },
+    {
+      "id": "r2q25",
+      "status": "used",
+      "questionId": "pqa-r2q25"
+    },
+    {
+      "id": "r2q26",
+      "status": "used",
+      "questionId": "pqa-r2q26"
+    },
+    {
+      "id": "r2q27",
+      "status": "used",
+      "questionId": "pqa-r2q27"
+    },
+    {
+      "id": "r2q30",
+      "status": "used",
+      "questionId": "pqa-r2q30"
+    },
+    {
+      "id": "r2q31",
+      "status": "used",
+      "questionId": "pqa-r2q31"
+    },
+    {
+      "id": "r2q32",
+      "status": "used",
+      "questionId": "pqa-r2q32"
+    },
+    {
+      "id": "r2q35",
+      "status": "used",
+      "questionId": "pqa-r2q35"
+    },
+    {
+      "id": "r2q37",
+      "status": "used",
+      "questionId": "pqa-r2q37"
+    },
+    {
+      "id": "r2q38",
+      "status": "used",
+      "questionId": "pqa-r2q38"
+    },
+    {
+      "id": "r2q39",
+      "status": "dropped",
+      "reason": "Vague question, clusters are a mix of violence/flying/fighting/romance; not kid-suitable and not mappable cleanly"
+    },
+    {
+      "id": "r2q40",
+      "status": "used",
+      "questionId": "pqa-r2q40"
+    },
+    {
+      "id": "r2q42",
+      "status": "used",
+      "questionId": "pqa-r2q42"
+    },
+    {
+      "id": "r2q43",
+      "status": "dropped",
+      "reason": "One dominant cluster (dog 61/93); rest is dead body, nudity, guns - unsuitable for kids, fewer than 4 usable answers"
+    },
+    {
+      "id": "r2q44",
+      "status": "dropped",
+      "reason": "Wordplay about poverty, abstract clusters (humility, hope), unsuitable tone"
+    },
+    {
+      "id": "r2q45",
+      "status": "used",
+      "questionId": "pqa-r2q45"
+    },
+    {
+      "id": "r2q46",
+      "status": "used",
+      "questionId": "pqa-r2q46"
+    },
+    {
+      "id": "r2q47",
+      "status": "used",
+      "questionId": "pqa-r2q47"
+    },
+    {
+      "id": "r2q49",
+      "status": "used",
+      "questionId": "pqa-r2q49"
+    },
+    {
+      "id": "train_q0",
+      "status": "used",
+      "questionId": "pqa-train-q0"
+    },
+    {
+      "id": "train_q94",
+      "status": "used",
+      "questionId": "pqa-train-q94"
+    },
+    {
+      "id": "train_q175",
+      "status": "dropped",
+      "reason": "US magazine brands (Sports Illustrated, Time, G.Q.) not meaningful here"
+    },
+    {
+      "id": "train_q255",
+      "status": "used",
+      "questionId": "pqa-train-q255"
+    },
+    {
+      "id": "train_q335",
+      "status": "dropped",
+      "reason": "US-only (holiday casserole: green bean, tuna casserole)"
+    },
+    {
+      "id": "train_q415",
+      "status": "used",
+      "questionId": "pqa-train-q415"
+    },
+    {
+      "id": "train_q514",
+      "status": "used",
+      "questionId": "pqa-train-q514"
+    },
+    {
+      "id": "train_q647",
+      "status": "used",
+      "questionId": "pqa-train-q647"
+    },
+    {
+      "id": "train_q727",
+      "status": "used",
+      "questionId": "pqa-train-q727"
+    },
+    {
+      "id": "train_q808",
+      "status": "used",
+      "questionId": "pqa-train-q808"
+    },
+    {
+      "id": "train_q886",
+      "status": "used",
+      "questionId": "pqa-train-q886"
+    },
+    {
+      "id": "train_q967",
+      "status": "used",
+      "questionId": "pqa-train-q967"
+    },
+    {
+      "id": "train_q1048",
+      "status": "used",
+      "questionId": "pqa-train-q1048"
+    },
+    {
+      "id": "train_q1125",
+      "status": "used",
+      "questionId": "pqa-train-q1125"
+    },
+    {
+      "id": "train_q1207",
+      "status": "used",
+      "questionId": "pqa-train-q1207"
+    },
+    {
+      "id": "train_q1291",
+      "status": "used",
+      "questionId": "pqa-train-q1291"
+    },
+    {
+      "id": "train_q1391",
+      "status": "used",
+      "questionId": "pqa-train-q1391"
+    },
+    {
+      "id": "train_q1486",
+      "status": "dropped",
+      "reason": "celebrity names (James Brown/Dean/Stewart/Garner) mostly unknown here"
+    },
+    {
+      "id": "train_q1575",
+      "status": "used",
+      "questionId": "pqa-train-q1575"
+    },
+    {
+      "id": "train_q1656",
+      "status": "used",
+      "questionId": "pqa-train-q1656"
+    },
+    {
+      "id": "train_q1730",
+      "status": "used",
+      "questionId": "pqa-train-q1730"
+    },
+    {
+      "id": "train_q1809",
+      "status": "used",
+      "questionId": "pqa-train-q1809"
+    },
+    {
+      "id": "train_q1890",
+      "status": "used",
+      "questionId": "pqa-train-q1890"
+    },
+    {
+      "id": "train_q2050",
+      "status": "dropped",
+      "reason": "celebrity (Janet Jackson doll) and adult wardrobe-malfunction joke"
+    },
+    {
+      "id": "train_q2129",
+      "status": "used",
+      "questionId": "pqa-train-q2129"
+    },
+    {
+      "id": "train_q2206",
+      "status": "used",
+      "questionId": "pqa-train-q2206"
+    },
+    {
+      "id": "train_q2282",
+      "status": "used",
+      "questionId": "pqa-train-q2282"
+    },
+    {
+      "id": "train_q2365",
+      "status": "used",
+      "questionId": "pqa-train-q2365"
+    },
+    {
+      "id": "train_q2449",
+      "status": "used",
+      "questionId": "pqa-train-q2449"
+    },
+    {
+      "id": "train_q2531",
+      "status": "used",
+      "questionId": "pqa-train-q2531"
+    },
+    {
+      "id": "train_q2610",
+      "status": "dropped",
+      "reason": "about US talk show hosts (celebrities unknown here)"
+    },
+    {
+      "id": "train_q2701",
+      "status": "used",
+      "questionId": "pqa-train-q2701"
+    },
+    {
+      "id": "train_q2805",
+      "status": "dropped",
+      "reason": "adult/unsuitable for kids (turn a man on)"
+    },
+    {
+      "id": "train_q2900",
+      "status": "dropped",
+      "reason": "English wordplay ('...mouth' compounds), does not survive translation"
+    },
+    {
+      "id": "train_q2979",
+      "status": "used",
+      "questionId": "pqa-train-q2979"
+    },
+    {
+      "id": "train_q3060",
+      "status": "dropped",
+      "reason": "US brands/logos (MGM, Exxon, Budweiser, Energizer, RCA) unknown here"
+    },
+    {
+      "id": "train_q3154",
+      "status": "used",
+      "questionId": "pqa-train-q3154"
+    },
+    {
+      "id": "train_q3235",
+      "status": "used",
+      "questionId": "pqa-train-q3235"
+    },
+    {
+      "id": "train_q3330",
+      "status": "used",
+      "questionId": "pqa-train-q3330"
+    },
+    {
+      "id": "train_q3468",
+      "status": "used",
+      "questionId": "pqa-train-q3468"
+    },
+    {
+      "id": "train_q3551",
+      "status": "used",
+      "questionId": "pqa-train-q3551"
+    },
+    {
+      "id": "train_q3631",
+      "status": "dropped",
+      "reason": "nudity cluster unsuitable for kids; only 3 answers remain"
+    },
+    {
+      "id": "train_q3720",
+      "status": "used",
+      "questionId": "pqa-train-q3720"
+    },
+    {
+      "id": "train_q3802",
+      "status": "used",
+      "questionId": "pqa-train-q3802"
+    },
+    {
+      "id": "train_q3884",
+      "status": "used",
+      "questionId": "pqa-train-q3884"
+    },
+    {
+      "id": "train_q3964",
+      "status": "used",
+      "questionId": "pqa-train-q3964"
+    },
+    {
+      "id": "train_q4054",
+      "status": "used",
+      "questionId": "pqa-train-q4054"
+    },
+    {
+      "id": "train_q4140",
+      "status": "used",
+      "questionId": "pqa-train-q4140"
+    },
+    {
+      "id": "train_q4247",
+      "status": "used",
+      "questionId": "pqa-train-q4247"
+    },
+    {
+      "id": "train_q4344",
+      "status": "used",
+      "questionId": "pqa-train-q4344"
+    },
+    {
+      "id": "train_q4429",
+      "status": "dropped",
+      "reason": "wordplay on English 'key' (key chain/keyboard/keynote) does not survive translation"
+    },
+    {
+      "id": "train_q4516",
+      "status": "used",
+      "questionId": "pqa-train-q4516"
+    },
+    {
+      "id": "train_q4598",
+      "status": "used",
+      "questionId": "pqa-train-q4598"
+    },
+    {
+      "id": "train_q4681",
+      "status": "used",
+      "questionId": "pqa-train-q4681"
+    },
+    {
+      "id": "train_q4825",
+      "status": "dropped",
+      "reason": "slang-synonym question; clusters (gut/belly/tummy/abs/bread basket) do not map to distinct German answers"
+    },
+    {
+      "id": "train_q4906",
+      "status": "used",
+      "questionId": "pqa-train-q4906"
+    },
+    {
+      "id": "train_q4992",
+      "status": "used",
+      "questionId": "pqa-train-q4992"
+    },
+    {
+      "id": "train_q5074",
+      "status": "used",
+      "questionId": "pqa-train-q5074"
+    },
+    {
+      "id": "train_q5160",
+      "status": "used",
+      "questionId": "pqa-train-q5160"
+    },
+    {
+      "id": "train_q5248",
+      "status": "used",
+      "questionId": "pqa-train-q5248"
+    },
+    {
+      "id": "train_q5331",
+      "status": "used",
+      "questionId": "pqa-train-q5331"
+    },
+    {
+      "id": "train_q5420",
+      "status": "used",
+      "questionId": "pqa-train-q5420"
+    },
+    {
+      "id": "train_q5507",
+      "status": "used",
+      "questionId": "pqa-train-q5507"
+    },
+    {
+      "id": "train_q5607",
+      "status": "used",
+      "questionId": "pqa-train-q5607"
+    },
+    {
+      "id": "train_q5698",
+      "status": "used",
+      "questionId": "pqa-train-q5698"
+    },
+    {
+      "id": "train_q5777",
+      "status": "used",
+      "questionId": "pqa-train-q5777"
+    },
+    {
+      "id": "train_q5855",
+      "status": "used",
+      "questionId": "pqa-train-q5855"
+    },
+    {
+      "id": "train_q5937",
+      "status": "used",
+      "questionId": "pqa-train-q5937"
+    },
+    {
+      "id": "train_q6014",
+      "status": "used",
+      "questionId": "pqa-train-q6014"
+    },
+    {
+      "id": "train_q6096",
+      "status": "used",
+      "questionId": "pqa-train-q6096"
+    },
+    {
+      "id": "train_q6240",
+      "status": "used",
+      "questionId": "pqa-train-q6240"
+    },
+    {
+      "id": "train_q6328",
+      "status": "used",
+      "questionId": "pqa-train-q6328"
+    },
+    {
+      "id": "train_q6415",
+      "status": "used",
+      "questionId": "pqa-train-q6415"
+    },
+    {
+      "id": "train_q6496",
+      "status": "dropped",
+      "reason": "US cookie brands (Mrs. Fields, Keebler, Nabisco) unknown here"
+    },
+    {
+      "id": "train_q6579",
+      "status": "used",
+      "questionId": "pqa-train-q6579"
+    },
+    {
+      "id": "train_q6658",
+      "status": "dropped",
+      "reason": "US athletes/celebrities and a song reference"
+    },
+    {
+      "id": "train_q6740",
+      "status": "used",
+      "questionId": "pqa-train-q6740"
+    },
+    {
+      "id": "train_q6817",
+      "status": "used",
+      "questionId": "pqa-train-q6817"
+    },
+    {
+      "id": "train_q6908",
+      "status": "used",
+      "questionId": "pqa-train-q6908"
+    },
+    {
+      "id": "train_q7001",
+      "status": "used",
+      "questionId": "pqa-train-q7001"
+    },
+    {
+      "id": "train_q7107",
+      "status": "dropped",
+      "reason": "Adult innuendo (passionate moment) and Disney character names as wordplay"
+    },
+    {
+      "id": "train_q7194",
+      "status": "used",
+      "questionId": "pqa-train-q7194"
+    },
+    {
+      "id": "train_q7277",
+      "status": "used",
+      "questionId": "pqa-train-q7277"
+    },
+    {
+      "id": "train_q7354",
+      "status": "used",
+      "questionId": "pqa-train-q7354"
+    },
+    {
+      "id": "train_q7440",
+      "status": "used",
+      "questionId": "pqa-train-q7440"
+    },
+    {
+      "id": "train_q7524",
+      "status": "used",
+      "questionId": "pqa-train-q7524"
+    },
+    {
+      "id": "train_q7684",
+      "status": "used",
+      "questionId": "pqa-train-q7684"
+    },
+    {
+      "id": "train_q7759",
+      "status": "dropped",
+      "reason": "US-only (jury duty / Geschworenenpflicht barely exists in Switzerland)"
+    },
+    {
+      "id": "train_q7844",
+      "status": "used",
+      "questionId": "pqa-train-q7844"
+    },
+    {
+      "id": "train_q7932",
+      "status": "used",
+      "questionId": "pqa-train-q7932"
+    },
+    {
+      "id": "train_q8017",
+      "status": "used",
+      "questionId": "pqa-train-q8017"
+    },
+    {
+      "id": "train_q8099",
+      "status": "used",
+      "questionId": "pqa-train-q8099"
+    },
+    {
+      "id": "train_q8182",
+      "status": "used",
+      "questionId": "pqa-train-q8182"
+    },
+    {
+      "id": "train_q8257",
+      "status": "used",
+      "questionId": "pqa-train-q8257"
+    },
+    {
+      "id": "train_q8344",
+      "status": "used",
+      "questionId": "pqa-train-q8344"
+    },
+    {
+      "id": "train_q8442",
+      "status": "dropped",
+      "reason": "framed around single women's relationships; unsuitable/mismatched for family play"
+    },
+    {
+      "id": "train_q8541",
+      "status": "used",
+      "questionId": "pqa-train-q8541"
+    },
+    {
+      "id": "train_q8632",
+      "status": "used",
+      "questionId": "pqa-train-q8632"
+    },
+    {
+      "id": "train_q8709",
+      "status": "used",
+      "questionId": "pqa-train-q8709"
+    },
+    {
+      "id": "train_q8788",
+      "status": "used",
+      "questionId": "pqa-train-q8788"
+    },
+    {
+      "id": "train_q8874",
+      "status": "used",
+      "questionId": "pqa-train-q8874"
+    },
+    {
+      "id": "train_q8954",
+      "status": "used",
+      "questionId": "pqa-train-q8954"
+    },
+    {
+      "id": "train_q9116",
+      "status": "used",
+      "questionId": "pqa-train-q9116"
+    },
+    {
+      "id": "train_q9195",
+      "status": "used",
+      "questionId": "pqa-train-q9195"
+    },
+    {
+      "id": "train_q9277",
+      "status": "used",
+      "questionId": "pqa-train-q9277"
+    },
+    {
+      "id": "train_q9351",
+      "status": "dropped",
+      "reason": "US-only city distribution (New York, Miami, Las Vegas, Orlando, Chicago, LA); clusters don't fit Switzerland"
+    },
+    {
+      "id": "train_q9431",
+      "status": "used",
+      "questionId": "pqa-train-q9431"
+    },
+    {
+      "id": "train_q9515",
+      "status": "used",
+      "questionId": "pqa-train-q9515"
+    },
+    {
+      "id": "train_q9594",
+      "status": "used",
+      "questionId": "pqa-train-q9594"
+    },
+    {
+      "id": "train_q9671",
+      "status": "dropped",
+      "reason": "wordplay (political race, rat race, human race) does not survive translation; 41 of 84 points lost"
+    }
+  ]
+}

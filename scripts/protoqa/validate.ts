@@ -4,6 +4,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import type { PackFile } from '../../src/game/types';
 import { validateQuestion } from '../../src/worker/index';
+import { match } from '../../src/game/matcher';
 
 const root = path.resolve(process.argv.includes('--root') ? process.argv[process.argv.indexOf('--root') + 1] : process.cwd());
 const seedDirectory = path.join(root, 'seed');
@@ -52,6 +53,14 @@ for (const file of files) {
       }
     });
     if (sum > question.surveySize) problems.push(`${where}: points sum ${sum} exceeds surveySize ${question.surveySize}`);
+    // Every label and alias must reach its own answer through the real matcher, never a different one.
+    const refs = question.answers.map((answer) => ({ rank: answer.rank, label: answer.label, aliases: answer.aliases, revealed: false }));
+    for (const answer of question.answers) {
+      for (const guess of [answer.label, ...answer.aliases]) {
+        const result = match(guess, refs, 'antwort');
+        if (result.rank !== answer.rank) problems.push(`${where}: "${guess}" matches ${result.rank === null ? 'nothing' : `#${result.rank}`} instead of "${answer.label}"`);
+      }
+    }
   }
 }
 

@@ -1,0 +1,557 @@
+{
+  "pack": {
+    "id": "tiere-natur",
+    "name": "Tiere & Natur",
+    "source": "protoqa"
+  },
+  "questions": [
+    {
+      "id": "pqa-r2q19",
+      "packId": "tiere-natur",
+      "text": "Nennen Sie etwas, das hüpft.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Känguru",
+          "points": 34,
+          "aliases": [
+            "kängurus",
+            "kaenguru",
+            "beuteltier",
+            "känguruh"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Frosch",
+          "points": 17,
+          "aliases": [
+            "frösche",
+            "kröte",
+            "kröten",
+            "laubfrosch",
+            "grasfrosch"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Hase",
+          "points": 13,
+          "aliases": [
+            "kaninchen",
+            "häschen",
+            "hasen",
+            "osterhase",
+            "karnickel"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Grille",
+          "points": 8,
+          "aliases": [
+            "heuschrecke",
+            "floh",
+            "flöhe",
+            "grashüpfer",
+            "zecke",
+            "grillen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Basketball",
+          "points": 4,
+          "aliases": [
+            "ball",
+            "basketballspieler",
+            "basketballer",
+            "gummiball",
+            "basketballerin"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q19\",\"en\":\"Name something specific that gets jumped.\",\"totalcount\":89,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q25",
+      "packId": "tiere-natur",
+      "text": "Nennen Sie einen Grund, warum jemand lieber eine Katze als einen Hund hat.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Ruhiger",
+          "points": 24,
+          "aliases": [
+            "leiser",
+            "sie bellen nicht",
+            "kein gebell",
+            "weniger lärm",
+            "ruhig",
+            "gelassener",
+            "entspannter"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Sauberer",
+          "points": 18,
+          "aliases": [
+            "reinlicher",
+            "putzen sich selbst",
+            "stubenrein",
+            "ordentlicher",
+            "pflegeleicht",
+            "katzenklo",
+            "weniger dreck"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Kleiner",
+          "points": 13,
+          "aliases": [
+            "grösse",
+            "platzsparend",
+            "kompakter",
+            "weniger platz",
+            "handlicher"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Süsser",
+          "points": 10,
+          "aliases": [
+            "niedlich",
+            "flauschig",
+            "kuschelig",
+            "schnurren",
+            "fell",
+            "putzig",
+            "herzig"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Fängt Mäuse",
+          "points": 8,
+          "aliases": [
+            "mäusejagd",
+            "jagen mäuse",
+            "mäuse fangen",
+            "mausen",
+            "gegen mäuse",
+            "mäuse"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Selbstständiger",
+          "points": 4,
+          "aliases": [
+            "unabhängiger",
+            "freiheit",
+            "eigenständig",
+            "freiheitsliebend",
+            "braucht weniger aufmerksamkeit"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Kein Gassigehen",
+          "points": 3,
+          "aliases": [
+            "kein spazieren",
+            "nicht rausgehen müssen",
+            "keine spaziergänge",
+            "kein auslaufen",
+            "nicht gassi gehen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q25\",\"en\":\"Name a reason why a person might prefer to own a cat over a dog.\",\"totalcount\":92,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q26",
+      "packId": "tiere-natur",
+      "text": "Nennen Sie ein Tier, dem man Kunststücke beibringen kann.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Hund",
+          "points": 86,
+          "aliases": [
+            "hunde",
+            "welpe",
+            "hündchen",
+            "vierbeiner"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Affe",
+          "points": 8,
+          "aliases": [
+            "affen",
+            "schimpanse",
+            "äffchen",
+            "menschenaffe"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Delfin",
+          "points": 2,
+          "aliases": [
+            "delphin",
+            "delfine",
+            "delphine",
+            "flipper"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Papagei",
+          "points": 2,
+          "aliases": [
+            "papageien",
+            "vogel",
+            "ara",
+            "wellensittich",
+            "kakadu"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Tiger",
+          "points": 2,
+          "aliases": [
+            "löwe",
+            "zirkustiger",
+            "raubkatze",
+            "grosskatze",
+            "tiger im zirkus"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q26\",\"en\":\"Name an animal that someone might teach to do tricks.\",\"totalcount\":101,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q31",
+      "packId": "tiere-natur",
+      "text": "Nennen Sie ausser Vögeln ein Haustier, das man im Käfig hält.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Hamster",
+          "points": 41,
+          "aliases": [
+            "hamsterchen",
+            "goldhamster",
+            "zwerghamster",
+            "meerschweinchen",
+            "nager",
+            "ratte"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kaninchen",
+          "points": 11,
+          "aliases": [
+            "hase",
+            "häschen",
+            "zwergkaninchen",
+            "kaninchenstall",
+            "hasen",
+            "karnickel"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Reptil",
+          "points": 10,
+          "aliases": [
+            "schlange",
+            "eidechse",
+            "schildkröte",
+            "echse",
+            "gecko",
+            "leguan",
+            "chamäleon"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Maus",
+          "points": 5,
+          "aliases": [
+            "mäuse",
+            "farbmaus",
+            "hausmaus",
+            "mäuschen",
+            "rennmaus"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q31\",\"en\":\"Besides birds, name a pet people keep in an cage.\",\"totalcount\":98,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-train-q6740",
+      "packId": "tiere-natur",
+      "text": "Nennen Sie etwas, das man in einem Baum finden kann.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Vogel",
+          "points": 32,
+          "aliases": [
+            "vögel",
+            "spatz",
+            "amsel",
+            "eule",
+            "specht",
+            "meise"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Früchte",
+          "points": 25,
+          "aliases": [
+            "frucht",
+            "obst",
+            "äpfel",
+            "apfel",
+            "kirschen",
+            "birnen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Blätter",
+          "points": 22,
+          "aliases": [
+            "blatt",
+            "laub",
+            "blattwerk",
+            "nadeln",
+            "grün"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Katze",
+          "points": 8,
+          "aliases": [
+            "kater",
+            "kätzchen",
+            "katzen",
+            "büsi",
+            "miezekatze"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Nest",
+          "points": 8,
+          "aliases": [
+            "vogelnest",
+            "nester",
+            "vogelhaus",
+            "nistkasten",
+            "horst"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Äste",
+          "points": 5,
+          "aliases": [
+            "ast",
+            "zweige",
+            "zweig",
+            "äste und zweige",
+            "geäst"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6740\",\"en\":\"Name something you might find in a tree.\",\"totalcount\":79,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q6908",
+      "packId": "tiere-natur",
+      "text": "Nennen Sie ein Tier, das die Ernte eines Bauern ruinieren kann.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Hase",
+          "points": 35,
+          "aliases": [
+            "hasen",
+            "kaninchen",
+            "feldhase",
+            "karnickel",
+            "wildkaninchen",
+            "häsli"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Krähen",
+          "points": 30,
+          "aliases": [
+            "krähe",
+            "raben",
+            "rabe",
+            "rabenvögel",
+            "vögel",
+            "vogel",
+            "saatkrähe"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Reh",
+          "points": 19,
+          "aliases": [
+            "rehe",
+            "hirsch",
+            "hirsche",
+            "wild",
+            "rotwild",
+            "rehwild"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Mäuse",
+          "points": 9,
+          "aliases": [
+            "maus",
+            "wühlmaus",
+            "wühlmäuse",
+            "maulwurf",
+            "nager",
+            "feldmaus",
+            "ratten"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Wildschweine",
+          "points": 7,
+          "aliases": [
+            "wildschwein",
+            "schwein",
+            "schweine",
+            "sau",
+            "wildsau",
+            "keiler"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6908\",\"en\":\"Tell me an animal that might ruin a farmer's crop.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8632",
+      "packId": "tiere-natur",
+      "text": "Nennen Sie etwas, gegen das Männer im Märchen kämpfen, echte Männer aber nicht.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Drache",
+          "points": 44,
+          "aliases": [
+            "drachen",
+            "feuerdrache",
+            "lindwurm",
+            "dragon"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Oger",
+          "points": 25,
+          "aliases": [
+            "riese",
+            "menschenfresser",
+            "unhold",
+            "riesen",
+            "shrek"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Hexe",
+          "points": 14,
+          "aliases": [
+            "hexen",
+            "zauberin",
+            "böse hexe",
+            "hexenmeister"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Monster",
+          "points": 8,
+          "aliases": [
+            "ungeheuer",
+            "untier",
+            "monsters",
+            "kreatur",
+            "ungetüm"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Bestie",
+          "points": 5,
+          "aliases": [
+            "biest",
+            "das biest",
+            "wilde bestie",
+            "wildes tier",
+            "bestien"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Troll",
+          "points": 3,
+          "aliases": [
+            "trolle",
+            "bergtroll",
+            "zwerg",
+            "gnom",
+            "waldgeist"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8632\",\"en\":\"Name Something Men In Fairy Tales Fight Against That Real Men Dont\",\"totalcount\":95,\"source\":\"scraped\"}"
+    }
+  ]
+}

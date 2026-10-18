@@ -1,0 +1,1226 @@
+{
+  "pack": {
+    "id": "arbeit-schule",
+    "name": "Arbeit & Schule",
+    "source": "protoqa"
+  },
+  "questions": [
+    {
+      "id": "pqa-r1q2",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Grund, warum man in die Schule des eigenen Kindes gerufen wird.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Schlecht benommen",
+          "points": 35,
+          "aliases": [
+            "frech",
+            "unterrichtsstörung",
+            "ungehorsam",
+            "disziplin",
+            "stört den unterricht",
+            "verhalten",
+            "mobbing"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Streit",
+          "points": 32,
+          "aliases": [
+            "schlägerei",
+            "prügelei",
+            "rauferei",
+            "streiterei",
+            "kampf",
+            "andere kinder geschlagen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Notfall",
+          "points": 17,
+          "aliases": [
+            "unfall",
+            "krank",
+            "verletzt",
+            "verletzung",
+            "krankheit",
+            "fieber",
+            "abholen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schlechte Noten",
+          "points": 6,
+          "aliases": [
+            "noten",
+            "leistung",
+            "zeugnis",
+            "lernen",
+            "schulleistungen",
+            "prüfung"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Schule geschwänzt",
+          "points": 6,
+          "aliases": [
+            "fehlt",
+            "absenzen",
+            "schwänzen",
+            "abwesenheit",
+            "fehlzeiten",
+            "unentschuldigt"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Gute Noten",
+          "points": 2,
+          "aliases": [
+            "lob",
+            "gratulation",
+            "auszeichnung",
+            "preis",
+            "belohnung"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q2\",\"en\":\"What could be some of the reasons you could be called to your kid's school?\",\"totalcount\":95,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r1q16",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie ein Gerät, das man eher im Büro als zu Hause findet.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kopierer",
+          "points": 38,
+          "aliases": [
+            "fotokopierer",
+            "kopiergerät",
+            "fax",
+            "faxgerät",
+            "drucker",
+            "multifunktionsgerät",
+            "scanner"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Aktenschrank",
+          "points": 15,
+          "aliases": [
+            "schrank",
+            "büroschrank",
+            "schreibtisch",
+            "pult",
+            "tresor",
+            "rollcontainer",
+            "ordnerschrank"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Computer",
+          "points": 13,
+          "aliases": [
+            "pc",
+            "laptop",
+            "server",
+            "bildschirm",
+            "netzwerk",
+            "switch"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Hefter",
+          "points": 11,
+          "aliases": [
+            "tacker",
+            "heftgerät",
+            "büroklammer",
+            "klammern",
+            "heftklammern",
+            "klammer",
+            "locher"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Taschenrechner",
+          "points": 10,
+          "aliases": [
+            "rechner",
+            "stift",
+            "kugelschreiber",
+            "bleistift",
+            "ordner",
+            "notizbuch",
+            "archiv"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Aktenvernichter",
+          "points": 5,
+          "aliases": [
+            "schredder",
+            "reisswolf",
+            "kaffeeautomat",
+            "automat",
+            "kaffeemaschine",
+            "telefonanlage",
+            "shredder"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Schreibmaschine",
+          "points": 4,
+          "aliases": [
+            "schreibmaschinen",
+            "typewriter",
+            "alte schreibmaschine"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q16\",\"en\":\"Name a piece of equipment that you are likely to find at your office and not at home?\",\"totalcount\":98,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q8",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man nachts wach sein muss.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Nachtwächter",
+          "points": 64,
+          "aliases": [
+            "wächter",
+            "security",
+            "sicherheitsdienst",
+            "wachmann",
+            "sicherheitsmann",
+            "wache"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Krankenpfleger",
+          "points": 13,
+          "aliases": [
+            "arzt",
+            "ärztin",
+            "notarzt",
+            "krankenschwester",
+            "pflegefachfrau",
+            "pflegefachmann",
+            "pfleger",
+            "apotheker"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Barkeeper",
+          "points": 8,
+          "aliases": [
+            "bartender",
+            "barmann",
+            "barfrau",
+            "dj",
+            "kellner",
+            "barmitarbeiter"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Polizist",
+          "points": 6,
+          "aliases": [
+            "polizei",
+            "polizistin",
+            "polizeibeamter",
+            "streife",
+            "cop"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Bäcker",
+          "points": 5,
+          "aliases": [
+            "bäckerei",
+            "bäckerin",
+            "fast food",
+            "mcdonalds",
+            "nachtbäcker"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Fluglotse",
+          "points": 1,
+          "aliases": [
+            "fluglotsin",
+            "flugverkehrsleiter",
+            "lotse",
+            "flugsicherung"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Taxifahrer",
+          "points": 1,
+          "aliases": [
+            "taxi",
+            "taxichauffeur",
+            "chauffeur",
+            "taxifahrerin"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q8\",\"en\":\"Name a job where you have to be awake at night.\",\"totalcount\":98,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q35",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf mit viel Macht und Einfluss, der nicht zur Regierung gehört.",
+      "surveySize": 100,
+      "difficulty": 3,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Firmenchef",
+          "points": 32,
+          "aliases": [
+            "ceo",
+            "chef",
+            "unternehmer",
+            "geschäftsführer",
+            "direktor",
+            "manager",
+            "konzernchef",
+            "boss"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Anwalt",
+          "points": 14,
+          "aliases": [
+            "anwältin",
+            "rechtsanwalt",
+            "jurist",
+            "richter",
+            "advokat",
+            "staatsanwalt"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Influencer",
+          "points": 12,
+          "aliases": [
+            "youtuber",
+            "instagrammer",
+            "influencerin",
+            "tiktoker",
+            "promi",
+            "star",
+            "schauspieler"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Arzt",
+          "points": 9,
+          "aliases": [
+            "ärztin",
+            "doktor",
+            "chefarzt",
+            "ärzte",
+            "mediziner"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Papst",
+          "points": 4,
+          "aliases": [
+            "pfarrer",
+            "kirche",
+            "bischof",
+            "priester",
+            "kirchenoberhaupt"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q35\",\"en\":\"Name a job which has a lot of power and influence which is not part of the government.\",\"totalcount\":92,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-train-q886",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, in dem meistens mehr Frauen als Männer arbeiten.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Krankenpflege",
+          "points": 49,
+          "aliases": [
+            "pflegefachfrau",
+            "krankenschwester",
+            "pflegerin",
+            "pflege",
+            "krankenpflegerin",
+            "nurse"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Lehrerin",
+          "points": 28,
+          "aliases": [
+            "lehrer",
+            "lehrerin",
+            "kindergärtnerin",
+            "lehrperson",
+            "kindergarten",
+            "primarlehrerin"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Putzfrau",
+          "points": 14,
+          "aliases": [
+            "reinigungskraft",
+            "reinigung",
+            "raumpflegerin",
+            "haushälterin",
+            "zimmermädchen",
+            "putzfee"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Friseurin",
+          "points": 9,
+          "aliases": [
+            "coiffeuse",
+            "friseur",
+            "coiffeur",
+            "haarstylistin",
+            "frisörin"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q886\",\"en\":\"Name a profession that usually has more females than males.\",\"totalcount\":90,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1575",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie etwas, das man als Privatdetektiv braucht.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Fernglas",
+          "points": 25,
+          "aliases": [
+            "feldstecher",
+            "binokular",
+            "ferngläser",
+            "fernrohr",
+            "teleskop",
+            "binoculars"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Kamera",
+          "points": 20,
+          "aliases": [
+            "fotoapparat",
+            "foto",
+            "fotokamera",
+            "fotoapparate",
+            "teleobjektiv",
+            "kameras"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Auto",
+          "points": 14,
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "fahrbarer untersatz",
+            "pkw"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kunden",
+          "points": 12,
+          "aliases": [
+            "klienten",
+            "auftraggeber",
+            "aufträge",
+            "auftrag",
+            "kundschaft"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Notizblock",
+          "points": 12,
+          "aliases": [
+            "stift und papier",
+            "block",
+            "notizbuch",
+            "papier und stift",
+            "stift",
+            "notizen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1575\",\"en\":\"Name something you’d need if you were going to be a private eye.\",\"totalcount\":92,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q2206",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie etwas, das ein Kind in den Kindergarten mitnimmt, um es den anderen zu zeigen.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Haustier",
+          "points": 39,
+          "aliases": [
+            "tier",
+            "hund",
+            "katze",
+            "meerschweinchen",
+            "hamster",
+            "kaninchen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Spielzeug",
+          "points": 38,
+          "aliases": [
+            "spielsachen",
+            "spiel",
+            "puppe",
+            "teddy",
+            "plüschtier",
+            "lieblingsspielzeug",
+            "stofftier"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Foto",
+          "points": 10,
+          "aliases": [
+            "fotos",
+            "bild",
+            "fotografie",
+            "familienfoto",
+            "bilder"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Buch",
+          "points": 9,
+          "aliases": [
+            "bücher",
+            "lieblingsbuch",
+            "bilderbuch",
+            "geschichtenbuch",
+            "comic"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Muschel",
+          "points": 4,
+          "aliases": [
+            "muscheln",
+            "stein",
+            "steine",
+            "schneckenhaus",
+            "ferienandenken",
+            "souvenir"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q2206\",\"en\":\"Name something a child might take to school for show-and-tell.\",\"totalcount\":82,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q2365",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man kurze Hosen zur Arbeit trägt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Briefträger",
+          "points": 44,
+          "aliases": [
+            "postbote",
+            "pöstler",
+            "pöstlerin",
+            "briefträgerin",
+            "postbotin",
+            "post",
+            "paketbote"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Bademeister",
+          "points": 33,
+          "aliases": [
+            "bademeisterin",
+            "rettungsschwimmer",
+            "badmeister",
+            "schwimmlehrer",
+            "lifeguard",
+            "bademeister im schwimmbad"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Sportler",
+          "points": 12,
+          "aliases": [
+            "athlet",
+            "sportlerin",
+            "profisportler",
+            "fussballer",
+            "leichtathlet",
+            "athletin"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Sportlehrer",
+          "points": 11,
+          "aliases": [
+            "turnlehrer",
+            "sportlehrerin",
+            "turnlehrerin",
+            "fitnesstrainer",
+            "sportunterricht",
+            "trainer"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q2365\",\"en\":\"Name an occupation where people wear shorts to work.\",\"totalcount\":91,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4140",
+      "packId": "arbeit-schule",
+      "text": "Was könnte Ihre Kollegin tun, um zu zeigen, dass sie sich sehr auf Weihnachten freut?",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Dekorieren",
+          "points": 45,
+          "aliases": [
+            "schmücken",
+            "dekoration",
+            "weihnachtsdeko",
+            "deko",
+            "büro schmücken",
+            "weihnachtsbaum schmücken",
+            "aufhängen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Lieder singen",
+          "points": 38,
+          "aliases": [
+            "weihnachtslieder",
+            "singen",
+            "weihnachtslieder singen",
+            "summen",
+            "kolinde",
+            "lieder",
+            "carols singen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Verkleiden",
+          "points": 9,
+          "aliases": [
+            "weihnachtsmütze",
+            "weihnachtspullover",
+            "kostüm",
+            "weihnachtskleidung",
+            "mütze tragen",
+            "weihnachtsoutfit",
+            "sich verkleiden"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Darüber reden",
+          "points": 8,
+          "aliases": [
+            "davon erzählen",
+            "erzählen",
+            "darüber sprechen",
+            "reden",
+            "schwärmen",
+            "von weihnachten reden"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4140\",\"en\":\"What Might Your CoWorker Do To Let You Know She Is Very Excited About Christmas\",\"totalcount\":98,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q4516",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man bei der Arbeit herumschreien darf.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Bauarbeiter",
+          "points": 44,
+          "aliases": [
+            "baustelle",
+            "bau",
+            "bauarbeit",
+            "handwerker",
+            "strassenbau"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Sporttrainer",
+          "points": 32,
+          "aliases": [
+            "trainer",
+            "coach",
+            "schiedsrichter",
+            "sport",
+            "fussballtrainer"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Lehrer",
+          "points": 8,
+          "aliases": [
+            "lehrerin",
+            "lehrperson",
+            "schule",
+            "pauker"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Polizist",
+          "points": 6,
+          "aliases": [
+            "polizei",
+            "polizistin",
+            "gendarm",
+            "bulle"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Börsenhändler",
+          "points": 5,
+          "aliases": [
+            "börse",
+            "broker",
+            "händler",
+            "börsenmakler",
+            "aktienhändler"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Auktionator",
+          "points": 4,
+          "aliases": [
+            "auktion",
+            "versteigerer",
+            "auktionär",
+            "auktionshaus"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q4516\",\"en\":\"Name A Job Where It Would Be Okay To Yell At Work\",\"totalcount\":97,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5855",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man viel lächeln muss.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Model",
+          "points": 41,
+          "aliases": [
+            "mannequin",
+            "fotomodel",
+            "covergirl",
+            "laufsteg",
+            "topmodel"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Verkäufer",
+          "points": 24,
+          "aliases": [
+            "verkäuferin",
+            "verkauf",
+            "kundenberater",
+            "kassiererin",
+            "kassier",
+            "händler"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Flugbegleiter",
+          "points": 15,
+          "aliases": [
+            "stewardess",
+            "flugbegleiterin",
+            "steward",
+            "flight attendant",
+            "flugpersonal"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Empfang",
+          "points": 8,
+          "aliases": [
+            "empfangsdame",
+            "rezeptionist",
+            "rezeption",
+            "empfangsmitarbeiter",
+            "sekretärin",
+            "receptionist"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Reporter",
+          "points": 5,
+          "aliases": [
+            "nachrichtensprecher",
+            "journalist",
+            "sprecher",
+            "tagesschau",
+            "nachrichtensprecherin",
+            "newsreader"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Fotograf",
+          "points": 4,
+          "aliases": [
+            "fotografin",
+            "knipser",
+            "hochzeitsfotograf",
+            "fotoshooting"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Moderator",
+          "points": 3,
+          "aliases": [
+            "moderatorin",
+            "showmaster",
+            "gastgeber",
+            "entertainer",
+            "tv-moderator",
+            "host"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5855\",\"en\":\"Name A Profession Where Youd Have To Smile A Lot\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q6415",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man viel kommunizieren muss.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kundenberater",
+          "points": 40,
+          "aliases": [
+            "kundendienst",
+            "callcenter",
+            "kundenservice",
+            "support",
+            "verkäufer",
+            "kundenberaterin",
+            "call center"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Lehrer",
+          "points": 30,
+          "aliases": [
+            "lehrerin",
+            "lehrperson",
+            "lehrkraft",
+            "dozent",
+            "professor",
+            "pädagoge"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Empfangsperson",
+          "points": 16,
+          "aliases": [
+            "empfang",
+            "empfangsmitarbeiter",
+            "rezeption",
+            "rezeptionist",
+            "empfangsdame",
+            "receptionist",
+            "sekretärin",
+            "empfangsmitarbeiterin"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Arzt",
+          "points": 9,
+          "aliases": [
+            "ärztin",
+            "doktor",
+            "mediziner",
+            "hausarzt",
+            "ärzte"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Anwalt",
+          "points": 5,
+          "aliases": [
+            "anwältin",
+            "rechtsanwalt",
+            "jurist",
+            "advokat",
+            "rechtsanwältin"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q6415\",\"en\":\"Name a job that requires a lot of communication.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7277",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Grund, warum ein Schüler nach vorne in die Klasse gesetzt wird.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Schlecht sehen",
+          "points": 46,
+          "aliases": [
+            "sehschwäche",
+            "brille",
+            "kurzsichtig",
+            "schlechte augen",
+            "sehen",
+            "sehprobleme",
+            "schlechtes sehen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Unterricht stören",
+          "points": 23,
+          "aliases": [
+            "stören",
+            "schwatzen",
+            "ärger",
+            "strafe",
+            "schlechtes benehmen",
+            "unruhig",
+            "frech sein",
+            "reden"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Lieblingsschüler",
+          "points": 23,
+          "aliases": [
+            "streber",
+            "lehrerliebling",
+            "liebling",
+            "lehrers liebling",
+            "musterschüler",
+            "lieblingsschülerin"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schlecht hören",
+          "points": 5,
+          "aliases": [
+            "hörschwäche",
+            "besser hören",
+            "schwerhörig",
+            "hören",
+            "hörprobleme",
+            "ohren"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7277\",\"en\":\"Name A Reason Why A Student Might Be Moved To The Front Of The Class\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8099",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Büroartikel, den man heimlich mit nach Hause nimmt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Stifte",
+          "points": 56,
+          "aliases": [
+            "kugelschreiber",
+            "kuli",
+            "bleistift",
+            "filzstift",
+            "pen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Büroklammern",
+          "points": 14,
+          "aliases": [
+            "büroklammer",
+            "klammern",
+            "klammer",
+            "gemmli"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Papier",
+          "points": 11,
+          "aliases": [
+            "blätter",
+            "blatt",
+            "druckerpapier",
+            "notizblock",
+            "schreibpapier"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Couverts",
+          "points": 10,
+          "aliases": [
+            "couvert",
+            "briefumschläge",
+            "umschläge",
+            "umschlag",
+            "kuvert",
+            "kuverts",
+            "briefumschlag"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Briefmarken",
+          "points": 3,
+          "aliases": [
+            "briefmarke",
+            "marken",
+            "marke",
+            "stamps"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Klebband",
+          "points": 3,
+          "aliases": [
+            "klebeband",
+            "tesa",
+            "tesafilm",
+            "klebstreifen",
+            "tape",
+            "scotch"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Gummibänder",
+          "points": 2,
+          "aliases": [
+            "gummiband",
+            "gummis",
+            "gummi",
+            "haushaltsgummi",
+            "gummiringe"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Heftklammern",
+          "points": 1,
+          "aliases": [
+            "heftklammer",
+            "bostitch",
+            "tacker",
+            "klammerli",
+            "klammeren"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8099\",\"en\":\"Name a stationery item people sneak home from the office:\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8874",
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem Sauberkeit und Ordnung wichtig sind.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Arzt / Pflege",
+          "points": 36,
+          "aliases": [
+            "arzt",
+            "ärztin",
+            "krankenschwester",
+            "pflegefachfrau",
+            "pflegefachmann",
+            "doktor",
+            "pfleger",
+            "spitalpersonal"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Putzkraft",
+          "points": 24,
+          "aliases": [
+            "putzfrau",
+            "reinigungskraft",
+            "zimmermädchen",
+            "raumpflegerin",
+            "hausmeister",
+            "reinigungsfachfrau",
+            "hauswart"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Lehrer",
+          "points": 16,
+          "aliases": [
+            "lehrerin",
+            "lehrperson",
+            "lehrkraft",
+            "schullehrer",
+            "pädagoge"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Sekretärin",
+          "points": 14,
+          "aliases": [
+            "sekretär",
+            "büroangestellte",
+            "assistentin",
+            "bürofachfrau",
+            "empfangsdame",
+            "assistent"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Buchhalter",
+          "points": 9,
+          "aliases": [
+            "buchhalterin",
+            "banker",
+            "bankangestellter",
+            "bankberater",
+            "treuhänder",
+            "treuhänderin",
+            "accountant"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8874\",\"en\":\"Name A Profession Where Neatness Counts\",\"totalcount\":97,\"source\":\"scraped\"}"
+    }
+  ]
+}

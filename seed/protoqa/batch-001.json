@@ -1,0 +1,1951 @@
+{
+  "batch": 1,
+  "items": [
+    {
+      "protoqaId": "r1q1",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das man bei einer neuen Bekanntschaft nur schwer erraten kann.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Alter",
+          "aliases": [
+            "wie alt",
+            "geburtstag",
+            "geburtsdatum",
+            "jahrgang",
+            "sternzeichen",
+            "jahre"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Gedanken",
+          "aliases": [
+            "lieblingsfarbe",
+            "lieblingsessen",
+            "was er denkt",
+            "gefühle",
+            "interessen",
+            "musikgeschmack",
+            "charakter",
+            "hobbys"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Nachname",
+          "aliases": [
+            "name",
+            "familienname",
+            "wie er heisst",
+            "zuname"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Beruf",
+          "aliases": [
+            "job",
+            "lohn",
+            "gehalt",
+            "religion",
+            "ausbildung",
+            "vergangenheit",
+            "wohnort"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Eltern",
+          "aliases": [
+            "familie",
+            "vater",
+            "mutter",
+            "namen der eltern",
+            "partner"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Gewicht",
+          "aliases": [
+            "grösse",
+            "körpergrösse",
+            "iq",
+            "allergien",
+            "intelligenz"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: cluster 3 contained an adult item (virginity), mapped only as Beruf/Lohn/Religion",
+        "dropped cluster 6 (underwear, 1 vote, unsuitable)"
+      ]
+    },
+    {
+      "protoqaId": "r1q2",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Grund, warum man in die Schule des eigenen Kindes gerufen wird.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Schlecht benommen",
+          "aliases": [
+            "frech",
+            "unterrichtsstörung",
+            "ungehorsam",
+            "disziplin",
+            "stört den unterricht",
+            "verhalten",
+            "mobbing"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Streit",
+          "aliases": [
+            "schlägerei",
+            "prügelei",
+            "rauferei",
+            "streiterei",
+            "kampf",
+            "andere kinder geschlagen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Notfall",
+          "aliases": [
+            "unfall",
+            "krank",
+            "verletzt",
+            "verletzung",
+            "krankheit",
+            "fieber",
+            "abholen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schlechte Noten",
+          "aliases": [
+            "noten",
+            "leistung",
+            "zeugnis",
+            "lernen",
+            "schulleistungen",
+            "prüfung"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Schule geschwänzt",
+          "aliases": [
+            "fehlt",
+            "absenzen",
+            "schwänzen",
+            "abwesenheit",
+            "fehlzeiten",
+            "unentschuldigt"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Gute Noten",
+          "aliases": [
+            "lob",
+            "gratulation",
+            "auszeichnung",
+            "preis",
+            "belohnung"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped clusters 6 (discussion) and 7 (tuition fees, not relevant in Switzerland)"
+      ]
+    },
+    {
+      "protoqaId": "r1q3",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das ein Mönch wahrscheinlich nicht besitzt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Waffe",
+          "aliases": [
+            "waffen",
+            "pistole",
+            "gewehr",
+            "schwert",
+            "messer",
+            "revolver"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Handy",
+          "aliases": [
+            "smartphone",
+            "auto",
+            "natel",
+            "fernseher",
+            "computer",
+            "spielkonsole",
+            "uhr"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Alkohol",
+          "aliases": [
+            "bier",
+            "drogen",
+            "zigaretten",
+            "wein",
+            "zigarren",
+            "gras",
+            "schnaps"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Ehefrau",
+          "aliases": [
+            "frau",
+            "freundin",
+            "beziehung",
+            "partnerin",
+            "familie",
+            "kinder"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Geld",
+          "aliases": [
+            "schmuck",
+            "gold",
+            "reichtum",
+            "luxus",
+            "juwelen",
+            "vermögen"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Haare",
+          "aliases": [
+            "frisur",
+            "haarpracht",
+            "locken",
+            "lange haare"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 1 (adult content)",
+        "dropped cluster 6 (cross/bible: monks do own these)",
+        "unsure: cluster 4 contained 'have sex', mapped only as Ehefrau/Beziehung"
+      ]
+    },
+    {
+      "protoqaId": "r1q5",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man normalerweise tut, bevor man zur Arbeit aufbricht.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Zähne putzen",
+          "aliases": [
+            "zähneputzen",
+            "duschen",
+            "dusche",
+            "waschen",
+            "aufs klo",
+            "toilette",
+            "morgentoilette",
+            "baden"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Frühstücken",
+          "aliases": [
+            "frühstück",
+            "essen",
+            "kaffee trinken",
+            "kaffee",
+            "etwas essen",
+            "zmorge"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Anziehen",
+          "aliases": [
+            "sich anziehen",
+            "umziehen",
+            "kleider",
+            "kleider anziehen",
+            "sich kleiden"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schlüssel nehmen",
+          "aliases": [
+            "schlüssel",
+            "abschliessen",
+            "tür zumachen",
+            "tür abschliessen",
+            "licht löschen",
+            "handy einpacken",
+            "haus abschliessen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Haare kämmen",
+          "aliases": [
+            "kämmen",
+            "bürsten",
+            "spiegel",
+            "in den spiegel schauen",
+            "frisieren",
+            "schminken"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Verabschieden",
+          "aliases": [
+            "tschüss sagen",
+            "auf wiedersehen sagen",
+            "abschied nehmen",
+            "winken",
+            "küssen",
+            "adieu sagen"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "merged hygiene (teeth, shower, toilet) into one answer as in the source cluster",
+        "dropped clusters 6 (jogging), 7 (pray), 1 vote each"
+      ]
+    },
+    {
+      "protoqaId": "r1q6",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man wahrscheinlich macht, wenn man Milch, Eier, Zucker und Rahm kauft.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Kuchen",
+          "aliases": [
+            "torte",
+            "gebäck",
+            "kuchen backen",
+            "cake",
+            "biskuit",
+            "sandkuchen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Wähe",
+          "aliases": [
+            "tarte",
+            "obstkuchen",
+            "apfelkuchen",
+            "wähen",
+            "pie",
+            "quiche"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Glace",
+          "aliases": [
+            "dessert",
+            "eis",
+            "eiscreme",
+            "pudding",
+            "crème",
+            "vanillecreme",
+            "flan"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Pfannkuchen",
+          "aliases": [
+            "crêpes",
+            "crepes",
+            "waffeln",
+            "palatschinken",
+            "omelette",
+            "eierkuchen"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: pie -> Wähe (Swiss equivalent)",
+        "unsure: cluster 2 mixes ice cream, custard, flan; labelled Glace"
+      ]
+    },
+    {
+      "protoqaId": "r1q7",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie ein Gemüse, das ungefähr so gross ist wie Ihr Kopf.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Kürbis",
+          "aliases": [
+            "kürbisse",
+            "halloweenkürbis",
+            "riesenkürbis",
+            "hokkaido"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kohl",
+          "aliases": [
+            "kabis",
+            "weisskohl",
+            "kohlkopf",
+            "salat",
+            "kopfsalat",
+            "wirsing",
+            "rotkohl",
+            "eisbergsalat"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Melone",
+          "aliases": [
+            "wassermelone",
+            "zuckermelone",
+            "honigmelone",
+            "cantaloupe"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Zucchetti",
+          "aliases": [
+            "zucchini",
+            "gurke",
+            "salatgurke",
+            "courgette"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Blumenkohl",
+          "aliases": [
+            "karfiol",
+            "broccoli",
+            "brokkoli",
+            "romanesco"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Kartoffel",
+          "aliases": [
+            "härdöpfel",
+            "erdapfel",
+            "kartoffeln",
+            "grosse kartoffel"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Tomate",
+          "aliases": [
+            "tomaten",
+            "fleischtomate",
+            "ochsenherz",
+            "paradeiser"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: zucchini -> Zucchetti (Swiss)"
+      ]
+    },
+    {
+      "protoqaId": "r1q8",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie einen Luxus, auf den man beim Reisen verzichten muss.",
+      "difficulty": 3,
+      "answers": [
+        {
+          "label": "Eigenes Bett",
+          "aliases": [
+            "bett",
+            "weiches bett",
+            "matratze",
+            "zuhause",
+            "daheim",
+            "ausschlafen",
+            "eigenes zuhause"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Eigenes Auto",
+          "aliases": [
+            "auto",
+            "wagen",
+            "fahrzeug",
+            "autofahren",
+            "luxusauto"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Fernseher",
+          "aliases": [
+            "tv",
+            "computer",
+            "kopfhörer",
+            "handy",
+            "lesen",
+            "bücher",
+            "laptop"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Eigenes Bad",
+          "aliases": [
+            "badezimmer",
+            "toilette",
+            "wc",
+            "dusche",
+            "badewanne",
+            "eigene toilette"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Schmuck",
+          "aliases": [
+            "kleider",
+            "uhr",
+            "sonnenbrille",
+            "armband",
+            "kleidung",
+            "pyjama",
+            "kette"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Komfort",
+          "aliases": [
+            "bequemlichkeit",
+            "klimaanlage",
+            "klima",
+            "gemütlichkeit",
+            "luxus"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Gutes Essen",
+          "aliases": [
+            "essen",
+            "wein",
+            "hausmannskost",
+            "getränke",
+            "mamas essen",
+            "eigene küche"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 (restaurant/baggage/hotel: incoherent, would be a luxury you gain rather than give up)",
+        "unsure: source question is vague, answers overlap (Bett/Komfort)"
+      ]
+    },
+    {
+      "protoqaId": "r1q9",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie eine Sportart, für die man viel Ausrüstung braucht.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "American Football",
+          "aliases": [
+            "football",
+            "rugby",
+            "nfl",
+            "amerikanischer football",
+            "touchdown"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Eishockey",
+          "aliases": [
+            "hockey",
+            "icehockey",
+            "puck",
+            "eis hockey",
+            "streethockey"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Fussball",
+          "aliases": [
+            "fussball spielen",
+            "kicken",
+            "soccer",
+            "fussballspielen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Baseball",
+          "aliases": [
+            "softball",
+            "baseballspielen",
+            "schläger"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Golf",
+          "aliases": [
+            "golfen",
+            "golfspielen",
+            "minigolf",
+            "golfschläger"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Motocross",
+          "aliases": [
+            "motorsport",
+            "formel 1",
+            "autorennen",
+            "rennsport",
+            "motorrad",
+            "rennen"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Basketball",
+          "aliases": [
+            "korbball",
+            "basket",
+            "streetball"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Fechten",
+          "aliases": [
+            "degen",
+            "florett",
+            "säbel",
+            "fechter"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: hockey -> Eishockey (aliases keep plain hockey)",
+        "unsure: Fussball (soccer) as 'lots of equipment' is odd but is a top-3 source cluster"
+      ]
+    },
+    {
+      "protoqaId": "r1q10",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, in das Leute ihre Garage umbauen.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Hobbyraum",
+          "aliases": [
+            "fitnessraum",
+            "partyraum",
+            "spielzimmer",
+            "fitness",
+            "gym",
+            "spielraum",
+            "kinderzimmer",
+            "garten"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Laden oder Büro",
+          "aliases": [
+            "laden",
+            "geschäft",
+            "büro",
+            "shop",
+            "restaurant",
+            "autowaschanlage",
+            "flohmarkt",
+            "firma"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Werkstatt",
+          "aliases": [
+            "atelier",
+            "studio",
+            "bastelraum",
+            "bastelwerkstatt",
+            "tonstudio",
+            "proberaum"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Bar",
+          "aliases": [
+            "kino",
+            "heimkino",
+            "pub",
+            "beiz",
+            "kneipe",
+            "bowlingbahn",
+            "disco"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Wohnraum",
+          "aliases": [
+            "schlafzimmer",
+            "zimmer",
+            "wohnung",
+            "männerhöhle",
+            "wohnzimmer",
+            "gästezimmer"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Lagerraum",
+          "aliases": [
+            "lager",
+            "abstellraum",
+            "keller",
+            "werkzeuglager",
+            "velolager",
+            "estrich"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: clusters are broad mixes; labelled by dominant theme",
+        "unsure: garage conversion is more common in the US"
+      ]
+    },
+    {
+      "protoqaId": "r1q11",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das Kinder schützt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Kindersitz / Helm",
+          "aliases": [
+            "gurt",
+            "sicherheitsgurt",
+            "helm",
+            "velohelm",
+            "autositz",
+            "anschnallgurt",
+            "sicherheitssitz"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Eltern",
+          "aliases": [
+            "mama",
+            "papa",
+            "aufsicht",
+            "babysitter",
+            "kindergarten",
+            "erwachsene",
+            "familie"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Polizei",
+          "aliases": [
+            "notruf",
+            "117",
+            "144",
+            "polizist",
+            "feuerwehr"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Kinderbett",
+          "aliases": [
+            "gitterbett",
+            "wiege",
+            "babybett",
+            "kuscheltier",
+            "teddy",
+            "kissen",
+            "spielzeug"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Zaun",
+          "aliases": [
+            "gitter",
+            "treppengitter",
+            "türschloss",
+            "schloss",
+            "geländer",
+            "steckdosenschutz",
+            "tür"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Regeln",
+          "aliases": [
+            "aufpassen",
+            "vorsicht",
+            "verbote",
+            "fremden nicht folgen",
+            "gemüse essen",
+            "schlafen"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Kleidung",
+          "aliases": [
+            "jacke",
+            "windeln",
+            "mantel",
+            "warme kleider",
+            "schnuggi",
+            "schoppen"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Impfungen",
+          "aliases": [
+            "arzt",
+            "medizin",
+            "medikamente",
+            "impfung",
+            "doktor",
+            "kinderarzt"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: clusters 5 and 6 are loose mixes"
+      ]
+    },
+    {
+      "protoqaId": "r1q12",
+      "keep": false,
+      "reason": "wordplay that does not survive translation (pole = Mast / Pol / Stange; strip club cluster unsuitable for kids)"
+    },
+    {
+      "protoqaId": "r1q14",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das sich in den Haaren verfangen kann.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Kaugummi",
+          "aliases": [
+            "gummi",
+            "bubble gum",
+            "kaugummis",
+            "kaugummi kleben"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kamm",
+          "aliases": [
+            "bürste",
+            "haarbürste",
+            "haarkamm",
+            "kämme"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Haarspange",
+          "aliases": [
+            "spange",
+            "haargummi",
+            "haarband",
+            "ohrring",
+            "kette",
+            "brille",
+            "mütze",
+            "stirnband"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Läuse",
+          "aliases": [
+            "laus",
+            "kopfläuse",
+            "flöhe",
+            "insekten",
+            "ungeziefer",
+            "biene",
+            "käfer"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Staub",
+          "aliases": [
+            "dreck",
+            "sand",
+            "schmutz",
+            "schnee",
+            "rauch",
+            "puder",
+            "asche"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Blätter",
+          "aliases": [
+            "blatt",
+            "laub",
+            "zweige",
+            "gras",
+            "äste",
+            "pflanzen"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Schuppen",
+          "aliases": [
+            "kopfschuppen",
+            "schuppe",
+            "hautschuppen"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 7 (fingers, 1 vote)"
+      ]
+    },
+    {
+      "protoqaId": "r1q16",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie ein Gerät, das man eher im Büro als zu Hause findet.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Kopierer",
+          "aliases": [
+            "fotokopierer",
+            "kopiergerät",
+            "fax",
+            "faxgerät",
+            "drucker",
+            "multifunktionsgerät",
+            "scanner"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Aktenschrank",
+          "aliases": [
+            "schrank",
+            "büroschrank",
+            "schreibtisch",
+            "pult",
+            "tresor",
+            "rollcontainer",
+            "ordnerschrank"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Computer",
+          "aliases": [
+            "pc",
+            "laptop",
+            "server",
+            "bildschirm",
+            "netzwerk",
+            "switch"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Hefter",
+          "aliases": [
+            "tacker",
+            "heftgerät",
+            "büroklammer",
+            "klammern",
+            "heftklammern",
+            "klammer",
+            "locher"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Taschenrechner",
+          "aliases": [
+            "rechner",
+            "stift",
+            "kugelschreiber",
+            "bleistift",
+            "ordner",
+            "notizbuch",
+            "archiv"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Aktenvernichter",
+          "aliases": [
+            "schredder",
+            "reisswolf",
+            "kaffeeautomat",
+            "automat",
+            "kaffeemaschine",
+            "telefonanlage",
+            "shredder"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Schreibmaschine",
+          "aliases": [
+            "schreibmaschinen",
+            "typewriter",
+            "alte schreibmaschine"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 7 (soccer/chess, nonsense)",
+        "unsure: cluster 5 is a mix of shredder, coffee machine, vending machine; labelled Aktenvernichter",
+        "adapted: Hefter (Swiss word for stapler)"
+      ]
+    },
+    {
+      "protoqaId": "r1q17",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das eine Sportlerin nicht in ihrem Kühlschrank hat.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Junkfood",
+          "aliases": [
+            "pommes",
+            "schokolade",
+            "pizza",
+            "burger",
+            "glace",
+            "kuchen",
+            "fast food",
+            "chips"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kleidung",
+          "aliases": [
+            "schuhe",
+            "socken",
+            "trikot",
+            "unterwäsche",
+            "sportschuhe",
+            "handschuhe",
+            "sport-bh",
+            "wäsche"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Cola oder Alkohol",
+          "aliases": [
+            "cola",
+            "bier",
+            "alkohol",
+            "limonade",
+            "softdrink",
+            "kaffee",
+            "wein",
+            "schnaps"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Pokale",
+          "aliases": [
+            "medaillen",
+            "pokal",
+            "trophäe",
+            "ball",
+            "handtasche",
+            "medaille",
+            "schläger"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: gendered 'her' kept as Sportlerin",
+        "unsure: only 4 clusters; answers like Kleidung/Pokale are jokes in the source"
+      ]
+    },
+    {
+      "protoqaId": "r1q18",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie ein Kleidungsstück, das man niemandem ausleihen würde.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Unterwäsche",
+          "aliases": [
+            "unterhose",
+            "slip",
+            "boxershorts",
+            "unterhosen",
+            "büstenhalter",
+            "bh",
+            "dessous",
+            "badehose"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Pullover",
+          "aliases": [
+            "pulli",
+            "hemd",
+            "t-shirt",
+            "shirt",
+            "lieblingspullover",
+            "jacke"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Socken",
+          "aliases": [
+            "socke",
+            "strümpfe",
+            "strumpf",
+            "söckchen",
+            "strumpfhose"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Accessoires",
+          "aliases": [
+            "uhr",
+            "krawatte",
+            "sonnenbrille",
+            "schmuck",
+            "brille",
+            "schal"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: bra/panties wording softened to Unterwäsche for kids"
+      ]
+    },
+    {
+      "protoqaId": "r1q19",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie einen Zweck, für den Sie wahrscheinlich spenden würden.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Krebsforschung",
+          "aliases": [
+            "krebs",
+            "krebshilfe",
+            "krebsliga",
+            "brustkrebs",
+            "krebskranke",
+            "krebsbekämpfung"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kinderhilfe",
+          "aliases": [
+            "kinder",
+            "kinder in not",
+            "waisenkinder",
+            "strassenkinder",
+            "unicef",
+            "hungernde kinder",
+            "arme kinder"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Hunger und Armut",
+          "aliases": [
+            "armut",
+            "hunger",
+            "flüchtlinge",
+            "obdachlose",
+            "kriegsopfer",
+            "essen",
+            "hilfswerk",
+            "winterhilfe"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Rotes Kreuz",
+          "aliases": [
+            "rotkreuz",
+            "blutspende",
+            "blut",
+            "rotes kreuz schweiz",
+            "sanität"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Aidshilfe",
+          "aliases": [
+            "aids",
+            "hiv",
+            "aidskranke",
+            "aidsopfer",
+            "tote",
+            "hospiz"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Umweltschutz",
+          "aliases": [
+            "klima",
+            "klimaschutz",
+            "greenpeace",
+            "erdbeben",
+            "naturkatastrophen",
+            "wwf",
+            "katastrophenhilfe"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 (generic 'charity')",
+        "dropped cluster 6 (family emergency/elders, vague)",
+        "adapted: Teleton removed, Red Cross kept",
+        "unsure: cluster 5 mixes death and AIDS; labelled Aidshilfe"
+      ]
+    },
+    {
+      "protoqaId": "r1q20",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das Geschäfte gratis abgeben, um Kunden anzulocken.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Süssigkeiten",
+          "aliases": [
+            "bonbons",
+            "guetzli",
+            "kostproben",
+            "häppchen",
+            "wurst",
+            "kekse",
+            "schöggeli",
+            "kuchen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Gratismuster",
+          "aliases": [
+            "muster",
+            "probe",
+            "probepackung",
+            "produktprobe",
+            "gratisprobe",
+            "warenprobe",
+            "gratisprodukte"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Gutschein",
+          "aliases": [
+            "rabatt",
+            "coupon",
+            "gutscheine",
+            "geschenkkarte",
+            "rabattkarte",
+            "angebot",
+            "coupons"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Getränk",
+          "aliases": [
+            "wasser",
+            "kaffee",
+            "saft",
+            "gratisgetränk",
+            "tee",
+            "getränke"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Prospekte",
+          "aliases": [
+            "flyer",
+            "broschüre",
+            "kalender",
+            "katalog",
+            "werbung",
+            "plakate",
+            "prospekt"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Duft",
+          "aliases": [
+            "parfum",
+            "duftprobe",
+            "parfümprobe",
+            "geruch",
+            "raumduft"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Tragtasche",
+          "aliases": [
+            "plastiktasche",
+            "tasche",
+            "stift",
+            "kugelschreiber",
+            "t-shirt",
+            "spielzeug",
+            "werbegeschenk"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: plastic bag -> Tragtasche (Swiss word)",
+        "dropped cluster 7 (iPhone, 1 vote)"
+      ]
+    },
+    {
+      "protoqaId": "r2q3",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie ein beliebtes Gericht mit Käse.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Pizza",
+          "aliases": [
+            "pizzen",
+            "pizza margherita",
+            "pizza margarita",
+            "calzone",
+            "flammkuchen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Käsemakkaroni",
+          "aliases": [
+            "mac and cheese",
+            "mac n cheese",
+            "älplermagronen",
+            "magronen",
+            "makkaroni",
+            "hörnli",
+            "käsehörnli",
+            "überbackene makkaroni"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Cheeseburger",
+          "aliases": [
+            "burger",
+            "hamburger",
+            "hotdog",
+            "käsebrot",
+            "toast",
+            "sandwich",
+            "käsetoast",
+            "croque monsieur"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Käsekuchen",
+          "aliases": [
+            "cheesecake",
+            "käsetorte",
+            "käsewähe",
+            "chäschüechli",
+            "käsegebäck"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Lasagne",
+          "aliases": [
+            "pasta",
+            "spaghetti",
+            "teigwaren",
+            "nudeln",
+            "überbackene pasta",
+            "ravioli",
+            "gratin"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Fondue",
+          "aliases": [
+            "käsefondue",
+            "fondue moitié-moitié",
+            "caquelon",
+            "fonduestück",
+            "fondue chinoise"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Nachos",
+          "aliases": [
+            "nacho",
+            "tortillachips",
+            "nachos mit käse",
+            "quesadilla",
+            "tacos"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: mac and cheese -> Käsemakkaroni / Älplermagronen",
+        "dropped cluster 6 (cachapa, unknown here)",
+        "unsure: cluster 3 (pasty/cheesecake) mapped as Käsekuchen"
+      ]
+    },
+    {
+      "protoqaId": "r2q4",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, warum jemand Handschuhe trägt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Kälte",
+          "aliases": [
+            "kalt",
+            "winter",
+            "frieren",
+            "schnee",
+            "kaltes wetter",
+            "heisse sachen anfassen",
+            "ofenhandschuhe",
+            "hitze"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Putzen",
+          "aliases": [
+            "sauber machen",
+            "abwaschen",
+            "geschirr spülen",
+            "reinigen",
+            "müll aufsammeln",
+            "putzen mit handschuhen",
+            "wc putzen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Hygiene",
+          "aliases": [
+            "operation",
+            "arzt",
+            "krankenschwester",
+            "keime",
+            "bakterien",
+            "allergie",
+            "ärztin",
+            "untersuchung"
+          ],
+          "clusters": [
+            2,
+            7
+          ]
+        },
+        {
+          "label": "Schutz",
+          "aliases": [
+            "handschutz",
+            "hände schützen",
+            "handpflege",
+            "schützen",
+            "verletzung vermeiden",
+            "sicherheit"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Arbeit",
+          "aliases": [
+            "handwerk",
+            "schweissen",
+            "gefährliche stoffe",
+            "chemikalien",
+            "berufsarbeit",
+            "bauarbeit",
+            "gartenarbeit"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Sport",
+          "aliases": [
+            "boxen",
+            "gewichtheben",
+            "training",
+            "fitness",
+            "skifahren",
+            "goalie",
+            "torhüter"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Nicht schmutzig",
+          "aliases": [
+            "schmutz",
+            "dreck",
+            "sauber bleiben",
+            "keine dreckigen hände",
+            "schmutzig werden"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "merged 2+7: hygiene/surgery/germs are one answer in German",
+        "unsure: cluster 0 mixes cold and hot (grabbing something hot); labelled Kälte"
+      ]
+    },
+    {
+      "protoqaId": "r2q5",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie ein Zeichen dafür, dass zwei Menschen befreundet sind.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Umarmen",
+          "aliases": [
+            "umarmung",
+            "lächeln",
+            "küssen",
+            "körperkontakt",
+            "begrüssungskuss",
+            "liebe",
+            "herzlichkeit",
+            "wangenküsschen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Vertrauen",
+          "aliases": [
+            "loyalität",
+            "treue",
+            "geheimnisse teilen",
+            "geheimnisse",
+            "zuverlässigkeit",
+            "ehrlichkeit"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Zeit zusammen",
+          "aliases": [
+            "zusammen abhängen",
+            "immer zusammen",
+            "gemeinsame zeit",
+            "treffen",
+            "zusammen unterwegs",
+            "ausgehen",
+            "zusammen spazieren"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Reden",
+          "aliases": [
+            "miteinander reden",
+            "gespräche",
+            "telefonieren",
+            "kommunikation",
+            "quatschen",
+            "plaudern",
+            "anrufen"
+          ],
+          "clusters": [
+            3,
+            5
+          ]
+        },
+        {
+          "label": "Lachen",
+          "aliases": [
+            "witze",
+            "witze erzählen",
+            "gemeinsam lachen",
+            "spass haben",
+            "scherzen",
+            "blödeln"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Begrüssen",
+          "aliases": [
+            "grüssen",
+            "hallo sagen",
+            "händeschütteln",
+            "handschlag",
+            "begrüssung",
+            "winken"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Unterstützen",
+          "aliases": [
+            "helfen",
+            "unterstützung",
+            "füreinander da sein",
+            "beistehen",
+            "zusammenhalten"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "merged 3+5: talking and communication/calls are one answer in German"
+      ]
+    }
+  ]
+}

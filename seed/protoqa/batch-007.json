@@ -1,0 +1,1357 @@
+{
+  "batch": 7,
+  "items": [
+    {
+      "protoqaId": "train_q6240",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas auf der Autobahn, das sich nicht bewegt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Verkehrsschild",
+          "aliases": [
+            "schild",
+            "temposchild",
+            "signal",
+            "wegweiser",
+            "tafel",
+            "signalisation"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Fahrbahn",
+          "aliases": [
+            "strasse",
+            "asphalt",
+            "belag",
+            "autobahn",
+            "teer"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Markierung",
+          "aliases": [
+            "linien",
+            "strassenmarkierung",
+            "streifen",
+            "mittelstreifen",
+            "fahrbahnmarkierung",
+            "striche"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Leitplanke",
+          "aliases": [
+            "leitplanken",
+            "planke",
+            "barriere",
+            "begrenzung",
+            "absperrung",
+            "schutzplanke"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q6328",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das man im Urlaub in den Tropen macht.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Sonnenbaden",
+          "aliases": [
+            "sonnen",
+            "sich sonnen",
+            "sonne tanken",
+            "bräunen",
+            "sonnenbad",
+            "an der sonne liegen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Entspannen",
+          "aliases": [
+            "relaxen",
+            "faulenzen",
+            "ausruhen",
+            "chillen",
+            "nichts tun",
+            "erholen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Schwimmen",
+          "aliases": [
+            "baden",
+            "planschen",
+            "im meer baden",
+            "ins meer",
+            "bademeister",
+            "swimmen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Cocktails trinken",
+          "aliases": [
+            "cocktail",
+            "drinks",
+            "cocktails",
+            "trinken",
+            "drink",
+            "longdrink"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Schnorcheln",
+          "aliases": [
+            "tauchen",
+            "schnorchel",
+            "schnorchelt",
+            "unterwasser",
+            "korallen anschauen"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q6415",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man viel kommunizieren muss.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Kundenberater",
+          "aliases": [
+            "kundendienst",
+            "callcenter",
+            "kundenservice",
+            "support",
+            "verkäufer",
+            "kundenberaterin",
+            "call center"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Lehrer",
+          "aliases": [
+            "lehrerin",
+            "lehrperson",
+            "lehrkraft",
+            "dozent",
+            "professor",
+            "pädagoge"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Empfangsperson",
+          "aliases": [
+            "empfang",
+            "empfangsmitarbeiter",
+            "rezeption",
+            "rezeptionist",
+            "empfangsdame",
+            "receptionist",
+            "sekretärin",
+            "empfangsmitarbeiterin"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Arzt",
+          "aliases": [
+            "ärztin",
+            "doktor",
+            "mediziner",
+            "hausarzt",
+            "ärzte"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Anwalt",
+          "aliases": [
+            "anwältin",
+            "rechtsanwalt",
+            "jurist",
+            "advokat",
+            "rechtsanwältin"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: label Empfangsperson is stilted (receptionist)"
+      ]
+    },
+    {
+      "protoqaId": "train_q6496",
+      "keep": false,
+      "reason": "US cookie brands (Mrs. Fields, Keebler, Nabisco) unknown here"
+    },
+    {
+      "protoqaId": "train_q6579",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, woraus man entlassen wird.",
+      "difficulty": 3,
+      "answers": [
+        {
+          "label": "Schule",
+          "aliases": [
+            "unterricht",
+            "klasse",
+            "schulzimmer",
+            "schulstunde",
+            "pause",
+            "schulhaus"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Arbeit",
+          "aliases": [
+            "job",
+            "stelle",
+            "arbeitsstelle",
+            "firma",
+            "anstellung",
+            "arbeitsplatz",
+            "work"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Gericht",
+          "aliases": [
+            "gerichtsverhandlung",
+            "prozess",
+            "gerichtssaal",
+            "verhandlung",
+            "geschworene",
+            "jury",
+            "gerichtsdienst"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Militär",
+          "aliases": [
+            "armee",
+            "rekrutenschule",
+            "rs",
+            "wk",
+            "dienst",
+            "militärdienst",
+            "zivilschutz"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: jury duty → Gericht",
+        "unsure: 'dismissed from' is vague in German (entlassen), 'Spital' is a likely player answer but not in clusters"
+      ]
+    },
+    {
+      "protoqaId": "train_q6658",
+      "keep": false,
+      "reason": "US athletes/celebrities and a song reference"
+    },
+    {
+      "protoqaId": "train_q6740",
+      "keep": true,
+      "packId": "tiere-natur",
+      "text": "Nennen Sie etwas, das man in einem Baum finden kann.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Vogel",
+          "aliases": [
+            "vögel",
+            "spatz",
+            "amsel",
+            "eule",
+            "specht",
+            "meise"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Früchte",
+          "aliases": [
+            "frucht",
+            "obst",
+            "äpfel",
+            "apfel",
+            "kirschen",
+            "birnen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Blätter",
+          "aliases": [
+            "blatt",
+            "laub",
+            "blattwerk",
+            "nadeln",
+            "grün"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Katze",
+          "aliases": [
+            "kater",
+            "kätzchen",
+            "katzen",
+            "büsi",
+            "miezekatze"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Nest",
+          "aliases": [
+            "vogelnest",
+            "nester",
+            "vogelhaus",
+            "nistkasten",
+            "horst"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Äste",
+          "aliases": [
+            "ast",
+            "zweige",
+            "zweig",
+            "äste und zweige",
+            "geäst"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q6817",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, dessen Verlust einen Mann ausrasten lässt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Portemonnaie",
+          "aliases": [
+            "geldbeutel",
+            "geldbörse",
+            "geld",
+            "portmonee",
+            "börse",
+            "wallet",
+            "brieftasche"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Schlüssel",
+          "aliases": [
+            "schlüsselbund",
+            "autoschlüssel",
+            "hausschlüssel",
+            "schlüssel verlieren",
+            "schlüsseli"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Ehering",
+          "aliases": [
+            "ring",
+            "trauring",
+            "ehe ring",
+            "hochzeitsring",
+            "eheringe"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Haare",
+          "aliases": [
+            "haar",
+            "haarausfall",
+            "glatze",
+            "haarpracht",
+            "frisur",
+            "locken"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Arbeitsstelle",
+          "aliases": [
+            "job",
+            "stelle",
+            "arbeit",
+            "arbeitsplatz",
+            "anstellung",
+            "arbeitslos"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Partnerin",
+          "aliases": [
+            "frau",
+            "freundin",
+            "ehefrau",
+            "liebste",
+            "partner",
+            "gattin",
+            "braut"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 (sex drive): not family-friendly",
+        "merged nothing; wife/woman → Partnerin"
+      ]
+    },
+    {
+      "protoqaId": "train_q6908",
+      "keep": true,
+      "packId": "tiere-natur",
+      "text": "Nennen Sie ein Tier, das die Ernte eines Bauern ruinieren kann.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Hase",
+          "aliases": [
+            "hasen",
+            "kaninchen",
+            "feldhase",
+            "karnickel",
+            "wildkaninchen",
+            "häsli"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Krähen",
+          "aliases": [
+            "krähe",
+            "raben",
+            "rabe",
+            "rabenvögel",
+            "vögel",
+            "vogel",
+            "saatkrähe"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Reh",
+          "aliases": [
+            "rehe",
+            "hirsch",
+            "hirsche",
+            "wild",
+            "rotwild",
+            "rehwild"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Mäuse",
+          "aliases": [
+            "maus",
+            "wühlmaus",
+            "wühlmäuse",
+            "maulwurf",
+            "nager",
+            "feldmaus",
+            "ratten"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Wildschweine",
+          "aliases": [
+            "wildschwein",
+            "schwein",
+            "schweine",
+            "sau",
+            "wildsau",
+            "keiler"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: gophers → Mäuse (Wühlmäuse/Maulwurf as aliases)",
+        "adapted: pigs → Wildschweine"
+      ]
+    },
+    {
+      "protoqaId": "train_q7001",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Was in Ihrem Zuhause würden Sie am meisten vermissen, wenn es plötzlich weg wäre?",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Fernseher",
+          "aliases": [
+            "tv",
+            "fernsehen",
+            "glotze",
+            "flimmerkiste",
+            "tv gerät",
+            "fernseh"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Familie",
+          "aliases": [
+            "kinder",
+            "eltern",
+            "partner",
+            "angehörige",
+            "familienmitglieder",
+            "mami",
+            "papi"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Computer",
+          "aliases": [
+            "pc",
+            "laptop",
+            "rechner",
+            "notebook",
+            "internet",
+            "wlan"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Fotos",
+          "aliases": [
+            "bilder",
+            "fotoalben",
+            "foto",
+            "familienfotos",
+            "gemälde",
+            "erinnerungen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Musikanlage",
+          "aliases": [
+            "stereoanlage",
+            "radio",
+            "cd player",
+            "hifi",
+            "lautsprecher",
+            "anlage",
+            "plattenspieler"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Badezimmer",
+          "aliases": [
+            "bad",
+            "dusche",
+            "badewanne",
+            "toilette",
+            "wc"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Haustier",
+          "aliases": [
+            "hund",
+            "katze",
+            "tier",
+            "haustiere",
+            "büsi",
+            "meerschweinchen"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: stereo/cd player → Musikanlage"
+      ]
+    },
+    {
+      "protoqaId": "train_q7107",
+      "keep": false,
+      "reason": "Adult innuendo (passionate moment) and Disney character names as wordplay"
+    },
+    {
+      "protoqaId": "train_q7194",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas an einer Zeichentrickfigur, das knallbunt sein kann.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Kleidung",
+          "aliases": [
+            "kleider",
+            "outfit",
+            "klamotten",
+            "anzug",
+            "kostüm",
+            "gewand",
+            "hose"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Haare",
+          "aliases": [
+            "haar",
+            "frisur",
+            "haarfarbe",
+            "mähne",
+            "locken",
+            "zöpfe"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Augen",
+          "aliases": [
+            "auge",
+            "augenfarbe",
+            "pupillen",
+            "blick",
+            "kulleraugen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Haut",
+          "aliases": [
+            "hautfarbe",
+            "körper",
+            "fell",
+            "gesicht",
+            "teint",
+            "hautton"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q7277",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Grund, warum ein Schüler nach vorne in die Klasse gesetzt wird.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Schlecht sehen",
+          "aliases": [
+            "sehschwäche",
+            "brille",
+            "kurzsichtig",
+            "schlechte augen",
+            "sehen",
+            "sehprobleme",
+            "schlechtes sehen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Unterricht stören",
+          "aliases": [
+            "stören",
+            "schwatzen",
+            "ärger",
+            "strafe",
+            "schlechtes benehmen",
+            "unruhig",
+            "frech sein",
+            "reden"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Lieblingsschüler",
+          "aliases": [
+            "streber",
+            "lehrerliebling",
+            "liebling",
+            "lehrers liebling",
+            "musterschüler",
+            "lieblingsschülerin"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schlecht hören",
+          "aliases": [
+            "hörschwäche",
+            "besser hören",
+            "schwerhörig",
+            "hören",
+            "hörprobleme",
+            "ohren"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 (attractive teacher): not suitable for kids"
+      ]
+    },
+    {
+      "protoqaId": "train_q7354",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas aus der Wäsche, das sich kaum ordentlich falten lässt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Spannbetttuch",
+          "aliases": [
+            "spannleintuch",
+            "spannlaken",
+            "spannbettlaken",
+            "bettlaken",
+            "leintuch",
+            "laken",
+            "betttuch"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Socken",
+          "aliases": [
+            "socke",
+            "strümpfe",
+            "strumpf",
+            "söckchen",
+            "füsslinge"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Unterwäsche",
+          "aliases": [
+            "unterhose",
+            "unterhosen",
+            "slip",
+            "boxershorts",
+            "bh",
+            "höschen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Bluse",
+          "aliases": [
+            "blusen",
+            "hemd",
+            "hemden",
+            "oberteil",
+            "t-shirt",
+            "shirt"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: Swiss term Spannleintuch listed as alias"
+      ]
+    },
+    {
+      "protoqaId": "train_q7440",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, bei dem Sie überrascht wären, dass ein Star es selbst macht.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Kochen",
+          "aliases": [
+            "essen machen",
+            "selber kochen",
+            "kochen und backen",
+            "backen",
+            "essen zubereiten",
+            "küche"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Putzen",
+          "aliases": [
+            "saubermachen",
+            "aufräumen",
+            "reinigen",
+            "haushalt",
+            "wischen",
+            "abstauben",
+            "staubsaugen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Haare stylen",
+          "aliases": [
+            "frisieren",
+            "haare machen",
+            "frisur",
+            "haare",
+            "föhnen",
+            "haarstyling"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Autofahren",
+          "aliases": [
+            "fahren",
+            "auto fahren",
+            "selber fahren",
+            "chauffieren",
+            "steuern",
+            "auto"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Wäsche waschen",
+          "aliases": [
+            "waschen",
+            "wäsche",
+            "bügeln",
+            "waschmaschine",
+            "kleider waschen"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Schminken",
+          "aliases": [
+            "make up",
+            "make-up",
+            "makeup",
+            "sich schminken",
+            "styling",
+            "kosmetik"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Einkaufen",
+          "aliases": [
+            "shoppen",
+            "einkaufen gehen",
+            "einkauf",
+            "poschten",
+            "lebensmittel kaufen",
+            "besorgungen"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: 'herself' made gender-neutral"
+      ]
+    },
+    {
+      "protoqaId": "train_q7524",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie ein Musikinstrument mit einem traurigen Klang.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Geige",
+          "aliases": [
+            "violine",
+            "fiedel",
+            "streichinstrument",
+            "geigen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Saxophon",
+          "aliases": [
+            "sax",
+            "saxofon",
+            "saxophone",
+            "blasinstrument"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Oboe",
+          "aliases": [
+            "oboen",
+            "holzblasinstrument",
+            "englischhorn"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Cello",
+          "aliases": [
+            "violoncello",
+            "celli",
+            "cellos"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Trompete",
+          "aliases": [
+            "trompeten",
+            "tuba",
+            "horn",
+            "blech",
+            "posaune",
+            "flügelhorn"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Harfe",
+          "aliases": [
+            "harfen",
+            "zupfinstrument",
+            "harfenspiel",
+            "harp"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q7684",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie einen Ort, an dem Eltern sich für ihre schlecht benehmenden Kinder schämen.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Supermarkt",
+          "aliases": [
+            "laden",
+            "geschäft",
+            "einkaufen",
+            "migros",
+            "coop",
+            "einkaufszentrum",
+            "markt",
+            "kaufhaus"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Restaurant",
+          "aliases": [
+            "beizli",
+            "gaststätte",
+            "café",
+            "wirtschaft",
+            "essen gehen",
+            "lokal",
+            "beiz"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Kirche",
+          "aliases": [
+            "gottesdienst",
+            "kapelle",
+            "beerdigung",
+            "hochzeit",
+            "kirchgang",
+            "kathedrale"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schule/Kita",
+          "aliases": [
+            "schule",
+            "kita",
+            "kindergarten",
+            "krippe",
+            "kinderkrippe",
+            "elternabend",
+            "hort"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: store/market → Supermarkt"
+      ]
+    },
+    {
+      "protoqaId": "train_q7759",
+      "keep": false,
+      "reason": "US-only (jury duty / Geschworenenpflicht barely exists in Switzerland)"
+    },
+    {
+      "protoqaId": "train_q7844",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie das Aufregendste, was man kaufen kann.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Kleider",
+          "aliases": [
+            "kleidung",
+            "schuhe",
+            "klamotten",
+            "mode",
+            "outfit",
+            "kleider und schuhe",
+            "bekleidung"
+          ],
+          "clusters": [
+            0,
+            1
+          ]
+        },
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "neuwagen",
+            "fahrzeug",
+            "automobil",
+            "sportwagen",
+            "töff"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Haus",
+          "aliases": [
+            "wohnung",
+            "eigenheim",
+            "immobilie",
+            "villa",
+            "eigentumswohnung",
+            "häuschen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Schmuck",
+          "aliases": [
+            "juwelen",
+            "ring",
+            "uhr",
+            "halskette",
+            "gold",
+            "diamanten",
+            "juwelier"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Essen",
+          "aliases": [
+            "lebensmittel",
+            "nahrung",
+            "einkauf",
+            "esswaren",
+            "verpflegung",
+            "food"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Computer",
+          "aliases": [
+            "pc",
+            "laptop",
+            "elektronik",
+            "notebook",
+            "technik",
+            "handy",
+            "rechner"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "merged 0+1: clothes/shoes and clothing are one answer in German"
+      ]
+    },
+    {
+      "protoqaId": "train_q7932",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man vor einer Zahnkontrolle nicht essen sollte.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Süssigkeiten",
+          "aliases": [
+            "schokolade",
+            "bonbons",
+            "zucker",
+            "süsses",
+            "gummibärchen",
+            "naschen",
+            "täfeli",
+            "zuckerzeug"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Knoblauch",
+          "aliases": [
+            "knobli",
+            "knoblauchbrot",
+            "knoblauchzehe",
+            "knoblauchsauce",
+            "knofel"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Zwiebeln",
+          "aliases": [
+            "zwiebel",
+            "zwiebelring",
+            "zibele",
+            "lauch",
+            "zwiebelsuppe"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Kaugummi",
+          "aliases": [
+            "gummi",
+            "kaugummis",
+            "kaugummi kauen",
+            "kaugummis kauen",
+            "kaugi"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Nüsse",
+          "aliases": [
+            "nuss",
+            "erdnüsse",
+            "erdnussbutter",
+            "haselnüsse",
+            "mandeln",
+            "nussmischung"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: Swiss spelling Süssigkeiten"
+      ]
+    }
+  ]
+}

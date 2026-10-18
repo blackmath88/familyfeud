@@ -1,0 +1,1508 @@
+{
+  "batch": 6,
+  "items": [
+    {
+      "protoqaId": "train_q4429",
+      "keep": false,
+      "reason": "wordplay on English 'key' (key chain/keyboard/keynote) does not survive translation"
+    },
+    {
+      "protoqaId": "train_q4516",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man bei der Arbeit herumschreien darf.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Bauarbeiter",
+          "aliases": [
+            "baustelle",
+            "bau",
+            "bauarbeit",
+            "handwerker",
+            "strassenbau"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Sporttrainer",
+          "aliases": [
+            "trainer",
+            "coach",
+            "schiedsrichter",
+            "sport",
+            "fussballtrainer"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Lehrer",
+          "aliases": [
+            "lehrerin",
+            "lehrperson",
+            "schule",
+            "pauker"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Polizist",
+          "aliases": [
+            "polizei",
+            "polizistin",
+            "gendarm",
+            "bulle"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Börsenhändler",
+          "aliases": [
+            "börse",
+            "broker",
+            "händler",
+            "börsenmakler",
+            "aktienhändler"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Auktionator",
+          "aliases": [
+            "auktion",
+            "versteigerer",
+            "auktionär",
+            "auktionshaus"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q4598",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man in Flaschen kaufen kann.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Süssgetränk",
+          "aliases": [
+            "limonade",
+            "cola",
+            "softdrink",
+            "sprudel",
+            "limo",
+            "eistee",
+            "fanta"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Bier",
+          "aliases": [
+            "biere",
+            "bierflasche",
+            "gerstensaft"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Parfum",
+          "aliases": [
+            "parfüm",
+            "duft",
+            "eau de toilette",
+            "duftwasser",
+            "deo"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Milch",
+          "aliases": [
+            "milchflasche",
+            "babymilch",
+            "schoppen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Shampoo",
+          "aliases": [
+            "haarshampoo",
+            "haarwaschmittel",
+            "duschgel",
+            "haarpflege"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: 'comes in a bottle' → 'in Flaschen kaufen'; soda → Süssgetränk"
+      ]
+    },
+    {
+      "protoqaId": "train_q4681",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das man an Weihnachten tut, aber an anderen Feiertagen nicht.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Geschenke machen",
+          "aliases": [
+            "geschenke",
+            "bescherung",
+            "schenken",
+            "geschenke auspacken",
+            "beschenken",
+            "geschenke austauschen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Lieder singen",
+          "aliases": [
+            "singen",
+            "weihnachtslieder",
+            "weihnachtslieder singen",
+            "lieder",
+            "stille nacht"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Zur Kirche gehen",
+          "aliases": [
+            "kirche",
+            "gottesdienst",
+            "kirchgang",
+            "christmette",
+            "mitternachtsmesse"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schmücken",
+          "aliases": [
+            "dekorieren",
+            "christbaum schmücken",
+            "weihnachtsbaum schmücken",
+            "baum schmücken",
+            "dekoration",
+            "tannenbaum"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "only exactly 4 answers"
+      ]
+    },
+    {
+      "protoqaId": "train_q4825",
+      "keep": false,
+      "reason": "slang-synonym question; clusters (gut/belly/tummy/abs/bread basket) do not map to distinct German answers"
+    },
+    {
+      "protoqaId": "train_q4906",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, bei dem sich ein Risiko lohnt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Liebe",
+          "aliases": [
+            "beziehung",
+            "die liebe",
+            "verlieben",
+            "partnerschaft",
+            "romantik"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Lotto",
+          "aliases": [
+            "lotterie",
+            "lottospielen",
+            "euromillions",
+            "swisslos",
+            "glücksspiel",
+            "jackpot"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Das Leben",
+          "aliases": [
+            "leben",
+            "abenteuer",
+            "sich etwas trauen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Neuer Job",
+          "aliases": [
+            "jobwechsel",
+            "neue stelle",
+            "stellenwechsel",
+            "karriere",
+            "selbstständigkeit",
+            "neue arbeit"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: 'worth taking a chance on' → 'Risiko lohnt'",
+        "adapted: the lottery → Lotto",
+        "unsure: 'life' → 'Das Leben' is vague"
+      ]
+    },
+    {
+      "protoqaId": "train_q4992",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das man an einem schönen Tag macht.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Sonnenbaden",
+          "aliases": [
+            "sonnen",
+            "an der sonne liegen",
+            "sonne tanken",
+            "sich sonnen",
+            "liegen",
+            "sonnenbad"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Gartenarbeit",
+          "aliases": [
+            "garten",
+            "gärtnern",
+            "im garten arbeiten",
+            "gartenarbeiten",
+            "blumen giessen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Velofahren",
+          "aliases": [
+            "velo",
+            "fahrrad",
+            "fahrradfahren",
+            "radfahren",
+            "radeln",
+            "velotour",
+            "bike"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schwimmen gehen",
+          "aliases": [
+            "schwimmen",
+            "baden",
+            "badi",
+            "ins schwimmbad",
+            "an den see"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: bike ride → Velofahren"
+      ]
+    },
+    {
+      "protoqaId": "train_q5074",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie einen Ort im Haus, wo sich ein kleines Kind ein Monster versteckt vorstellt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Im Schrank",
+          "aliases": [
+            "schrank",
+            "kleiderschrank",
+            "im kleiderschrank",
+            "garderobe",
+            "kasten",
+            "im kasten"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Unter dem Bett",
+          "aliases": [
+            "bett",
+            "unterm bett",
+            "unter dem bett drunter",
+            "unter der decke"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Im Keller",
+          "aliases": [
+            "keller",
+            "kellerraum",
+            "untergeschoss",
+            "estrich keller"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Auf dem Dachboden",
+          "aliases": [
+            "dachboden",
+            "estrich",
+            "im estrich",
+            "dachstock",
+            "speicher",
+            "dach"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 ('upstairs', vague)",
+        "only exactly 4 answers"
+      ]
+    },
+    {
+      "protoqaId": "train_q5160",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie einen Ort in einer Grossstadt, wo man sich um Taxis streitet.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Flughafen",
+          "aliases": [
+            "airport",
+            "flugplatz",
+            "am flughafen",
+            "flieger"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kino",
+          "aliases": [
+            "theater",
+            "kinosaal",
+            "im kino",
+            "film",
+            "nach dem kino"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Hotel",
+          "aliases": [
+            "im hotel",
+            "hotels",
+            "herberge"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Restaurant",
+          "aliases": [
+            "lokal",
+            "beiz",
+            "gaststätte",
+            "gasthaus",
+            "essen gehen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Bahnhof",
+          "aliases": [
+            "hauptbahnhof",
+            "busbahnhof",
+            "bus",
+            "zugbahnhof",
+            "busterminal",
+            "bahnstation"
+          ],
+          "clusters": [
+            4,
+            5
+          ]
+        },
+        {
+          "label": "Einkaufszentrum",
+          "aliases": [
+            "shoppingcenter",
+            "einkaufscenter",
+            "mall",
+            "shoppingmall",
+            "einkaufszentren"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "merged 4+5: Bahnhof/Busbahnhof",
+        "adapted: mall → Einkaufszentrum",
+        "adapted: movies → Kino"
+      ]
+    },
+    {
+      "protoqaId": "train_q5248",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, warum man sich die Nase zuhält.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Gestank",
+          "aliases": [
+            "schlechter geruch",
+            "stinkt",
+            "es stinkt",
+            "übler geruch",
+            "geruch",
+            "stinken"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Tauchen",
+          "aliases": [
+            "unter wasser",
+            "untertauchen",
+            "ins wasser springen",
+            "schwimmen",
+            "kopfsprung"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Niesen",
+          "aliases": [
+            "nieser",
+            "niesreiz",
+            "man muss niesen",
+            "heuschnupfen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Nasenbluten",
+          "aliases": [
+            "blutende nase",
+            "blutnase",
+            "nase blutet",
+            "bluten"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Nase putzen",
+          "aliases": [
+            "schnäuzen",
+            "naseschnäuzen",
+            "schneuzen",
+            "naseputzen"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: under water → Tauchen"
+      ]
+    },
+    {
+      "protoqaId": "train_q5331",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie eine Art von Fernsehsendung.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Quizshow",
+          "aliases": [
+            "gameshow",
+            "quiz",
+            "spielshow",
+            "ratespiel",
+            "game show",
+            "familienduell"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Sitcom",
+          "aliases": [
+            "comedy",
+            "comedyserie",
+            "sitcoms",
+            "komödie",
+            "humor"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Drama",
+          "aliases": [
+            "dramaserie",
+            "krimi",
+            "serie",
+            "thriller",
+            "krimiserie"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Reality-TV",
+          "aliases": [
+            "reality",
+            "realityshow",
+            "reality tv",
+            "dschungelcamp",
+            "doku-soap"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Seifenoper",
+          "aliases": [
+            "soap",
+            "daily soap",
+            "telenovela",
+            "soap opera",
+            "soaps"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: gameshow → Quizshow"
+      ]
+    },
+    {
+      "protoqaId": "train_q5420",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, wodurch die Haut rot wird.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Sonnenbrand",
+          "aliases": [
+            "sonne",
+            "sonnenstrahlen",
+            "verbrennung",
+            "zu viel sonne",
+            "sonnenlicht"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Ausschlag",
+          "aliases": [
+            "allergie",
+            "hautausschlag",
+            "allergische reaktion",
+            "juckreiz",
+            "pickel"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Verlegenheit",
+          "aliases": [
+            "scham",
+            "peinlichkeit",
+            "schämen",
+            "erröten",
+            "rot werden",
+            "peinlich"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Alkohol",
+          "aliases": [
+            "wein",
+            "bier",
+            "betrunken",
+            "rausch",
+            "schnaps"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Sport",
+          "aliases": [
+            "anstrengung",
+            "training",
+            "bewegung",
+            "joggen",
+            "laufen",
+            "schwitzen"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: embarrassment → Verlegenheit"
+      ]
+    },
+    {
+      "protoqaId": "train_q5507",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie ein Wort, das man beim Zahnarzt nicht hören möchte.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Loch",
+          "aliases": [
+            "karies",
+            "kariös",
+            "zahnloch",
+            "sie haben ein loch",
+            "löcher"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Bohren",
+          "aliases": [
+            "bohrer",
+            "wir müssen bohren",
+            "zahnbohrer",
+            "bohrmaschine"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Wurzelbehandlung",
+          "aliases": [
+            "wurzel",
+            "wurzelkanal",
+            "wurzelbehandeln",
+            "zahnwurzel",
+            "nerv ziehen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Hoppla",
+          "aliases": [
+            "ups",
+            "oops",
+            "oh",
+            "huch",
+            "oje",
+            "autsch"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: cavity → Loch/Karies; oops → Hoppla",
+        "only exactly 4 answers"
+      ]
+    },
+    {
+      "protoqaId": "train_q5607",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas ausser Fernsehen und Film, das man sich anschaut.",
+      "difficulty": 3,
+      "answers": [
+        {
+          "label": "Sport",
+          "aliases": [
+            "fussball",
+            "sportspiel",
+            "sportübertragung",
+            "match",
+            "spiel",
+            "sportanlass"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kinder",
+          "aliases": [
+            "kinder beobachten",
+            "kinder anschauen",
+            "den kindern zuschauen",
+            "kids",
+            "nachwuchs"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Leute",
+          "aliases": [
+            "menschen",
+            "passanten",
+            "leute beobachten",
+            "personen",
+            "menschen beobachten"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Theater",
+          "aliases": [
+            "theaterstück",
+            "ein stück",
+            "schauspiel",
+            "musical",
+            "bühne",
+            "oper"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Uhr",
+          "aliases": [
+            "zeit",
+            "die uhr",
+            "armbanduhr",
+            "wecker",
+            "wanduhr",
+            "auf die uhr schauen"
+          ],
+          "clusters": [
+            4,
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "merged 4+5: time/clock → Uhr",
+        "unsure: vague UK-style question; consider dropping"
+      ]
+    },
+    {
+      "protoqaId": "train_q5698",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Wenn Sie ein einfacheres Leben führen wollten: Was würden Sie als Erstes loswerden?",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Fernseher",
+          "aliases": [
+            "fernsehen",
+            "tv",
+            "television",
+            "glotze",
+            "flimmerkiste",
+            "tv-gerät"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Handy",
+          "aliases": [
+            "smartphone",
+            "telefon",
+            "mobiltelefon",
+            "natel",
+            "mobile",
+            "festnetz"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Computer",
+          "aliases": [
+            "pc",
+            "laptop",
+            "rechner",
+            "internet",
+            "notebook"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "pkw",
+            "zweitwagen",
+            "karre"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Haus",
+          "aliases": [
+            "wohnung",
+            "eigenheim",
+            "immobilie",
+            "hypothek",
+            "villa"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Job",
+          "aliases": [
+            "arbeit",
+            "stelle",
+            "beruf",
+            "arbeitsstelle",
+            "anstellung"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q5777",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie eine Ausrede, mit der sich jemand an der Kasse vordrängeln will.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Es eilig haben",
+          "aliases": [
+            "eile",
+            "in eile",
+            "zeitdruck",
+            "keine zeit",
+            "ich bin in eile",
+            "stress"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Fühlt sich unwohl",
+          "aliases": [
+            "krank",
+            "nicht gut",
+            "übel",
+            "schwindel",
+            "unwohlsein",
+            "schlecht",
+            "nicht wohl"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Zu spät dran",
+          "aliases": [
+            "spät",
+            "verspätung",
+            "termin",
+            "zu spät",
+            "muss zur arbeit",
+            "arzttermin"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Notfall",
+          "aliases": [
+            "notlage",
+            "dringend",
+            "es ist dringend",
+            "ernstfall",
+            "familiennotfall"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Nur wenig Artikel",
+          "aliases": [
+            "nur eine sache",
+            "nur ein teil",
+            "wenige sachen",
+            "nur ein artikel",
+            "nur eine kleinigkeit",
+            "nur milch"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Kinder dabei",
+          "aliases": [
+            "kinder",
+            "baby",
+            "kleinkind",
+            "mit kindern",
+            "kleine kinder"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Muss aufs WC",
+          "aliases": [
+            "toilette",
+            "wc",
+            "klo",
+            "muss dringend",
+            "muss mal",
+            "aufs klo"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q5855",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man viel lächeln muss.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Model",
+          "aliases": [
+            "mannequin",
+            "fotomodel",
+            "covergirl",
+            "laufsteg",
+            "topmodel"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Verkäufer",
+          "aliases": [
+            "verkäuferin",
+            "verkauf",
+            "kundenberater",
+            "kassiererin",
+            "kassier",
+            "händler"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Flugbegleiter",
+          "aliases": [
+            "stewardess",
+            "flugbegleiterin",
+            "steward",
+            "flight attendant",
+            "flugpersonal"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Empfang",
+          "aliases": [
+            "empfangsdame",
+            "rezeptionist",
+            "rezeption",
+            "empfangsmitarbeiter",
+            "sekretärin",
+            "receptionist"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Reporter",
+          "aliases": [
+            "nachrichtensprecher",
+            "journalist",
+            "sprecher",
+            "tagesschau",
+            "nachrichtensprecherin",
+            "newsreader"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Fotograf",
+          "aliases": [
+            "fotografin",
+            "knipser",
+            "hochzeitsfotograf",
+            "fotoshooting"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Moderator",
+          "aliases": [
+            "moderatorin",
+            "showmaster",
+            "gastgeber",
+            "entertainer",
+            "tv-moderator",
+            "host"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: news reporter → Reporter (alias Nachrichtensprecher)"
+      ]
+    },
+    {
+      "protoqaId": "train_q5937",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, worüber sich normalerweise nur alte Menschen körperlich beklagen.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Falten",
+          "aliases": [
+            "runzeln",
+            "faltig",
+            "gesichtsfalten",
+            "altersfalten",
+            "krähenfüsse"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Arthritis",
+          "aliases": [
+            "arthrose",
+            "gelenkschmerzen",
+            "gelenke",
+            "rheuma",
+            "gicht",
+            "steife gelenke"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Graue Haare",
+          "aliases": [
+            "grau",
+            "weisse haare",
+            "haarausfall",
+            "ergrauen",
+            "silberne haare"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Hängende Haut",
+          "aliases": [
+            "schlaffe haut",
+            "hängebauch",
+            "erschlaffung",
+            "schlaffheit",
+            "hängebrust",
+            "hautlappen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Rückenschmerzen",
+          "aliases": [
+            "rücken",
+            "rückenweh",
+            "kreuzschmerzen",
+            "hexenschuss",
+            "rückenprobleme",
+            "bandscheibe"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: question rephrased for natural German",
+        "label for 'sagging' → Hängende Haut"
+      ]
+    },
+    {
+      "protoqaId": "train_q6014",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas von Ihnen, in dem Ihr Partner nicht herumschnüffeln soll.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Tagebuch",
+          "aliases": [
+            "diary",
+            "notizbuch",
+            "geheimes tagebuch",
+            "aufzeichnungen",
+            "notizen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Portemonnaie",
+          "aliases": [
+            "handtasche",
+            "geldbeutel",
+            "geldbörse",
+            "tasche",
+            "börse",
+            "damentasche"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Handy",
+          "aliases": [
+            "smartphone",
+            "mobiltelefon",
+            "natel",
+            "telefon",
+            "nachrichten",
+            "whatsapp"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Unterwäsche",
+          "aliases": [
+            "unterwäschefach",
+            "wäscheschublade",
+            "unterhosen",
+            "schublade",
+            "kommode",
+            "unterwäscheschublade"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Online-Konten",
+          "aliases": [
+            "konten",
+            "accounts",
+            "social media",
+            "email",
+            "e-mail",
+            "facebook",
+            "instagram"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Bankkonto",
+          "aliases": [
+            "konto",
+            "kontoauszug",
+            "bankauszug",
+            "finanzen",
+            "bankunterlagen",
+            "ersparnisse"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Post",
+          "aliases": [
+            "briefe",
+            "briefpost",
+            "korrespondenz",
+            "briefkasten",
+            "mail",
+            "umschläge"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: purse/wallet → Portemonnaie (alias Handtasche)"
+      ]
+    },
+    {
+      "protoqaId": "train_q6096",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas zum Anziehen, für das man nie mehr als 20 Franken ausgeben sollte.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Socken",
+          "aliases": [
+            "strümpfe",
+            "söckchen",
+            "strumpf",
+            "kniestrümpfe",
+            "sockenpaar"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Unterwäsche",
+          "aliases": [
+            "unterhose",
+            "unterhosen",
+            "slip",
+            "boxershorts",
+            "bh"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "T-Shirt",
+          "aliases": [
+            "tshirt",
+            "t shirt",
+            "shirt",
+            "leibchen",
+            "oberteil",
+            "hemd"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Mütze",
+          "aliases": [
+            "hut",
+            "kappe",
+            "cap",
+            "haube",
+            "wollmütze",
+            "käppi"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Make-up",
+          "aliases": [
+            "makeup",
+            "schminke",
+            "kosmetik",
+            "lippenstift",
+            "mascara",
+            "puder"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Sonnenbrille",
+          "aliases": [
+            "brille",
+            "sonnenbrillen",
+            "sonnengläser",
+            "sunglasses"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Krawatte",
+          "aliases": [
+            "schlips",
+            "binder",
+            "fliege",
+            "krawatten",
+            "halsbinde"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: $20 → 20 Franken",
+        "adapted: hat → Mütze (alias Hut)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1329 @@
+{
+  "batch": 3,
+  "items": [
+    {
+      "protoqaId": "r2q38",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man kauft und das sehr lange hält.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Elektronik",
+          "aliases": [
+            "fernseher",
+            "tv",
+            "computer",
+            "handy",
+            "laptop",
+            "uhr",
+            "elektrogerät"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Haus",
+          "aliases": [
+            "eigenheim",
+            "wohnung",
+            "immobilie",
+            "häuser",
+            "villa"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "autos",
+            "oldtimer",
+            "fahrzeug",
+            "pw"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Kleidung",
+          "aliases": [
+            "kleider",
+            "jacke",
+            "schuhe",
+            "mantel",
+            "klamotten"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Kühlschrank",
+          "aliases": [
+            "waschmaschine",
+            "kühlschränke",
+            "haushaltsgerät",
+            "geschirrspüler",
+            "herd"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Küche",
+          "aliases": [
+            "einbauküche",
+            "küchen",
+            "kochfeld",
+            "küchenmöbel"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 2 (food, nonsense) and 7 (shampoo/soap)",
+        "unsure: cluster 0 mixes TV/PC/phone/battery, label Elektronik"
+      ]
+    },
+    {
+      "protoqaId": "r2q39",
+      "keep": false,
+      "reason": "Vague question, clusters are a mix of violence/flying/fighting/romance; not kid-suitable and not mappable cleanly"
+    },
+    {
+      "protoqaId": "r2q40",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, wovor sich Kinder fürchten, aber später nicht mehr.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Dunkelheit",
+          "aliases": [
+            "dunkel",
+            "finsternis",
+            "die dunkelheit",
+            "nacht",
+            "schatten"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Geister",
+          "aliases": [
+            "gespenster",
+            "geist",
+            "gespenst",
+            "spuk"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Clowns",
+          "aliases": [
+            "clown",
+            "die clowns",
+            "harlekin",
+            "zirkusclown"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Monster",
+          "aliases": [
+            "monster unter dem bett",
+            "schrankmonster",
+            "ungeheuer",
+            "schwarzer mann",
+            "buhmann",
+            "bölima"
+          ],
+          "clusters": [
+            4,
+            5
+          ]
+        },
+        {
+          "label": "Spinnen",
+          "aliases": [
+            "spinne",
+            "krabbeltiere",
+            "achtbeiner",
+            "insekten"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "merged 4+5: closet monsters and boogeyman are one answer in German",
+        "dropped top-4 cluster 2 (death) as unsuitable/odd for kids"
+      ]
+    },
+    {
+      "protoqaId": "r2q42",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie einen Grund, weshalb jemand seinen Rückflug umbucht.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Familiennotfall",
+          "aliases": [
+            "notfall",
+            "todesfall",
+            "todesfall in der familie",
+            "familie",
+            "krankheit in der familie",
+            "dringender anruf"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Unwetter",
+          "aliases": [
+            "sturm",
+            "schlechtes wetter",
+            "schneesturm",
+            "wetter",
+            "gewitter",
+            "orkan",
+            "unwetterwarnung"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Krankheit",
+          "aliases": [
+            "krank werden",
+            "krank",
+            "erkältung",
+            "unfall",
+            "grippe"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Flugverspätung",
+          "aliases": [
+            "verspätung",
+            "flug verspätet",
+            "verspätetes flugzeug",
+            "flugausfall",
+            "streik"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Arbeit",
+          "aliases": [
+            "job",
+            "geschäftstermin",
+            "neuer job",
+            "meeting",
+            "arbeitstermin",
+            "chef ruft an"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Geldmangel",
+          "aliases": [
+            "kein geld",
+            "geld",
+            "billigerer flug",
+            "günstigerer flug",
+            "zu teuer"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 3 (forgot passport/phone, vague) and cluster 7 (bad news)",
+        "cluster 4 mixes delay/bad service; label Flugverspätung"
+      ]
+    },
+    {
+      "protoqaId": "r2q43",
+      "keep": false,
+      "reason": "One dominant cluster (dog 61/93); rest is dead body, nudity, guns - unsuitable for kids, fewer than 4 usable answers"
+    },
+    {
+      "protoqaId": "r2q44",
+      "keep": false,
+      "reason": "Wordplay about poverty, abstract clusters (humility, hope), unsuitable tone"
+    },
+    {
+      "protoqaId": "r2q45",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, wodurch man abnehmen kann.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Sport",
+          "aliases": [
+            "training",
+            "joggen",
+            "laufen",
+            "fitness",
+            "bewegung",
+            "fitnessstudio",
+            "velofahren"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Diät",
+          "aliases": [
+            "hungern",
+            "weniger essen",
+            "fasten",
+            "nichts essen",
+            "abnehmkur",
+            "verzicht auf zucker"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Kummer",
+          "aliases": [
+            "liebeskummer",
+            "traurigkeit",
+            "trauer",
+            "depression",
+            "sorgen",
+            "enttäuschung"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Krankheit",
+          "aliases": [
+            "krank sein",
+            "krank",
+            "magendarm",
+            "grippe",
+            "bandwurm"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Stress",
+          "aliases": [
+            "stressig",
+            "hektik",
+            "überlastung",
+            "zeitdruck"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 (supplements/drugs), 6 (sex/relationship), 7 (health)"
+      ]
+    },
+    {
+      "protoqaId": "r2q46",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, weshalb man einem Kellner ein gutes Trinkgeld gibt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Guter Service",
+          "aliases": [
+            "service",
+            "gute bedienung",
+            "bedienung",
+            "exzellenter service",
+            "gute leistung",
+            "tolle arbeit"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Aufmerksamkeit",
+          "aliases": [
+            "aufmerksam",
+            "aufmerksamer service",
+            "gute betreuung",
+            "zuvorkommend",
+            "kundenorientiert"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Freundlichkeit",
+          "aliases": [
+            "freundlich",
+            "nett",
+            "höflichkeit",
+            "höflich",
+            "lächeln",
+            "sympathisch",
+            "gute manieren"
+          ],
+          "clusters": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "label": "Schnelligkeit",
+          "aliases": [
+            "schnell",
+            "schneller service",
+            "effizient",
+            "flott",
+            "zügig"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "merged 2+3+6: kindness/friendliness/courtesy are one answer in German",
+        "dropped cluster 5 (beauty) and 7 (good deal)",
+        "unsure: Aufmerksamkeit overlaps with Guter Service, ok for a quiz"
+      ]
+    },
+    {
+      "protoqaId": "r2q47",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man absichtlich kaputt macht.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Teller",
+          "aliases": [
+            "geschirr",
+            "glas",
+            "tasse",
+            "gläser",
+            "flasche",
+            "becher",
+            "porzellan"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Eier",
+          "aliases": [
+            "ei",
+            "eierschale",
+            "frühstücksei",
+            "eier aufschlagen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Bleistift",
+          "aliases": [
+            "stift",
+            "bleistiftmine",
+            "farbstift",
+            "kugelschreiber",
+            "bleistifte"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Vase",
+          "aliases": [
+            "blumenvase",
+            "krug",
+            "vasen",
+            "einmachglas",
+            "gefäss"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Spaghetti",
+          "aliases": [
+            "nudeln",
+            "teigwaren",
+            "pasta",
+            "kekse",
+            "guetzli",
+            "keks"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Spiegel",
+          "aliases": [
+            "spiegelglas",
+            "handspiegel",
+            "spiegel zerbrechen",
+            "spiegelscherbe"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Handy",
+          "aliases": [
+            "smartphone",
+            "telefon",
+            "mobiltelefon",
+            "natel",
+            "display"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 1 (envelope/paper, translation mismatch)",
+        "adapted: cookie merged into Spaghetti cluster, aliases include guetzli",
+        "unsure: Spaghetti cluster mixes spaghetti and cookie"
+      ]
+    },
+    {
+      "protoqaId": "r2q49",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie einen Ort, wo man sich länger mit jemandem unterhält, der dort arbeitet.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Café oder Bar",
+          "aliases": [
+            "café",
+            "bar",
+            "restaurant",
+            "beiz",
+            "kneipe",
+            "pub",
+            "cafeteria",
+            "club"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Arztpraxis",
+          "aliases": [
+            "arzt",
+            "spital",
+            "krankenhaus",
+            "therapeut",
+            "psychologe",
+            "praxis",
+            "berater"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Bank",
+          "aliases": [
+            "bankschalter",
+            "bankberater",
+            "kundenberater",
+            "sparkasse",
+            "kantonalbank"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Geschäft",
+          "aliases": [
+            "laden",
+            "kleiderladen",
+            "einkaufszentrum",
+            "supermarkt",
+            "boutique",
+            "shop",
+            "kleidergeschäft"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Coiffeur",
+          "aliases": [
+            "friseur",
+            "haarschneider",
+            "barbier",
+            "frisör",
+            "frisiersalon"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: mall/walmart -> Geschäft/Einkaufszentrum",
+        "dropped top-4 cluster 3 (park/forest, no workers) and cluster 4 (office/insurance) and 6 (cinema)",
+        "unsure: Coiffeur has only 1 vote, so low points"
+      ]
+    },
+    {
+      "protoqaId": "train_q0",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das einen am Strand vor der Sonne schützt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Sonnenschirm",
+          "aliases": [
+            "schirm",
+            "regenschirm",
+            "parasol",
+            "sonnenschutz",
+            "strandschirm"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Sonnencreme",
+          "aliases": [
+            "sonnenmilch",
+            "sonnenschutzcreme",
+            "sonnenöl",
+            "lichtschutzfaktor",
+            "sonnenschutzmittel",
+            "creme"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Sonnenhut",
+          "aliases": [
+            "hut",
+            "mütze",
+            "kappe",
+            "cap",
+            "strohhut",
+            "kopfbedeckung"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Sonnenbrille",
+          "aliases": [
+            "brille",
+            "sonnenbrillen",
+            "sonnengläser"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Kleidung",
+          "aliases": [
+            "t-shirt",
+            "tuch",
+            "strandtuch",
+            "sarong",
+            "überwurf",
+            "badetuch",
+            "hemd"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Schatten",
+          "aliases": [
+            "schattenplatz",
+            "baum",
+            "zelt",
+            "strandmuschel",
+            "im schatten"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "cluster 4 'cover up' mapped to Kleidung"
+      ]
+    },
+    {
+      "protoqaId": "train_q94",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Welchen Körperteil seift man unter der Dusche zuerst ein?",
+      "difficulty": 3,
+      "answers": [
+        {
+          "label": "Arme",
+          "aliases": [
+            "arm",
+            "die arme",
+            "unterarme",
+            "oberarme"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Bauch",
+          "aliases": [
+            "bauchbereich",
+            "magen",
+            "bauchnabel"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Gesicht",
+          "aliases": [
+            "kopf",
+            "gesichtshaut",
+            "die haare",
+            "haare",
+            "wangen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Brust",
+          "aliases": [
+            "brustkorb",
+            "oberkörper",
+            "die brust",
+            "busen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Achseln",
+          "aliases": [
+            "achselhöhle",
+            "achselhöhlen",
+            "unterarm",
+            "achsel",
+            "armbeuge"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Hände",
+          "aliases": [
+            "hand",
+            "die hände",
+            "finger",
+            "handflächen"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: Bauch/Brust both alias 'oberkörper', Haare added as alias of Gesicht",
+        "adapted: question phrased as 'Welchen Körperteil'; Arme vs Achseln may confuse players"
+      ]
+    },
+    {
+      "protoqaId": "train_q175",
+      "keep": false,
+      "reason": "US magazine brands (Sports Illustrated, Time, G.Q.) not meaningful here"
+    },
+    {
+      "protoqaId": "train_q255",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, worüber man sich auf einem Kreuzfahrtschiff Sorgen machen könnte.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Schiff sinkt",
+          "aliases": [
+            "untergehen",
+            "sinken",
+            "schiffbruch",
+            "untergang",
+            "titanic",
+            "kentern",
+            "schiffsunglück"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Eisberg",
+          "aliases": [
+            "eisberge",
+            "kollision",
+            "zusammenstoss",
+            "eis"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Zu viel essen",
+          "aliases": [
+            "zunehmen",
+            "überessen",
+            "übergewicht",
+            "buffet",
+            "völlerei",
+            "dick werden"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Ertrinken",
+          "aliases": [
+            "ertrinken im meer",
+            "über bord fallen",
+            "wasser",
+            "untergehen im wasser",
+            "überbord gehen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Seekrankheit",
+          "aliases": [
+            "seekrank",
+            "übelkeit",
+            "schlecht werden",
+            "reisekrankheit",
+            "erbrechen"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Sturm",
+          "aliases": [
+            "unwetter",
+            "hurrikan",
+            "orkan",
+            "wellengang",
+            "hoher wellengang",
+            "taifun"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Feuer",
+          "aliases": [
+            "brand",
+            "schiffsbrand",
+            "feuer an bord",
+            "feueralarm"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: hurricane -> Sturm"
+      ]
+    },
+    {
+      "protoqaId": "train_q335",
+      "keep": false,
+      "reason": "US-only (holiday casserole: green bean, tuna casserole)"
+    },
+    {
+      "protoqaId": "train_q415",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, weshalb man ewig braucht, bis man den Supermarkt verlässt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Lange Schlangen",
+          "aliases": [
+            "schlange",
+            "warteschlange",
+            "kassenschlange",
+            "anstehen",
+            "lange wartezeit",
+            "kasse",
+            "wartezeit"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kinder dabei",
+          "aliases": [
+            "kinder",
+            "einkaufen mit kindern",
+            "quengelnde kinder",
+            "kinder im wagen",
+            "mit kindern"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Grosser Andrang",
+          "aliases": [
+            "viele leute",
+            "überfüllt",
+            "volles geschäft",
+            "menschenmenge",
+            "gedränge",
+            "stosszeit",
+            "zu voll"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Plaudern",
+          "aliases": [
+            "schwatzen",
+            "quatschen",
+            "bekannte treffen",
+            "gespräch",
+            "tratschen",
+            "reden",
+            "plausch"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Aktionen",
+          "aliases": [
+            "angebote",
+            "sonderangebote",
+            "rabatte",
+            "schnäppchen",
+            "aktion",
+            "preisreduktion"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: grocery store -> Supermarkt, sales -> Aktionen"
+      ]
+    },
+    {
+      "protoqaId": "train_q514",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das niemand bei sich zu Hause haben will.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Ungeziefer",
+          "aliases": [
+            "insekten",
+            "käfer",
+            "kakerlaken",
+            "fliegen",
+            "ameisen",
+            "wanzen",
+            "schädlinge",
+            "spinnen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Mäuse",
+          "aliases": [
+            "maus",
+            "ratten",
+            "nagetiere",
+            "ratte",
+            "nager"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Schlangen",
+          "aliases": [
+            "schlange",
+            "giftschlange",
+            "reptilien",
+            "python",
+            "natter"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Verwandtschaft",
+          "aliases": [
+            "verwandte",
+            "dauergast",
+            "besuch",
+            "schwiegerfamilie",
+            "unerwünschter besuch"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Schwiegermutter",
+          "aliases": [
+            "schwiegermama",
+            "schwiegereltern",
+            "schwiegermutti",
+            "schwiegermütter"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: in-law/relative jokes, maybe tone-check for kids",
+        "cluster 0 'bugs' -> Ungeziefer, spinnen alias may clash with other questions"
+      ]
+    },
+    {
+      "protoqaId": "train_q647",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie ein Wort für «Auf Wiedersehen» in einer Fremdsprache.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Adiós",
+          "aliases": [
+            "adios",
+            "hasta luego",
+            "hasta la vista",
+            "adios amigos",
+            "hasta mañana",
+            "spanisch"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Ciao",
+          "aliases": [
+            "tschau",
+            "arrivederci",
+            "ciao ciao",
+            "tschao",
+            "a presto",
+            "italienisch"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Au revoir",
+          "aliases": [
+            "aurevoir",
+            "adieu",
+            "à bientôt",
+            "a bientot",
+            "französisch",
+            "salut",
+            "ade"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Sayonara",
+          "aliases": [
+            "sajonara",
+            "japanisch",
+            "mata ne",
+            "ja ne",
+            "mata ashita"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Aloha",
+          "aliases": [
+            "hawaiianisch",
+            "alohaa",
+            "a hui hou",
+            "mahalo"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: 'other than English' -> 'Fremdsprache'; Ciao is common in Swiss German, may be given as plain 'tschau'",
+        "unsure: mahalo alias is thank-you, remove if wrong"
+      ]
+    },
+    {
+      "protoqaId": "train_q727",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man oft auf Kredit kauft.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "autos",
+            "fahrzeug",
+            "neuwagen",
+            "auto leasen",
+            "leasing"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Haus",
+          "aliases": [
+            "eigenheim",
+            "wohnung",
+            "immobilie",
+            "hypothek",
+            "häuser",
+            "eigentumswohnung"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Kleidung",
+          "aliases": [
+            "kleider",
+            "klamotten",
+            "mode",
+            "schuhe",
+            "bekleidung"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Möbel",
+          "aliases": [
+            "sofa",
+            "einrichtung",
+            "couch",
+            "möbelstück",
+            "wohnzimmer",
+            "schrank"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Haushaltsgeräte",
+          "aliases": [
+            "elektrogeräte",
+            "kühlschrank",
+            "waschmaschine",
+            "geräte",
+            "fernseher",
+            "elektronik"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Benzin",
+          "aliases": [
+            "treibstoff",
+            "sprit",
+            "tanken",
+            "diesel",
+            "tankfüllung"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: Benzin on credit (US gas cards) less typical in Switzerland, only 5 votes"
+      ]
+    },
+    {
+      "protoqaId": "train_q808",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie einen Anlass, für den man eine Rede schreibt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Hochzeit",
+          "aliases": [
+            "hochzeitsrede",
+            "trauung",
+            "heirat",
+            "polterabend",
+            "trauzeuge",
+            "hochzeitsfeier"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Abschlussfeier",
+          "aliases": [
+            "abschluss",
+            "diplomfeier",
+            "schulabschluss",
+            "graduation",
+            "diplomübergabe",
+            "maturafeier",
+            "abschlussrede"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Wahl",
+          "aliases": [
+            "wahlkampf",
+            "wahlen",
+            "wahlrede",
+            "politik",
+            "kandidatur",
+            "abstimmung",
+            "kampagne"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Beerdigung",
+          "aliases": [
+            "trauerfeier",
+            "bestattung",
+            "trauerrede",
+            "begräbnis",
+            "abdankung",
+            "todesfall"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "only 4 answers; adapted: graduation -> Abschlussfeier, election -> Wahl"
+      ]
+    }
+  ]
+}

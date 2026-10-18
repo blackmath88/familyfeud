@@ -1,0 +1,1441 @@
+{
+  "batch": 8,
+  "items": [
+    {
+      "protoqaId": "train_q8017",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man absichtlich versteckt und dann nicht mehr findet.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Geld",
+          "aliases": [
+            "bargeld",
+            "münzen",
+            "noten",
+            "geldschein",
+            "geldscheine",
+            "sparschwein"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Schlüssel",
+          "aliases": [
+            "schlüsselbund",
+            "hausschlüssel",
+            "autoschlüssel",
+            "schluessel"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Schmuck",
+          "aliases": [
+            "schmuckstücke",
+            "ring",
+            "kette",
+            "uhr",
+            "juwelen",
+            "armband"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Papiere",
+          "aliases": [
+            "dokumente",
+            "unterlagen",
+            "pass",
+            "ausweis",
+            "urkunden",
+            "verträge"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Kreditkarte",
+          "aliases": [
+            "kreditkarten",
+            "bankkarte",
+            "karte",
+            "karten",
+            "ec-karte"
+          ],
+          "clusters": [
+            5,
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 3 (teeth): odd answer",
+        "merged 5+6: credit cards"
+      ]
+    },
+    {
+      "protoqaId": "train_q8099",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Büroartikel, den man heimlich mit nach Hause nimmt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Stifte",
+          "aliases": [
+            "kugelschreiber",
+            "kuli",
+            "bleistift",
+            "filzstift",
+            "pen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Büroklammern",
+          "aliases": [
+            "büroklammer",
+            "klammern",
+            "klammer",
+            "gemmli"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Papier",
+          "aliases": [
+            "blätter",
+            "blatt",
+            "druckerpapier",
+            "notizblock",
+            "schreibpapier"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Couverts",
+          "aliases": [
+            "couvert",
+            "briefumschläge",
+            "umschläge",
+            "umschlag",
+            "kuvert",
+            "kuverts",
+            "briefumschlag"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Briefmarken",
+          "aliases": [
+            "briefmarke",
+            "marken",
+            "marke",
+            "stamps"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Klebband",
+          "aliases": [
+            "klebeband",
+            "tesa",
+            "tesafilm",
+            "klebstreifen",
+            "tape",
+            "scotch"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Gummibänder",
+          "aliases": [
+            "gummiband",
+            "gummis",
+            "gummi",
+            "haushaltsgummi",
+            "gummiringe"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Heftklammern",
+          "aliases": [
+            "heftklammer",
+            "bostitch",
+            "tacker",
+            "klammerli",
+            "klammeren"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: envelopes → Couverts (Swiss)"
+      ]
+    },
+    {
+      "protoqaId": "train_q8182",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie einen Ort, an dem man Schliessfächer mieten kann.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Fitnessstudio",
+          "aliases": [
+            "fitness",
+            "fitnesscenter",
+            "gym",
+            "fitnessclub",
+            "sportstudio",
+            "turnhalle"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Schwimmbad",
+          "aliases": [
+            "badi",
+            "hallenbad",
+            "freibad",
+            "schwimmhalle",
+            "pool",
+            "bad"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Bahnhof",
+          "aliases": [
+            "hauptbahnhof",
+            "bahnstation",
+            "sbb",
+            "zugstation",
+            "bahnhofshalle"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Flughafen",
+          "aliases": [
+            "flugplatz",
+            "airport",
+            "flughafengebäude",
+            "terminal"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q8257",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, womit eine Comicfigur fliegen kann, ausser mit einem Flugzeug.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Flügel",
+          "aliases": [
+            "fluegel",
+            "engelsflügel",
+            "schwingen",
+            "federn"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Arme",
+          "aliases": [
+            "arm",
+            "mit den armen",
+            "armflattern",
+            "flattern",
+            "händen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Vogel",
+          "aliases": [
+            "vögel",
+            "adler",
+            "storch",
+            "auf einem vogel",
+            "grosser vogel"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Ballon",
+          "aliases": [
+            "luftballon",
+            "heissluftballon",
+            "ballone",
+            "luftballons",
+            "ballöner"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Drachen",
+          "aliases": [
+            "flugdrachen",
+            "drachenfliegen",
+            "drache",
+            "gleitschirm",
+            "papierdrachen"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Fliegender Teppich",
+          "aliases": [
+            "zauberteppich",
+            "teppich",
+            "flugteppich",
+            "magischer teppich"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "label 'Fliegender Teppich' is 18 chars",
+        "unsure: alias 'drache' may be confused with dragon, acceptable"
+      ]
+    },
+    {
+      "protoqaId": "train_q8344",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Was könnte passieren, sodass ein Rockkonzert plötzlich abgebrochen wird?",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Schlägerei",
+          "aliases": [
+            "gewalt",
+            "prügelei",
+            "streit",
+            "schlägereien",
+            "krawall",
+            "ausschreitungen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Schlechtes Wetter",
+          "aliases": [
+            "unwetter",
+            "regen",
+            "gewitter",
+            "sturm",
+            "hagel",
+            "blitz"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Feuer",
+          "aliases": [
+            "brand",
+            "feueralarm",
+            "bühnenbrand",
+            "feuerausbruch",
+            "es brennt"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Stromausfall",
+          "aliases": [
+            "strom weg",
+            "blackout",
+            "kein strom",
+            "stromunterbruch",
+            "stromstörung"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: violence → Schlägerei (kid-friendly wording, aliases keep 'gewalt')"
+      ]
+    },
+    {
+      "protoqaId": "train_q8442",
+      "keep": false,
+      "reason": "framed around single women's relationships; unsuitable/mismatched for family play"
+    },
+    {
+      "protoqaId": "train_q8541",
+      "keep": true,
+      "packId": "essen",
+      "text": "Ein Kind führt sein eigenes Restaurant. Nennen Sie etwas, das auf der Speisekarte stehen könnte.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Pizza",
+          "aliases": [
+            "pizzen",
+            "pizzas",
+            "pitza",
+            "margherita"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Süssigkeiten",
+          "aliases": [
+            "bonbons",
+            "schleckzeug",
+            "zältli",
+            "schokolade",
+            "gummibärchen",
+            "candy",
+            "süsses"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Hotdogs",
+          "aliases": [
+            "hot dog",
+            "hotdog",
+            "würstchen",
+            "wurst",
+            "cervelat",
+            "wienerli"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Glace",
+          "aliases": [
+            "eis",
+            "eiscreme",
+            "ice cream",
+            "eiscrème",
+            "speiseeis",
+            "gelati"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Hamburger",
+          "aliases": [
+            "burger",
+            "hamburgers",
+            "cheeseburger",
+            "burgers"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Pommes frites",
+          "aliases": [
+            "pommes",
+            "frites",
+            "fritten",
+            "french fries",
+            "chips",
+            "pommes-frites"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: child age missing in source → 'ein Kind'",
+        "dropped cluster 5 (peanut butter & jelly): US-only",
+        "adapted: ice cream → Glace (Swiss)"
+      ]
+    },
+    {
+      "protoqaId": "train_q8632",
+      "keep": true,
+      "packId": "tiere-natur",
+      "text": "Nennen Sie etwas, gegen das Männer im Märchen kämpfen, echte Männer aber nicht.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Drache",
+          "aliases": [
+            "drachen",
+            "feuerdrache",
+            "lindwurm",
+            "dragon"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Oger",
+          "aliases": [
+            "riese",
+            "menschenfresser",
+            "unhold",
+            "riesen",
+            "shrek"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Hexe",
+          "aliases": [
+            "hexen",
+            "zauberin",
+            "böse hexe",
+            "hexenmeister"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Monster",
+          "aliases": [
+            "ungeheuer",
+            "untier",
+            "monsters",
+            "kreatur",
+            "ungetüm"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Bestie",
+          "aliases": [
+            "biest",
+            "das biest",
+            "wilde bestie",
+            "wildes tier",
+            "bestien"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Troll",
+          "aliases": [
+            "trolle",
+            "bergtroll",
+            "zwerg",
+            "gnom",
+            "waldgeist"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: 'real men' wording kept from source",
+        "unsure: Bestie vs Monster overlap in German"
+      ]
+    },
+    {
+      "protoqaId": "train_q8709",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie eine Hausarbeit, die man am häufigsten erledigt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Abwaschen",
+          "aliases": [
+            "geschirr spülen",
+            "abspülen",
+            "geschirrspüler",
+            "spülen",
+            "geschirr",
+            "abwasch",
+            "geschirrspülen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Wäsche waschen",
+          "aliases": [
+            "wäsche",
+            "waschen",
+            "waschmaschine",
+            "wäsche machen",
+            "kleider waschen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Staubsaugen",
+          "aliases": [
+            "saugen",
+            "staubsauger",
+            "teppich saugen",
+            "stauben",
+            "boden saugen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Kochen",
+          "aliases": [
+            "essen machen",
+            "essen kochen",
+            "znacht machen",
+            "mittagessen kochen",
+            "zubereiten"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Wischen",
+          "aliases": [
+            "fegen",
+            "boden wischen",
+            "kehren",
+            "wischmopp",
+            "boden putzen",
+            "besen"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Badezimmer putzen",
+          "aliases": [
+            "bad putzen",
+            "wc putzen",
+            "toilette putzen",
+            "bad reinigen",
+            "badezimmer reinigen"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: sweep → Wischen/Fegen",
+        "label 'Badezimmer putzen' is 17 chars"
+      ]
+    },
+    {
+      "protoqaId": "train_q8788",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas von ihrem Kind, das eine Mutter für immer aufbewahrt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Haarlocke",
+          "aliases": [
+            "locke",
+            "haare",
+            "babyhaare",
+            "haarsträhne",
+            "erste haare",
+            "haarlöckchen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Fotos",
+          "aliases": [
+            "bilder",
+            "fotoalbum",
+            "fotografien",
+            "babyfotos",
+            "foto",
+            "album"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Milchzähne",
+          "aliases": [
+            "zähne",
+            "milchzahn",
+            "babyzähne",
+            "zahn",
+            "erster zahn"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Kleider",
+          "aliases": [
+            "babykleider",
+            "kleidung",
+            "strampler",
+            "erste schuhe",
+            "schühli",
+            "baby kleidung"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Schmusetuch",
+          "aliases": [
+            "decke",
+            "babydecke",
+            "nuscheli",
+            "schmusedecke",
+            "tuch",
+            "kuscheldecke"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Zeichnungen",
+          "aliases": [
+            "gemalte bilder",
+            "kunstwerke",
+            "gemälde",
+            "basteleien",
+            "gebasteltes",
+            "malereien",
+            "kinderzeichnungen"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: blanket → Schmusetuch/Decke",
+        "label 'Zeichnungen' fine; unsure: 'Kleider' vs 'Kleidung'"
+      ]
+    },
+    {
+      "protoqaId": "train_q8874",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem Sauberkeit und Ordnung wichtig sind.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Arzt / Pflege",
+          "aliases": [
+            "arzt",
+            "ärztin",
+            "krankenschwester",
+            "pflegefachfrau",
+            "pflegefachmann",
+            "doktor",
+            "pfleger",
+            "spitalpersonal"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Putzkraft",
+          "aliases": [
+            "putzfrau",
+            "reinigungskraft",
+            "zimmermädchen",
+            "raumpflegerin",
+            "hausmeister",
+            "reinigungsfachfrau",
+            "hauswart"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Lehrer",
+          "aliases": [
+            "lehrerin",
+            "lehrperson",
+            "lehrkraft",
+            "schullehrer",
+            "pädagoge"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Sekretärin",
+          "aliases": [
+            "sekretär",
+            "büroangestellte",
+            "assistentin",
+            "bürofachfrau",
+            "empfangsdame",
+            "assistent"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Buchhalter",
+          "aliases": [
+            "buchhalterin",
+            "banker",
+            "bankangestellter",
+            "bankberater",
+            "treuhänder",
+            "treuhänderin",
+            "accountant"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "merged 'doctor/nurse' as Arzt / Pflege and 'accountant/banker' as Buchhalter",
+        "adapted: maid → Putzkraft",
+        "unsure: 'neatness counts' → 'Sauberkeit und Ordnung'"
+      ]
+    },
+    {
+      "protoqaId": "train_q8954",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, auf dem oder in dem Sie in Ihrem Leben erst ein paar Mal gefahren, geritten oder geflogen sind.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Pferd",
+          "aliases": [
+            "ponys",
+            "reiten",
+            "pony",
+            "reittier",
+            "ross",
+            "gaul"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Flugzeug",
+          "aliases": [
+            "flieger",
+            "jet",
+            "fliegen",
+            "flug",
+            "linienflug",
+            "airplane"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Achterbahn",
+          "aliases": [
+            "rollercoaster",
+            "berg- und talbahn",
+            "bergbahn",
+            "bahn",
+            "achterbahnen",
+            "rutschbahn"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Motorrad",
+          "aliases": [
+            "töff",
+            "motorrad fahren",
+            "motorroller",
+            "harley",
+            "mofa",
+            "motorbike"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 (train): Swiss ride trains constantly",
+        "adapted: wording widened (fahren/reiten/fliegen) to fit horse and plane",
+        "unsure: question wording is long"
+      ]
+    },
+    {
+      "protoqaId": "train_q9116",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie einen Grund, warum Sie vermuten würden, dass Ihr Babysitter in Wahrheit Mary Poppins ist.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Regenschirm",
+          "aliases": [
+            "schirm",
+            "umbrella",
+            "fliegender schirm",
+            "parapluie",
+            "regenschirme"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Singt gern",
+          "aliases": [
+            "singen",
+            "lieder",
+            "singt",
+            "singt viel",
+            "musik",
+            "gesang",
+            "singt oft"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Englischer Akzent",
+          "aliases": [
+            "britischer akzent",
+            "akzent",
+            "englisch",
+            "spricht englisch",
+            "britisch",
+            "englische aussprache"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Gleiches Kleid",
+          "aliases": [
+            "kleid",
+            "immer dasselbe kleid",
+            "gleiche kleidung",
+            "dasselbe kleid",
+            "gleiche kleider"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: Mary Poppins familiarity in Switzerland (film is well known)",
+        "label 'Englischer Akzent' is 17 chars"
+      ]
+    },
+    {
+      "protoqaId": "train_q9195",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie eine moderne Annehmlichkeit, ohne die die meisten Teenager nicht leben zu können glauben.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Handy",
+          "aliases": [
+            "smartphone",
+            "telefon",
+            "natel",
+            "mobiltelefon",
+            "iphone",
+            "gsm",
+            "mobile"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Computer",
+          "aliases": [
+            "internet",
+            "pc",
+            "laptop",
+            "wlan",
+            "wifi",
+            "tablet",
+            "netz"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Fernseher",
+          "aliases": [
+            "tv",
+            "fernsehen",
+            "tele",
+            "glotze",
+            "flimmerkiste",
+            "streaming"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "autos",
+            "mofa",
+            "töffli"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "merged 'cell phone/phone' → Handy",
+        "merged 'computer/internet' → Computer"
+      ]
+    },
+    {
+      "protoqaId": "train_q9277",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man um den Hals trägt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Halskette",
+          "aliases": [
+            "kette",
+            "perlenkette",
+            "collier",
+            "anhänger",
+            "goldkette",
+            "halsschmuck"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Schal",
+          "aliases": [
+            "halstuch",
+            "foulard",
+            "winterschal",
+            "tuch",
+            "schals",
+            "wollschal"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Krawatte",
+          "aliases": [
+            "schlips",
+            "binder",
+            "fliege",
+            "krawatten",
+            "tie",
+            "kravatte"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Trillerpfeife",
+          "aliases": [
+            "pfeife",
+            "schiedsrichterpfeife",
+            "flöte",
+            "trillerpfiff",
+            "signalpfeife"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: whistle → Trillerpfeife"
+      ]
+    },
+    {
+      "protoqaId": "train_q9351",
+      "keep": false,
+      "reason": "US-only city distribution (New York, Miami, Las Vegas, Orlando, Chicago, LA); clusters don't fit Switzerland"
+    },
+    {
+      "protoqaId": "train_q9431",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das Ihnen einen Schlag oder einen Energieschub geben kann.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Strom",
+          "aliases": [
+            "elektrizität",
+            "stromschlag",
+            "steckdose",
+            "elektrizitaet",
+            "schlag"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kaffee",
+          "aliases": [
+            "espresso",
+            "koffein",
+            "kaffi",
+            "kaffeetasse",
+            "energy drink",
+            "red bull"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Blitz",
+          "aliases": [
+            "blitzschlag",
+            "gewitter",
+            "blitzeinschlag",
+            "blitze",
+            "donner"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Batterie",
+          "aliases": [
+            "akku",
+            "batterien",
+            "autobatterie",
+            "akkumulator",
+            "9-volt-batterie"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Taser",
+          "aliases": [
+            "elektroschocker",
+            "elektroschockpistole",
+            "teaser",
+            "tazer",
+            "schocker",
+            "paralysator"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Scharfes Essen",
+          "aliases": [
+            "chili",
+            "peperoni",
+            "pfeffer",
+            "scharf",
+            "wasabi",
+            "curry",
+            "senf"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: 'jolt' is ambiguous (Schlag vs Energieschub); wording covers both"
+      ]
+    },
+    {
+      "protoqaId": "train_q9515",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das Sie jeden Tag benutzen.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Zahnbürste",
+          "aliases": [
+            "zahnbuerste",
+            "zähne putzen",
+            "zahnpasta",
+            "zahnputzzeug",
+            "zahnpaste"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Toilette",
+          "aliases": [
+            "wc",
+            "badezimmer",
+            "bad",
+            "klo",
+            "abort",
+            "toi toi",
+            "lokus"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Telefon",
+          "aliases": [
+            "handy",
+            "smartphone",
+            "natel",
+            "mobiltelefon",
+            "festnetz",
+            "telefone"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "pw",
+            "personenwagen",
+            "autos"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Wasser",
+          "aliases": [
+            "leitungswasser",
+            "wasserhahn",
+            "dusche",
+            "mineralwasser",
+            "trinkwasser"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Seife",
+          "aliases": [
+            "handseife",
+            "duschgel",
+            "flüssigseife",
+            "seifen",
+            "shampoo"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: bathroom → Toilette/WC/Badezimmer"
+      ]
+    },
+    {
+      "protoqaId": "train_q9594",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie eine Situation, in der man eine Landkarte benutzt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Reisen",
+          "aliases": [
+            "verreisen",
+            "reise",
+            "unterwegs",
+            "ausflug",
+            "rundreise",
+            "wandern",
+            "reisen planen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Verirrt sein",
+          "aliases": [
+            "verloren",
+            "sich verlaufen",
+            "verfahren",
+            "verlaufen",
+            "verirrt",
+            "orientierungslos"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Autofahren",
+          "aliases": [
+            "fahren",
+            "autofahrt",
+            "roadtrip",
+            "auto fahren",
+            "strasse",
+            "fahrt"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Ferien",
+          "aliases": [
+            "urlaub",
+            "ferienreise",
+            "urlaubsreise",
+            "ferienort",
+            "sommerferien"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Weg erfragen",
+          "aliases": [
+            "weg fragen",
+            "wegbeschreibung",
+            "den weg suchen",
+            "orientieren",
+            "weg suchen"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: Reisen/Ferien/Autofahren overlap in German"
+      ]
+    },
+    {
+      "protoqaId": "train_q9671",
+      "keep": false,
+      "reason": "wordplay (political race, rat race, human race) does not survive translation; 41 of 84 points lost"
+    }
+  ]
+}

@@ -1,0 +1,1830 @@
+{
+  "batch": 2,
+  "items": [
+    {
+      "protoqaId": "r2q6",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas im Haushalt, das man oft ersetzen muss.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Glühbirne",
+          "aliases": [
+            "glühbirnen",
+            "lampe",
+            "lampen",
+            "leuchtmittel",
+            "birne",
+            "licht"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Toilettenpapier",
+          "aliases": [
+            "wc-papier",
+            "klopapier",
+            "zahnbürste",
+            "zahnpasta",
+            "seife",
+            "papier"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Putzmaterial",
+          "aliases": [
+            "schwamm",
+            "besen",
+            "putzlappen",
+            "kehrichtsack",
+            "abfallsack",
+            "bürste",
+            "putzzeug"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Lebensmittel",
+          "aliases": [
+            "essen",
+            "gewürze",
+            "gemüse",
+            "vorräte",
+            "nahrung"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Möbel",
+          "aliases": [
+            "stuhl",
+            "stühle",
+            "kühlschrank",
+            "sofa",
+            "tisch"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Teppich",
+          "aliases": [
+            "teppiche",
+            "vorhänge",
+            "vorhang",
+            "decken",
+            "decke",
+            "gardinen"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Elektrogeräte",
+          "aliases": [
+            "fernseher",
+            "computer",
+            "tv",
+            "lautsprecher",
+            "steckdosenleiste",
+            "geräte"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Pflanzen",
+          "aliases": [
+            "blumen",
+            "blume",
+            "gras",
+            "topfpflanzen",
+            "zimmerpflanzen",
+            "blumenwasser"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: cluster 1 mixes toilet paper with toothbrush/toothpaste/soap, labelled by the first"
+      ]
+    },
+    {
+      "protoqaId": "r2q7",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das Eltern ihren Kindern verbieten.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Auf Betten hüpfen",
+          "aliases": [
+            "herumtoben",
+            "toben",
+            "laut sein",
+            "schreien",
+            "rumhüpfen",
+            "hüpfen",
+            "mit schere rennen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Rauchen, Alkohol",
+          "aliases": [
+            "rauchen",
+            "alkohol",
+            "alkohol trinken",
+            "drogen",
+            "drogen nehmen",
+            "kiffen",
+            "zigaretten"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Streiten",
+          "aliases": [
+            "prügeln",
+            "schlagen",
+            "raufen",
+            "zanken",
+            "sich schlagen",
+            "kämpfen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Stehlen",
+          "aliases": [
+            "klauen",
+            "diebstahl",
+            "stibitzen",
+            "mitlaufen lassen",
+            "rauben"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Rennen",
+          "aliases": [
+            "herumrennen",
+            "rumrennen",
+            "im kreis rennen",
+            "herumlaufen",
+            "sprinten"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Lügen",
+          "aliases": [
+            "lüge",
+            "schwindeln",
+            "flunkern",
+            "nicht die wahrheit sagen"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Schimpfwörter",
+          "aliases": [
+            "fluchen",
+            "schimpfen",
+            "böse wörter",
+            "schlimme wörter",
+            "kraftausdrücke"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Mit Fremden reden",
+          "aliases": [
+            "fremde ansprechen",
+            "mit fremden gehen",
+            "mit fremden sprechen",
+            "zu fremden ins auto",
+            "fremde"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "cluster 0 is a catch-all of misbehaviour; labelled by its most common answer (jumping on beds)",
+        "adapted: cluster 1 labelled Rauchen, Alkohol (drugs kept in aliases only)",
+        "cluster 3 includes rob/kill/steal, labelled Stehlen"
+      ]
+    },
+    {
+      "protoqaId": "r2q8",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf, bei dem man nachts wach sein muss.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Nachtwächter",
+          "aliases": [
+            "wächter",
+            "security",
+            "sicherheitsdienst",
+            "wachmann",
+            "sicherheitsmann",
+            "wache"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Krankenpfleger",
+          "aliases": [
+            "arzt",
+            "ärztin",
+            "notarzt",
+            "krankenschwester",
+            "pflegefachfrau",
+            "pflegefachmann",
+            "pfleger",
+            "apotheker"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Barkeeper",
+          "aliases": [
+            "bartender",
+            "barmann",
+            "barfrau",
+            "dj",
+            "kellner",
+            "barmitarbeiter"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Polizist",
+          "aliases": [
+            "polizei",
+            "polizistin",
+            "polizeibeamter",
+            "streife",
+            "cop"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Bäcker",
+          "aliases": [
+            "bäckerei",
+            "bäckerin",
+            "fast food",
+            "mcdonalds",
+            "nachtbäcker"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Fluglotse",
+          "aliases": [
+            "fluglotsin",
+            "flugverkehrsleiter",
+            "lotse",
+            "flugsicherung"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Taxifahrer",
+          "aliases": [
+            "taxi",
+            "taxichauffeur",
+            "chauffeur",
+            "taxifahrerin"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 6 (programmer, 1 vote): not a convincing night job"
+      ]
+    },
+    {
+      "protoqaId": "r2q9",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, worüber sich Leute bei Fitnesstrainern beschweren.",
+      "difficulty": 3,
+      "answers": [
+        {
+          "label": "Zu streng",
+          "aliases": [
+            "streng",
+            "zu hart",
+            "anstrengend",
+            "zu anspruchsvoll",
+            "fordernd",
+            "schinderei",
+            "drill"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Unaufmerksam",
+          "aliases": [
+            "zu wenig aufmerksamkeit",
+            "kümmern sich nicht",
+            "desinteressiert",
+            "langweilig",
+            "am handy",
+            "keine zeit",
+            "zu wenig betreuung"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Unfreundlich",
+          "aliases": [
+            "unhöflich",
+            "frech",
+            "gemein",
+            "schlecht gelaunt",
+            "respektlos",
+            "arrogant",
+            "pampig"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schlecht erklärt",
+          "aliases": [
+            "schlechte erklärung",
+            "falsche übungen",
+            "schlecht vorbereitet",
+            "schlechtes training",
+            "zeigen übungen falsch",
+            "unvorbereitet"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Nervig",
+          "aliases": [
+            "nerven",
+            "aufdringlich",
+            "lästig",
+            "penetrant",
+            "anstrengende art"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 (touching / bad smell / abuse): unsuitable for kids",
+        "dropped clusters 6 and 7 (character, clothing; 1 vote each)"
+      ]
+    },
+    {
+      "protoqaId": "r2q10",
+      "keep": false,
+      "reason": "Question is incoherent in German and clusters are a mix of drugs, guns, money and chores with no common answer"
+    },
+    {
+      "protoqaId": "r2q11",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das man mit engen Freunden tut, aber nicht mit Fremden.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Etwas unternehmen",
+          "aliases": [
+            "ausgehen",
+            "party machen",
+            "feiern",
+            "verreisen",
+            "ins kino gehen",
+            "spazieren",
+            "zusammen verreisen",
+            "filme schauen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Geheimnisse teilen",
+          "aliases": [
+            "geheimnisse",
+            "probleme besprechen",
+            "über liebe reden",
+            "sich anvertrauen",
+            "privates erzählen",
+            "vertraulich reden"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Umarmen",
+          "aliases": [
+            "umarmung",
+            "knuddeln",
+            "drücken",
+            "küssen",
+            "necken",
+            "scherzen",
+            "witze erzählen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Zusammen essen",
+          "aliases": [
+            "essen",
+            "trinken",
+            "bier trinken",
+            "znacht",
+            "abendessen",
+            "gemeinsam essen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Übernachten",
+          "aliases": [
+            "zusammen schlafen",
+            "im selben zimmer schlafen",
+            "pyjamaparty",
+            "übernachtung",
+            "bei freunden schlafen"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Reden",
+          "aliases": [
+            "quatschen",
+            "plaudern",
+            "unterhalten",
+            "tratschen",
+            "offen reden",
+            "schwatzen"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Furzen",
+          "aliases": [
+            "pupsen",
+            "schlafanzug tragen",
+            "weinen",
+            "lachen",
+            "pyjama tragen",
+            "rülpsen"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 7 (sex, 3 votes): unsuitable for kids",
+        "unsure: cluster 6 is a mix (cry, pajamas, fart, laugh) labelled Furzen"
+      ]
+    },
+    {
+      "protoqaId": "r2q12",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man für ein Haus kauft, aber nicht für eine Wohnung.",
+      "difficulty": 3,
+      "answers": [
+        {
+          "label": "Gartengeräte",
+          "aliases": [
+            "rasenmäher",
+            "gartenwerkzeug",
+            "baum",
+            "bäume",
+            "pflanzen",
+            "giesskanne",
+            "gartenschere",
+            "garten"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Pool",
+          "aliases": [
+            "schwimmbad",
+            "swimmingpool",
+            "wassertank",
+            "regentonne",
+            "tank",
+            "planschbecken"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Möbel",
+          "aliases": [
+            "teppich",
+            "stühle",
+            "kamin",
+            "cheminée",
+            "türklingel",
+            "bett",
+            "sofa"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Garagentor",
+          "aliases": [
+            "garage",
+            "auto",
+            "garagentoröffner",
+            "garagenzubehör",
+            "werkzeug fürs auto"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Haustier",
+          "aliases": [
+            "hund",
+            "hundehütte",
+            "tier",
+            "haustiere",
+            "hundehaus",
+            "katze"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Trampolin",
+          "aliases": [
+            "schaukel",
+            "klavier",
+            "fussballtore",
+            "fussballtor",
+            "gartenmöbel",
+            "velo",
+            "outdoor-sofa"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Grill",
+          "aliases": [
+            "barbecue",
+            "bbq",
+            "gartengrill",
+            "holzkohlegrill",
+            "gasgrill",
+            "grillstation"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 7 (courtyard/land/roof): not purchasable items",
+        "unsure: clusters 2 and 5 are loose catch-alls"
+      ]
+    },
+    {
+      "protoqaId": "r2q15",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, woran man sich auch im hohen Alter noch lange erinnert.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Erste Liebe",
+          "aliases": [
+            "erster kuss",
+            "der erste kuss",
+            "hochzeit",
+            "grosse liebe",
+            "erste freundin",
+            "erster freund",
+            "verliebtsein"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Familie",
+          "aliases": [
+            "mutter",
+            "eltern",
+            "kinder",
+            "geburt",
+            "freunde",
+            "grossmutter",
+            "haustiere",
+            "ehepartner"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Namen",
+          "aliases": [
+            "name",
+            "alter",
+            "familienname",
+            "geburtsdatum",
+            "vornamen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Kindheit",
+          "aliases": [
+            "jugend",
+            "kindheitserinnerungen",
+            "schulzeit",
+            "als kind",
+            "jugendzeit",
+            "kinderzeit"
+          ],
+          "clusters": [
+            3,
+            7
+          ]
+        },
+        {
+          "label": "Geburtstag",
+          "aliases": [
+            "geburtstage",
+            "geburtstagsfeier",
+            "geburtstagsfest",
+            "der geburtstag"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Ferien",
+          "aliases": [
+            "reisen",
+            "reise",
+            "urlaub",
+            "glückliche momente",
+            "ferienreisen",
+            "ausflüge"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Unfälle",
+          "aliases": [
+            "unfall",
+            "schlechte erfahrungen",
+            "schlimme erlebnisse",
+            "schicksalsschläge",
+            "schlimmes erlebnis"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "merged 3+7: Kindheit and Jugend as one answer",
+        "unsure: cluster 2 (names/age) is odd"
+      ]
+    },
+    {
+      "protoqaId": "r2q18",
+      "keep": false,
+      "reason": "Dominant cluster is violence, abuse and sex; unsuitable for kids and the question is too abstract"
+    },
+    {
+      "protoqaId": "r2q19",
+      "keep": true,
+      "packId": "tiere-natur",
+      "text": "Nennen Sie etwas, das hüpft.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Känguru",
+          "aliases": [
+            "kängurus",
+            "kaenguru",
+            "beuteltier",
+            "känguruh"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Frosch",
+          "aliases": [
+            "frösche",
+            "kröte",
+            "kröten",
+            "laubfrosch",
+            "grasfrosch"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Hase",
+          "aliases": [
+            "kaninchen",
+            "häschen",
+            "hasen",
+            "osterhase",
+            "karnickel"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Grille",
+          "aliases": [
+            "heuschrecke",
+            "floh",
+            "flöhe",
+            "grashüpfer",
+            "zecke",
+            "grillen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Basketball",
+          "aliases": [
+            "ball",
+            "basketballspieler",
+            "basketballer",
+            "gummiball",
+            "basketballerin"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: 'Name something specific that gets jumped' reworded to 'Nennen Sie etwas, das hüpft'",
+        "dropped clusters 4, 5, 7 (fence, trampoline, car battery): things that get jumped over/on, do not fit the reworded question",
+        "unsure: Basketball answer is weak after rewording"
+      ]
+    },
+    {
+      "protoqaId": "r2q20",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man im Supermarkt im selben Regal wie die Cornflakes findet.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Guetzli",
+          "aliases": [
+            "kekse",
+            "biskuits",
+            "süssigkeiten",
+            "bonbons",
+            "plätzchen",
+            "gebäck",
+            "cookies"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Milch",
+          "aliases": [
+            "milchpulver",
+            "kakao",
+            "kakaopulver",
+            "h-milch",
+            "uht-milch",
+            "trinkmilch"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Haferflocken",
+          "aliases": [
+            "müesli",
+            "müsli",
+            "getreide",
+            "hafer",
+            "porridge",
+            "flocken",
+            "getreideflocken"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Brot",
+          "aliases": [
+            "toast",
+            "zopf",
+            "brötchen",
+            "knäckebrot",
+            "toastbrot"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Nüsse",
+          "aliases": [
+            "nuss",
+            "samen",
+            "kerne",
+            "mandeln",
+            "studentenfutter",
+            "nussmischung"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Schokolade",
+          "aliases": [
+            "schoggi",
+            "schokoriegel",
+            "schokotafel",
+            "tafelschokolade",
+            "nuss-nougat-creme"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Müsliriegel",
+          "aliases": [
+            "riegel",
+            "proteinriegel",
+            "energieriegel",
+            "getreideriegel",
+            "fitnessriegel"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: cookies -> Guetzli, oats/grains -> Haferflocken",
+        "dropped cluster 7 (spoons/signs)",
+        "unsure: milk is often in the chilled aisle in CH"
+      ]
+    },
+    {
+      "protoqaId": "r2q21",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das man braucht, um eine Pizza zu machen.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Käse",
+          "aliases": [
+            "mozzarella",
+            "mozarella",
+            "reibkäse",
+            "pizzakäse",
+            "cheddar",
+            "emmentaler"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Mehl",
+          "aliases": [
+            "teig",
+            "pizzateig",
+            "weizenmehl",
+            "hefeteig",
+            "mehl und wasser"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Tomatensauce",
+          "aliases": [
+            "tomaten",
+            "tomatensosse",
+            "sugo",
+            "sauce",
+            "passata"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Salami",
+          "aliases": [
+            "pepperoni",
+            "wurst",
+            "salami-scheiben",
+            "pizzasalami"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Butter",
+          "aliases": [
+            "öl",
+            "olivenöl",
+            "fett",
+            "margarine"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Schinken",
+          "aliases": [
+            "kochschinken",
+            "rohschinken",
+            "prosciutto",
+            "hinterschinken"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Hefe",
+          "aliases": [
+            "trockenhefe",
+            "frischhefe",
+            "backhefe",
+            "germ"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 6 (pasta): not a pizza ingredient",
+        "unsure: pepperoni -> Salami; note 'peperoni' means bell pepper in Swiss German, kept as alias only"
+      ]
+    },
+    {
+      "protoqaId": "r2q25",
+      "keep": true,
+      "packId": "tiere-natur",
+      "text": "Nennen Sie einen Grund, warum jemand lieber eine Katze als einen Hund hat.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Ruhiger",
+          "aliases": [
+            "leiser",
+            "sie bellen nicht",
+            "kein gebell",
+            "weniger lärm",
+            "ruhig",
+            "gelassener",
+            "entspannter"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Sauberer",
+          "aliases": [
+            "reinlicher",
+            "putzen sich selbst",
+            "stubenrein",
+            "ordentlicher",
+            "pflegeleicht",
+            "katzenklo",
+            "weniger dreck"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Kleiner",
+          "aliases": [
+            "grösse",
+            "platzsparend",
+            "kompakter",
+            "weniger platz",
+            "handlicher"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Süsser",
+          "aliases": [
+            "niedlich",
+            "flauschig",
+            "kuschelig",
+            "schnurren",
+            "fell",
+            "putzig",
+            "herzig"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Fängt Mäuse",
+          "aliases": [
+            "mäusejagd",
+            "jagen mäuse",
+            "mäuse fangen",
+            "mausen",
+            "gegen mäuse",
+            "mäuse"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Selbstständiger",
+          "aliases": [
+            "unabhängiger",
+            "freiheit",
+            "eigenständig",
+            "freiheitsliebend",
+            "braucht weniger aufmerksamkeit"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Kein Gassigehen",
+          "aliases": [
+            "kein spazieren",
+            "nicht rausgehen müssen",
+            "keine spaziergänge",
+            "kein auslaufen",
+            "nicht gassi gehen"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 (allergies, 8 votes): direction of the answer is unclear",
+        "cluster 0 contains some noise (dogs are friendly)"
+      ]
+    },
+    {
+      "protoqaId": "r2q26",
+      "keep": true,
+      "packId": "tiere-natur",
+      "text": "Nennen Sie ein Tier, dem man Kunststücke beibringen kann.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Hund",
+          "aliases": [
+            "hunde",
+            "welpe",
+            "hündchen",
+            "vierbeiner"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Affe",
+          "aliases": [
+            "affen",
+            "schimpanse",
+            "äffchen",
+            "menschenaffe"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Delfin",
+          "aliases": [
+            "delphin",
+            "delfine",
+            "delphine",
+            "flipper"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Papagei",
+          "aliases": [
+            "papageien",
+            "vogel",
+            "ara",
+            "wellensittich",
+            "kakadu"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Tiger",
+          "aliases": [
+            "löwe",
+            "zirkustiger",
+            "raubkatze",
+            "grosskatze",
+            "tiger im zirkus"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "r2q27",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man beim Zahnarzt macht, während man untersucht wird.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Mund öffnen",
+          "aliases": [
+            "mund aufmachen",
+            "maul aufmachen",
+            "aufmachen",
+            "ausspucken",
+            "spucken",
+            "mund auf",
+            "aaa sagen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Entspannen",
+          "aliases": [
+            "augen schliessen",
+            "ruhig bleiben",
+            "ruhig atmen",
+            "atmen",
+            "liegen",
+            "schlafen",
+            "lächeln",
+            "ausruhen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Nachdenken",
+          "aliases": [
+            "beten",
+            "denken",
+            "lesen",
+            "grübeln",
+            "träumen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Reden",
+          "aliases": [
+            "plaudern",
+            "quatschen",
+            "erzählen",
+            "sich beschweren",
+            "stöhnen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Angst haben",
+          "aliases": [
+            "schreien",
+            "weinen",
+            "nervös sein",
+            "zittern",
+            "sich fürchten",
+            "schmerzen haben",
+            "jammern"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Aufs Handy schauen",
+          "aliases": [
+            "handy",
+            "handy benutzen",
+            "handy checken",
+            "smartphone",
+            "natel",
+            "telefon"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Warten",
+          "aliases": [
+            "sitzen",
+            "sich langweilen",
+            "langweilen",
+            "dasitzen",
+            "abwarten"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Zur Decke schauen",
+          "aliases": [
+            "lampe anschauen",
+            "decke anschauen",
+            "an die decke starren",
+            "ins licht schauen",
+            "fernsehen",
+            "tv schauen"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: patient cannot realistically talk or use a phone during the exam, but those are the survey answers"
+      ]
+    },
+    {
+      "protoqaId": "r2q30",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie einen Grund, warum man beim Autofahren am Strassenrand anhalten muss.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Autopanne",
+          "aliases": [
+            "panne",
+            "reifenpanne",
+            "platten",
+            "plattfuss",
+            "defekt",
+            "motor überhitzt",
+            "motorschaden",
+            "pannenstreifen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Telefonieren",
+          "aliases": [
+            "anruf",
+            "telefonanruf",
+            "handy",
+            "telefonat",
+            "telefon",
+            "anruf annehmen",
+            "natel"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Unfall",
+          "aliases": [
+            "unfälle",
+            "autounfall",
+            "verkehrsunfall",
+            "crash",
+            "kollision"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Dringend aufs WC",
+          "aliases": [
+            "pinkeln",
+            "pipi machen",
+            "toilette",
+            "wc",
+            "pause",
+            "austreten",
+            "pissen",
+            "musste aufs klo"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Polizeikontrolle",
+          "aliases": [
+            "polizei",
+            "kontrolle",
+            "anhalten lassen",
+            "verkehrskontrolle",
+            "bussen",
+            "blitzer",
+            "radar"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Notfall",
+          "aliases": [
+            "krankenwagen",
+            "rettungswagen",
+            "ambulanz",
+            "blaulicht",
+            "feuerwehr",
+            "einsatzfahrzeug"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Tier auf Strasse",
+          "aliases": [
+            "wildtier",
+            "reh",
+            "kuh",
+            "hirsch",
+            "tier",
+            "kuh auf der strasse",
+            "tier auf der fahrbahn"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Müdigkeit",
+          "aliases": [
+            "müde",
+            "einschlafen",
+            "schlafen",
+            "power nap",
+            "sekundenschlaf",
+            "pause machen"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "r2q31",
+      "keep": true,
+      "packId": "tiere-natur",
+      "text": "Nennen Sie ausser Vögeln ein Haustier, das man im Käfig hält.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Hamster",
+          "aliases": [
+            "hamsterchen",
+            "goldhamster",
+            "zwerghamster",
+            "meerschweinchen",
+            "nager",
+            "ratte"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kaninchen",
+          "aliases": [
+            "hase",
+            "häschen",
+            "zwergkaninchen",
+            "kaninchenstall",
+            "hasen",
+            "karnickel"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Reptil",
+          "aliases": [
+            "schlange",
+            "eidechse",
+            "schildkröte",
+            "echse",
+            "gecko",
+            "leguan",
+            "chamäleon"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Maus",
+          "aliases": [
+            "mäuse",
+            "farbmaus",
+            "hausmaus",
+            "mäuschen",
+            "rennmaus"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 1 (monkey, 14 votes): not a pet in Switzerland",
+        "dropped cluster 4 (parrots/turkeys): birds excluded by the question",
+        "dropped clusters 6, 7 (lion/tiger, dog): not caged pets",
+        "unsure: only 4 answers remain, no guinea pig cluster in data (kept as alias of Hamster)"
+      ]
+    },
+    {
+      "protoqaId": "r2q32",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie einen Grund, warum ein Kind nicht mit einem anderen Kind befreundet sein will.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Ist gemein",
+          "aliases": [
+            "gemein",
+            "fies",
+            "mobbing",
+            "mobben",
+            "schlägt",
+            "hänselt",
+            "teilt nicht",
+            "egoistisch"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Mag ihn nicht",
+          "aliases": [
+            "unsympathisch",
+            "sympathie fehlt",
+            "mögen sich nicht",
+            "hasst ihn",
+            "kann ihn nicht leiden",
+            "antipathie"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schüchternheit",
+          "aliases": [
+            "schüchtern",
+            "zu schüchtern",
+            "scheu",
+            "zurückhaltend",
+            "verlegen"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Streit",
+          "aliases": [
+            "streiten",
+            "zoff",
+            "sie streiten",
+            "sie haben sich gestritten",
+            "krach",
+            "auseinandersetzung"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Neid",
+          "aliases": [
+            "eifersucht",
+            "eifersüchtig",
+            "neidisch",
+            "missgunst"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 1 (looks, skin colour, race, smell): discriminatory content, unsuitable for kids",
+        "dropped clusters 6, 7 (social status, sex of child; 1 vote each)",
+        "unsure: clusters 0 and 4 overlap (fighting/hitting vs. Streit)"
+      ]
+    },
+    {
+      "protoqaId": "r2q35",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Nennen Sie einen Beruf mit viel Macht und Einfluss, der nicht zur Regierung gehört.",
+      "difficulty": 3,
+      "answers": [
+        {
+          "label": "Firmenchef",
+          "aliases": [
+            "ceo",
+            "chef",
+            "unternehmer",
+            "geschäftsführer",
+            "direktor",
+            "manager",
+            "konzernchef",
+            "boss"
+          ],
+          "clusters": [
+            0,
+            6
+          ]
+        },
+        {
+          "label": "Anwalt",
+          "aliases": [
+            "anwältin",
+            "rechtsanwalt",
+            "jurist",
+            "richter",
+            "advokat",
+            "staatsanwalt"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Influencer",
+          "aliases": [
+            "youtuber",
+            "instagrammer",
+            "influencerin",
+            "tiktoker",
+            "promi",
+            "star",
+            "schauspieler"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Arzt",
+          "aliases": [
+            "ärztin",
+            "doktor",
+            "chefarzt",
+            "ärzte",
+            "mediziner"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Papst",
+          "aliases": [
+            "pfarrer",
+            "kirche",
+            "bischof",
+            "priester",
+            "kirchenoberhaupt"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "merged 0+6: CEO and general manager as one answer",
+        "dropped cluster 3 (police/military/FBI): government, contradicts the question",
+        "dropped cluster 5 (engineer etc.): incoherent",
+        "unsure: cluster 4 (caretaker/doctor) is a weak fit for 'power'"
+      ]
+    },
+    {
+      "protoqaId": "r2q37",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, weshalb Sie nicht mehr mit Ihrem besten Freund reden würden.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Verrat",
+          "aliases": [
+            "betrug",
+            "verraten",
+            "lügen",
+            "lüge",
+            "hintergehen",
+            "vertrauensbruch",
+            "unehrlichkeit",
+            "fremdgehen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Streit",
+          "aliases": [
+            "krach",
+            "zoff",
+            "beleidigungen",
+            "beleidigen",
+            "auseinandersetzung",
+            "konflikt",
+            "schlägerei"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Partner ausspannen",
+          "aliases": [
+            "freundin ausspannen",
+            "ex-partner",
+            "ex",
+            "tratsch",
+            "klatsch",
+            "lästern",
+            "freundin"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Geld",
+          "aliases": [
+            "schulden",
+            "geld schulden",
+            "geldstreit",
+            "geld nicht zurückzahlen",
+            "kohle"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 2 (hypocrisy, slurs, homophobia): offensive wording and incoherent, 11 votes",
+        "dropped clusters 5, 6 (remoteness/job, belch): no clear answer",
+        "unsure: only 4 answers; cluster 0 overlaps with cluster 3 (infidelity with girlfriend)"
+      ]
+    }
+  ]
+}

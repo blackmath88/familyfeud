@@ -1,0 +1,1346 @@
+{
+  "batch": 5,
+  "items": [
+    {
+      "protoqaId": "train_q2610",
+      "keep": false,
+      "reason": "about US talk show hosts (celebrities unknown here)"
+    },
+    {
+      "protoqaId": "train_q2701",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie einen Zaubertrick, der gefährlich wäre, wenn der Zauberer ein Schwindler wäre.",
+      "difficulty": 3,
+      "answers": [
+        {
+          "label": "Frau zersägen",
+          "aliases": [
+            "zersägen",
+            "person zersägen",
+            "zersägte jungfrau",
+            "zersägen einer frau",
+            "in zwei teile sägen",
+            "durchsägen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Schwertschlucken",
+          "aliases": [
+            "schwert schlucken",
+            "schwert",
+            "schwerter schlucken",
+            "degen schlucken",
+            "säbel schlucken"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Verschwinden",
+          "aliases": [
+            "verschwindetrick",
+            "verschwinden lassen",
+            "verschwindenlassen",
+            "person verschwinden",
+            "verschwindekabine"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Messerwerfen",
+          "aliases": [
+            "messer werfen",
+            "messer",
+            "messerwerfer",
+            "messer werfen auf person",
+            "messerwurf"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "unsure: question is only 4 answers and a bit abstract; 'person cut in half' rendered as Frau zersägen"
+      ]
+    },
+    {
+      "protoqaId": "train_q2805",
+      "keep": false,
+      "reason": "adult/unsuitable for kids (turn a man on)"
+    },
+    {
+      "protoqaId": "train_q2900",
+      "keep": false,
+      "reason": "English wordplay ('...mouth' compounds), does not survive translation"
+    },
+    {
+      "protoqaId": "train_q2979",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das einen plötzlich an den Partner oder die Partnerin denken lässt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Lied",
+          "aliases": [
+            "song",
+            "musik",
+            "melodie",
+            "schlager",
+            "liebeslied"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Geruch",
+          "aliases": [
+            "duft",
+            "parfum",
+            "parfüm",
+            "gestank",
+            "aftershave",
+            "riechen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Film",
+          "aliases": [
+            "kinofilm",
+            "liebesfilm",
+            "serie",
+            "kino",
+            "filmszene"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Foto",
+          "aliases": [
+            "bild",
+            "fotografie",
+            "photo",
+            "bilder",
+            "fotos",
+            "porträt"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q3060",
+      "keep": false,
+      "reason": "US brands/logos (MGM, Exxon, Budweiser, Energizer, RCA) unknown here"
+    },
+    {
+      "protoqaId": "train_q3154",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man braucht, um eine Einfahrt zu belegen.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Beton",
+          "aliases": [
+            "zement",
+            "zementmischer",
+            "betonmischer",
+            "kies und zement",
+            "mörtel"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Asphalt",
+          "aliases": [
+            "teer",
+            "bitumen",
+            "asphaltieren",
+            "teerbelag"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Dampfwalze",
+          "aliases": [
+            "walze",
+            "strassenwalze",
+            "asphaltwalze",
+            "rüttelplatte",
+            "bagger"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Wasser",
+          "aliases": [
+            "wasserschlauch",
+            "h2o",
+            "schlauch"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: driveway -> Einfahrt, 'pave' -> belegen",
+        "unsure: Dampfwalze and Wasser are tools/ingredients rather than materials, as in the source"
+      ]
+    },
+    {
+      "protoqaId": "train_q3235",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, dessen Verlust ein Kind zum Weinen bringen kann.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Spielzeug",
+          "aliases": [
+            "spielsachen",
+            "spielsache",
+            "puppe",
+            "auto",
+            "lieblingsspielzeug",
+            "legofigur"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Schmusedecke",
+          "aliases": [
+            "decke",
+            "schmusetuch",
+            "kuscheldecke",
+            "schnuffeltuch",
+            "tüchlein",
+            "nuscheli",
+            "nuggi"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Haustier",
+          "aliases": [
+            "tier",
+            "hund",
+            "katze",
+            "hamster",
+            "meerschweinchen",
+            "kaninchen",
+            "büsi"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Teddybär",
+          "aliases": [
+            "teddy",
+            "kuscheltier",
+            "stofftier",
+            "plüschtier",
+            "bär",
+            "teddybaer"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Zahn",
+          "aliases": [
+            "milchzahn",
+            "zähne",
+            "zahnverlust",
+            "wackelzahn"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Spiel",
+          "aliases": [
+            "videospiel",
+            "gameboy",
+            "spielkonsole",
+            "game",
+            "gesellschaftsspiel",
+            "match"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: pet/tooth fit, kept Spiel vs Spielzeug separate as in source",
+        "unsure: 'tooth' cluster means losing a milk tooth (crying), kept as Zahn"
+      ]
+    },
+    {
+      "protoqaId": "train_q3330",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie etwas Essbares, das man sich von den Fingern leckt.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Poulet",
+          "aliases": [
+            "huhn",
+            "hähnchen",
+            "chicken",
+            "pouletflügeli",
+            "chicken wings",
+            "wings",
+            "pouletschenkel",
+            "güggeli"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Sauce",
+          "aliases": [
+            "sosse",
+            "bbq sauce",
+            "bbq",
+            "ketchup",
+            "dip",
+            "bratensauce",
+            "tomatensauce"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Schokolade",
+          "aliases": [
+            "schoggi",
+            "schoko",
+            "schokoriegel",
+            "schokocreme",
+            "schokoladenkuchen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Zuckerguss",
+          "aliases": [
+            "glasur",
+            "zuckerglasur",
+            "guss",
+            "kuchenglasur",
+            "zuckerguss auf kuchen",
+            "buttercreme",
+            "creme"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Pizza",
+          "aliases": [
+            "pizzastück",
+            "pizzastueck",
+            "pizzaschnitte",
+            "käse",
+            "pizzarand"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Glace",
+          "aliases": [
+            "eis",
+            "eiscreme",
+            "speiseeis",
+            "eiskrem",
+            "ice cream",
+            "eiscrème"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Donuts",
+          "aliases": [
+            "donut",
+            "berliner",
+            "krapfen",
+            "doughnuts",
+            "doughnut",
+            "kreppel"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Nachos",
+          "aliases": [
+            "nacho",
+            "tortilla chips",
+            "tortillachips",
+            "chips mit käse",
+            "käsesauce"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: chicken -> Poulet (Swiss), ice cream -> Glace"
+      ]
+    },
+    {
+      "protoqaId": "train_q3468",
+      "keep": true,
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das an der Wand klebt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Farbe",
+          "aliases": [
+            "wandfarbe",
+            "anstrich",
+            "dispersion",
+            "lack",
+            "farbe an der wand"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Tapete",
+          "aliases": [
+            "tapeten",
+            "raufaser",
+            "wandtapete",
+            "poster"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Fliegen",
+          "aliases": [
+            "fliege",
+            "insekten",
+            "mücken",
+            "mücke",
+            "spinnen",
+            "insekt",
+            "käfer"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Leim",
+          "aliases": [
+            "kleber",
+            "klebstoff",
+            "klebeband",
+            "kleister",
+            "uhu",
+            "heissleim",
+            "klebband"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": []
+    },
+    {
+      "protoqaId": "train_q3551",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie etwas, das man so voll stopft, wie es nur geht.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Truthahn",
+          "aliases": [
+            "pute",
+            "puter",
+            "weihnachtsbraten",
+            "braten",
+            "gans",
+            "weihnachtsgans",
+            "poulet",
+            "huhn"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Abfalleimer",
+          "aliases": [
+            "mülleimer",
+            "müllsack",
+            "kehrichtsack",
+            "abfallsack",
+            "kübel",
+            "mülltonne"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Kissen",
+          "aliases": [
+            "kopfkissen",
+            "kissenbezug",
+            "kopfkissenbezug",
+            "polster",
+            "kissenhülle"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Koffer",
+          "aliases": [
+            "reisekoffer",
+            "reisetasche",
+            "gepäck",
+            "rucksack",
+            "reisegepäck",
+            "trolley"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Nikolausstiefel",
+          "aliases": [
+            "weihnachtsstrumpf",
+            "weihnachtssocke",
+            "nikolaussack",
+            "chlaussack",
+            "samichlaus-säckli",
+            "stiefel",
+            "socke",
+            "nikolaussocke"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Teddybär",
+          "aliases": [
+            "teddy",
+            "stofftier",
+            "kuscheltier",
+            "plüschtier",
+            "bär"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Handtasche",
+          "aliases": [
+            "tasche",
+            "handtäschli",
+            "geldbeutel",
+            "damentasche",
+            "einkaufstasche"
+          ],
+          "clusters": [
+            6
+          ]
+        },
+        {
+          "label": "Bauch",
+          "aliases": [
+            "magen",
+            "wanst",
+            "mund",
+            "bauch voll",
+            "wampe",
+            "kropf"
+          ],
+          "clusters": [
+            7
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: Christmas stocking -> Nikolausstiefel (Swiss/German custom)",
+        "unsure: Truthahn is less common for Christmas in CH/DE, but cluster fits (Weihnachtsbraten/Gans as aliases)"
+      ]
+    },
+    {
+      "protoqaId": "train_q3631",
+      "keep": false,
+      "reason": "nudity cluster unsuitable for kids; only 3 answers remain"
+    },
+    {
+      "protoqaId": "train_q3720",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie etwas, das dickflüssig aus der Flasche oder dem Behälter fliesst.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Sirup",
+          "aliases": [
+            "ahornsirup",
+            "zuckersirup",
+            "schoko sirup",
+            "maple syrup",
+            "hustensirup",
+            "himbeersirup"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Ketchup",
+          "aliases": [
+            "ketschup",
+            "tomatenketchup",
+            "tomatensauce",
+            "ketchup aus der flasche",
+            "tomatensosse"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Honig",
+          "aliases": [
+            "bienenhonig",
+            "blütenhonig",
+            "waldhonig",
+            "honig im glas"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Beton",
+          "aliases": [
+            "zement",
+            "flüssiger beton",
+            "mörtel",
+            "gips",
+            "betonmischung"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Bratensauce",
+          "aliases": [
+            "sauce",
+            "sosse",
+            "jus",
+            "braten sauce",
+            "gravy",
+            "bratensosse",
+            "fleischsauce"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 3 (molasses): unknown in Switzerland",
+        "adapted: gravy -> Bratensauce"
+      ]
+    },
+    {
+      "protoqaId": "train_q3802",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie etwas, das man gern einen Tag lang mit der besten Freundin tauschen würde.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Kleider",
+          "aliases": [
+            "kleidung",
+            "schuhe",
+            "klamotten",
+            "outfit",
+            "kleiderschrank",
+            "garderobe",
+            "kleider und schuhe"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Partner",
+          "aliases": [
+            "mann",
+            "ehemann",
+            "freund",
+            "partnerin",
+            "lebenspartner",
+            "gatte"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Auto",
+          "aliases": [
+            "wagen",
+            "fahrzeug",
+            "pkw",
+            "sportwagen",
+            "automobil"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Schmuck",
+          "aliases": [
+            "juwelen",
+            "ringe",
+            "halskette",
+            "kette",
+            "ring",
+            "ohrringe",
+            "armband"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Kinder",
+          "aliases": [
+            "kind",
+            "kids",
+            "nachwuchs",
+            "söhne",
+            "töchter",
+            "kinder tauschen"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Geheimnisse",
+          "aliases": [
+            "geheimnis",
+            "secrets",
+            "tagebuch",
+            "vertrauliches"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: 'a woman ... best friend' made gender-neutral-ish (beste Freundin)",
+        "unsure: Partner/Kinder swap is mildly cheeky but family-friendly"
+      ]
+    },
+    {
+      "protoqaId": "train_q3884",
+      "keep": true,
+      "packId": "essen",
+      "text": "Nennen Sie einen Aufschnitt, den man aufs Brot legt.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Schinken",
+          "aliases": [
+            "kochschinken",
+            "hinterschinken",
+            "rohschinken",
+            "ham",
+            "schinkli",
+            "bündnerfleisch"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Trutenbrust",
+          "aliases": [
+            "truthahn",
+            "pute",
+            "putenbrust",
+            "turkey",
+            "putenaufschnitt",
+            "truthahnbrust",
+            "puten"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Mortadella",
+          "aliases": [
+            "lyoner",
+            "fleischkäse",
+            "fleischwurst",
+            "bologna",
+            "gelbwurst",
+            "leberkäse",
+            "wurst"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Salami",
+          "aliases": [
+            "salamiwurst",
+            "mailänder",
+            "salametti",
+            "salamischeibe",
+            "pepperoni"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Pouletbrust",
+          "aliases": [
+            "poulet",
+            "hähnchenbrust",
+            "huhn",
+            "hühnerbrust",
+            "chicken",
+            "hähnchen",
+            "pouletaufschnitt"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: 'lunchmeat matching mate's personality' -> plain Aufschnitt question; clusters still fit",
+        "adapted: bologna -> Mortadella/Lyoner"
+      ]
+    },
+    {
+      "protoqaId": "train_q3964",
+      "keep": true,
+      "packId": "freizeit",
+      "text": "Nennen Sie etwas, das man gewinnen kann, ohne intelligent sein zu müssen.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Lotto",
+          "aliases": [
+            "lotterie",
+            "lotto spielen",
+            "los",
+            "rubbellos",
+            "euromillions",
+            "swisslos",
+            "tombola"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Kartenspiel",
+          "aliases": [
+            "karten",
+            "jassen",
+            "jass",
+            "poker",
+            "uno",
+            "kartenspiele",
+            "mau-mau",
+            "schwarzer peter"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Bingo",
+          "aliases": [
+            "bingospiel",
+            "bingo spielen"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Sportspiel",
+          "aliases": [
+            "sport",
+            "fussball",
+            "match",
+            "ballspiel",
+            "sportwettkampf",
+            "wettkampf",
+            "turnier"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Rennen",
+          "aliases": [
+            "wettrennen",
+            "wettlauf",
+            "autorennen",
+            "rennbahn",
+            "laufen",
+            "sprint"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Quizshow",
+          "aliases": [
+            "gameshow",
+            "game show",
+            "quiz",
+            "fernsehshow",
+            "spielshow",
+            "tv show",
+            "tv-show"
+          ],
+          "clusters": [
+            5
+          ]
+        },
+        {
+          "label": "Wettessen",
+          "aliases": [
+            "esswettbewerb",
+            "essen wettbewerb",
+            "hotdog essen",
+            "wettessen gewinnen",
+            "fresswettbewerb",
+            "wettbewerb"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: lottery -> Lotto, card game examples Jass"
+      ]
+    },
+    {
+      "protoqaId": "train_q4054",
+      "keep": true,
+      "packId": "menschen",
+      "text": "Nennen Sie einen Ort, an dem man garantiert Eltern sieht, die ihre Kinder anschreien.",
+      "difficulty": 1,
+      "answers": [
+        {
+          "label": "Supermarkt",
+          "aliases": [
+            "laden",
+            "einkaufen",
+            "migros",
+            "coop",
+            "einkaufsladen",
+            "lebensmittelgeschäft",
+            "aldi",
+            "denner"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Sportanlass",
+          "aliases": [
+            "fussballspiel",
+            "sportplatz",
+            "sportveranstaltung",
+            "match",
+            "fussballplatz",
+            "spiel",
+            "turnier"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Einkaufszentrum",
+          "aliases": [
+            "shoppingcenter",
+            "shopping center",
+            "mall",
+            "einkaufscenter",
+            "kaufhaus",
+            "shoppingmall"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Restaurant",
+          "aliases": [
+            "gasthaus",
+            "beiz",
+            "lokal",
+            "gaststätte",
+            "café",
+            "fastfood"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Zuhause",
+          "aliases": [
+            "daheim",
+            "zu hause",
+            "wohnung",
+            "haus",
+            "kinderzimmer",
+            "heim"
+          ],
+          "clusters": [
+            4
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: the mall -> Einkaufszentrum, Supermarket aliases Migros/Coop"
+      ]
+    },
+    {
+      "protoqaId": "train_q4140",
+      "keep": true,
+      "packId": "arbeit-schule",
+      "text": "Was könnte Ihre Kollegin tun, um zu zeigen, dass sie sich sehr auf Weihnachten freut?",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Dekorieren",
+          "aliases": [
+            "schmücken",
+            "dekoration",
+            "weihnachtsdeko",
+            "deko",
+            "büro schmücken",
+            "weihnachtsbaum schmücken",
+            "aufhängen"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Lieder singen",
+          "aliases": [
+            "weihnachtslieder",
+            "singen",
+            "weihnachtslieder singen",
+            "summen",
+            "kolinde",
+            "lieder",
+            "carols singen"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Verkleiden",
+          "aliases": [
+            "weihnachtsmütze",
+            "weihnachtspullover",
+            "kostüm",
+            "weihnachtskleidung",
+            "mütze tragen",
+            "weihnachtsoutfit",
+            "sich verkleiden"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Darüber reden",
+          "aliases": [
+            "davon erzählen",
+            "erzählen",
+            "darüber sprechen",
+            "reden",
+            "schwärmen",
+            "von weihnachten reden"
+          ],
+          "clusters": [
+            3
+          ]
+        }
+      ],
+      "flags": [
+        "adapted: sing carols -> Lieder singen (label length)"
+      ]
+    },
+    {
+      "protoqaId": "train_q4247",
+      "keep": true,
+      "packId": "menschen",
+      "text": "An welchem Ort wird ein Promi besonders gut behandelt?",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Restaurant",
+          "aliases": [
+            "gourmetrestaurant",
+            "lokal",
+            "essen gehen",
+            "beiz",
+            "sternerestaurant",
+            "gasthaus"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Hotel",
+          "aliases": [
+            "luxushotel",
+            "fünfsternehotel",
+            "hotelsuite",
+            "suite",
+            "grandhotel",
+            "fünf sterne hotel"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Geschäft",
+          "aliases": [
+            "laden",
+            "boutique",
+            "shop",
+            "kaufhaus",
+            "einkaufen",
+            "shoppen",
+            "modegeschäft",
+            "juwelier"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Nachtclub",
+          "aliases": [
+            "club",
+            "disco",
+            "disko",
+            "nachtlokal",
+            "bar",
+            "klub"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Spital",
+          "aliases": [
+            "krankenhaus",
+            "klinik",
+            "arzt",
+            "arztpraxis",
+            "notaufnahme",
+            "privatklinik"
+          ],
+          "clusters": [
+            4
+          ]
+        },
+        {
+          "label": "Gefängnis",
+          "aliases": [
+            "knast",
+            "gefängniszelle",
+            "jail",
+            "haft",
+            "strafanstalt",
+            "kittchen",
+            "zelle"
+          ],
+          "clusters": [
+            6
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 5 (rehab): not for kids",
+        "adapted: hospital -> Spital (Swiss), club -> Nachtclub"
+      ]
+    },
+    {
+      "protoqaId": "train_q4344",
+      "keep": true,
+      "packId": "alltag",
+      "text": "Nennen Sie das Erste, was Sie tun würden, wenn Sie nach 20 Jahren Schlaf aufwachen.",
+      "difficulty": 2,
+      "answers": [
+        {
+          "label": "Essen",
+          "aliases": [
+            "etwas essen",
+            "frühstücken",
+            "frühstück",
+            "hunger stillen",
+            "etwas zu essen",
+            "mahlzeit"
+          ],
+          "clusters": [
+            0
+          ]
+        },
+        {
+          "label": "Aufs WC gehen",
+          "aliases": [
+            "wc",
+            "toilette",
+            "klo",
+            "pinkeln",
+            "pipi machen",
+            "aufs klo"
+          ],
+          "clusters": [
+            1
+          ]
+        },
+        {
+          "label": "Duschen",
+          "aliases": [
+            "dusche",
+            "waschen",
+            "baden",
+            "sich waschen",
+            "unter die dusche",
+            "körperpflege"
+          ],
+          "clusters": [
+            2
+          ]
+        },
+        {
+          "label": "Fernsehen",
+          "aliases": [
+            "tv",
+            "tv schauen",
+            "fernseher einschalten",
+            "tv einschalten",
+            "fernseher",
+            "tele",
+            "glotze"
+          ],
+          "clusters": [
+            3
+          ]
+        },
+        {
+          "label": "Familie suchen",
+          "aliases": [
+            "familie finden",
+            "angehörige suchen",
+            "familie",
+            "verwandte suchen",
+            "familie anrufen",
+            "familie besuchen"
+          ],
+          "clusters": [
+            5
+          ]
+        }
+      ],
+      "flags": [
+        "dropped cluster 4 ('date'): ambiguous (dating vs. checking the date)",
+        "unsure: none otherwise"
+      ]
+    }
+  ]
+}

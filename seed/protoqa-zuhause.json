@@ -1,0 +1,1299 @@
+{
+  "pack": {
+    "id": "zuhause",
+    "name": "Zuhause",
+    "source": "protoqa"
+  },
+  "questions": [
+    {
+      "id": "pqa-r1q10",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, in das Leute ihre Garage umbauen.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Hobbyraum",
+          "points": 36,
+          "aliases": [
+            "fitnessraum",
+            "partyraum",
+            "spielzimmer",
+            "fitness",
+            "gym",
+            "spielraum",
+            "kinderzimmer",
+            "garten"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Laden oder Büro",
+          "points": 21,
+          "aliases": [
+            "laden",
+            "geschäft",
+            "büro",
+            "shop",
+            "restaurant",
+            "autowaschanlage",
+            "flohmarkt",
+            "firma"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Werkstatt",
+          "points": 14,
+          "aliases": [
+            "atelier",
+            "studio",
+            "bastelraum",
+            "bastelwerkstatt",
+            "tonstudio",
+            "proberaum"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Bar",
+          "points": 12,
+          "aliases": [
+            "kino",
+            "heimkino",
+            "pub",
+            "beiz",
+            "kneipe",
+            "bowlingbahn",
+            "disco"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Wohnraum",
+          "points": 10,
+          "aliases": [
+            "schlafzimmer",
+            "zimmer",
+            "wohnung",
+            "männerhöhle",
+            "wohnzimmer",
+            "gästezimmer"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Lagerraum",
+          "points": 7,
+          "aliases": [
+            "lager",
+            "abstellraum",
+            "keller",
+            "werkzeuglager",
+            "velolager",
+            "estrich"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r1q10\",\"en\":\"Name something people might turn their garage into.\",\"totalcount\":81,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q6",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas im Haushalt, das man oft ersetzen muss.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Glühbirne",
+          "points": 23,
+          "aliases": [
+            "glühbirnen",
+            "lampe",
+            "lampen",
+            "leuchtmittel",
+            "birne",
+            "licht"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Toilettenpapier",
+          "points": 15,
+          "aliases": [
+            "wc-papier",
+            "klopapier",
+            "zahnbürste",
+            "zahnpasta",
+            "seife",
+            "papier"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Putzmaterial",
+          "points": 9,
+          "aliases": [
+            "schwamm",
+            "besen",
+            "putzlappen",
+            "kehrichtsack",
+            "abfallsack",
+            "bürste",
+            "putzzeug"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Lebensmittel",
+          "points": 8,
+          "aliases": [
+            "essen",
+            "gewürze",
+            "gemüse",
+            "vorräte",
+            "nahrung"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Möbel",
+          "points": 8,
+          "aliases": [
+            "stuhl",
+            "stühle",
+            "kühlschrank",
+            "sofa",
+            "tisch"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Teppich",
+          "points": 7,
+          "aliases": [
+            "teppiche",
+            "vorhänge",
+            "vorhang",
+            "decken",
+            "decke",
+            "gardinen"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Elektrogeräte",
+          "points": 5,
+          "aliases": [
+            "fernseher",
+            "computer",
+            "tv",
+            "lautsprecher",
+            "steckdosenleiste",
+            "geräte"
+          ]
+        },
+        {
+          "rank": 8,
+          "label": "Pflanzen",
+          "points": 5,
+          "aliases": [
+            "blumen",
+            "blume",
+            "gras",
+            "topfpflanzen",
+            "zimmerpflanzen",
+            "blumenwasser"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q6\",\"en\":\"Name something around the house that’s often replaced.\",\"totalcount\":98,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q12",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man für ein Haus kauft, aber nicht für eine Wohnung.",
+      "surveySize": 100,
+      "difficulty": 3,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Gartengeräte",
+          "points": 22,
+          "aliases": [
+            "rasenmäher",
+            "gartenwerkzeug",
+            "baum",
+            "bäume",
+            "pflanzen",
+            "giesskanne",
+            "gartenschere",
+            "garten"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Pool",
+          "points": 22,
+          "aliases": [
+            "schwimmbad",
+            "swimmingpool",
+            "wassertank",
+            "regentonne",
+            "tank",
+            "planschbecken"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Möbel",
+          "points": 13,
+          "aliases": [
+            "teppich",
+            "stühle",
+            "kamin",
+            "cheminée",
+            "türklingel",
+            "bett",
+            "sofa"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Garagentor",
+          "points": 13,
+          "aliases": [
+            "garage",
+            "auto",
+            "garagentoröffner",
+            "garagenzubehör",
+            "werkzeug fürs auto"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Haustier",
+          "points": 13,
+          "aliases": [
+            "hund",
+            "hundehütte",
+            "tier",
+            "haustiere",
+            "hundehaus",
+            "katze"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Trampolin",
+          "points": 8,
+          "aliases": [
+            "schaukel",
+            "klavier",
+            "fussballtore",
+            "fussballtor",
+            "gartenmöbel",
+            "velo",
+            "outdoor-sofa"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Grill",
+          "points": 5,
+          "aliases": [
+            "barbecue",
+            "bbq",
+            "gartengrill",
+            "holzkohlegrill",
+            "gasgrill",
+            "grillstation"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q12\",\"en\":\"Name something people might buy for a house that they would not buy for an apartment.\",\"totalcount\":87,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-r2q47",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man absichtlich kaputt macht.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Teller",
+          "points": 43,
+          "aliases": [
+            "geschirr",
+            "glas",
+            "tasse",
+            "gläser",
+            "flasche",
+            "becher",
+            "porzellan"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Eier",
+          "points": 6,
+          "aliases": [
+            "ei",
+            "eierschale",
+            "frühstücksei",
+            "eier aufschlagen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Bleistift",
+          "points": 6,
+          "aliases": [
+            "stift",
+            "bleistiftmine",
+            "farbstift",
+            "kugelschreiber",
+            "bleistifte"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Vase",
+          "points": 6,
+          "aliases": [
+            "blumenvase",
+            "krug",
+            "vasen",
+            "einmachglas",
+            "gefäss"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Spaghetti",
+          "points": 5,
+          "aliases": [
+            "nudeln",
+            "teigwaren",
+            "pasta",
+            "kekse",
+            "guetzli",
+            "keks"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Spiegel",
+          "points": 4,
+          "aliases": [
+            "spiegelglas",
+            "handspiegel",
+            "spiegel zerbrechen",
+            "spiegelscherbe"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Handy",
+          "points": 4,
+          "aliases": [
+            "smartphone",
+            "telefon",
+            "mobiltelefon",
+            "natel",
+            "display"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"r2q47\",\"en\":\"Name something that you might break on purpose.\",\"totalcount\":94,\"source\":\"crowdsource\"}"
+    },
+    {
+      "id": "pqa-train-q514",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das niemand bei sich zu Hause haben will.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Ungeziefer",
+          "points": 39,
+          "aliases": [
+            "insekten",
+            "käfer",
+            "kakerlaken",
+            "fliegen",
+            "ameisen",
+            "wanzen",
+            "schädlinge",
+            "spinnen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Mäuse",
+          "points": 30,
+          "aliases": [
+            "maus",
+            "ratten",
+            "nagetiere",
+            "ratte",
+            "nager"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Schlangen",
+          "points": 12,
+          "aliases": [
+            "schlange",
+            "giftschlange",
+            "reptilien",
+            "python",
+            "natter"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Verwandtschaft",
+          "points": 9,
+          "aliases": [
+            "verwandte",
+            "dauergast",
+            "besuch",
+            "schwiegerfamilie",
+            "unerwünschter besuch"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Schwiegermutter",
+          "points": 9,
+          "aliases": [
+            "schwiegermama",
+            "schwiegereltern",
+            "schwiegermutti",
+            "schwiegermütter"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q514\",\"en\":\"Name something nobody wants living in their house.\",\"totalcount\":66,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1391",
+      "packId": "zuhause",
+      "text": "Was ist das Schäbigste, was Sie besitzen?",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kleider",
+          "points": 70,
+          "aliases": [
+            "kleidung",
+            "klamotten",
+            "alte kleider",
+            "hose",
+            "pullover",
+            "schuhe",
+            "t-shirt"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Auto",
+          "points": 13,
+          "aliases": [
+            "wagen",
+            "karre",
+            "automobil",
+            "alter wagen",
+            "fahrzeug"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Möbel",
+          "points": 8,
+          "aliases": [
+            "sofa",
+            "couch",
+            "stuhl",
+            "alte möbel",
+            "schrank",
+            "sessel"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Zimmer",
+          "points": 3,
+          "aliases": [
+            "kinderzimmer",
+            "wohnung",
+            "schlafzimmer",
+            "raum",
+            "mein zimmer"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Vorhänge",
+          "points": 2,
+          "aliases": [
+            "vorhang",
+            "gardinen",
+            "store",
+            "storen",
+            "vorhaenge"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1391\",\"en\":\"What's the shabbiest thing you own.\",\"totalcount\":90,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q1809",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas im Haus, das man nicht eingeschaltet lassen sollte, wenn man weggeht.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Licht",
+          "points": 39,
+          "aliases": [
+            "lampen",
+            "beleuchtung",
+            "lampe",
+            "lichter",
+            "lichtschalter"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Herd",
+          "points": 38,
+          "aliases": [
+            "backofen",
+            "ofen",
+            "kochherd",
+            "kochfeld",
+            "herdplatte",
+            "kochplatte"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Kaffeemaschine",
+          "points": 13,
+          "aliases": [
+            "kaffeemaschinen",
+            "kaffeeautomat",
+            "nespresso",
+            "kaffee",
+            "kaffeemaschine"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Fernseher",
+          "points": 6,
+          "aliases": [
+            "tv",
+            "fernsehen",
+            "tv-gerät",
+            "glotze",
+            "fernsehgerät"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Bügeleisen",
+          "points": 3,
+          "aliases": [
+            "bügeleisen",
+            "bügelstation",
+            "bügeln",
+            "eisen",
+            "plätteisen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q1809\",\"en\":\"Name Something In The House That You Shouldnt Leave On When You Go Out\",\"totalcount\":89,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q2449",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man mit einem Zündholz anzündet.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Kerzen",
+          "points": 54,
+          "aliases": [
+            "kerze",
+            "adventskranz",
+            "teelicht",
+            "teelichter",
+            "kerzen anzünden"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Zigaretten",
+          "points": 21,
+          "aliases": [
+            "zigarette",
+            "zigi",
+            "zigarre",
+            "pfeife",
+            "zigarren",
+            "tabak"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Grill",
+          "points": 12,
+          "aliases": [
+            "grillfeuer",
+            "holzkohle",
+            "grillkohle",
+            "barbecue",
+            "bbq",
+            "grillieren"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Feuer",
+          "points": 8,
+          "aliases": [
+            "lagerfeuer",
+            "cheminée",
+            "cheminéefeuer",
+            "kamin",
+            "kaminfeuer",
+            "feuerstelle",
+            "brennholz"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Zündflamme",
+          "points": 5,
+          "aliases": [
+            "gasherd",
+            "gas",
+            "gasofen",
+            "gasflamme",
+            "gasheizung",
+            "gasbrenner"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q2449\",\"en\":\"Name something you might light with a match.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q2531",
+      "packId": "zuhause",
+      "text": "Nennen Sie einen Ort, an dem Sie Ihre Zahnbürste nicht aufbewahren möchten.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Toilette",
+          "points": 46,
+          "aliases": [
+            "wc",
+            "klo",
+            "auf dem klo",
+            "in der toilette",
+            "toilettenschüssel",
+            "klosett"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Boden",
+          "points": 18,
+          "aliases": [
+            "auf dem boden",
+            "fussboden",
+            "am boden",
+            "bodenbelag",
+            "auf dem fussboden"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Küche",
+          "points": 15,
+          "aliases": [
+            "in der küche",
+            "kueche",
+            "spülbecken",
+            "küchenschublade",
+            "abwaschbecken"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Handtasche",
+          "points": 8,
+          "aliases": [
+            "tasche",
+            "rucksack",
+            "handtäschchen",
+            "einkaufstasche",
+            "schultasche"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Hosentasche",
+          "points": 7,
+          "aliases": [
+            "jackentasche",
+            "in der hose",
+            "hosensack",
+            "hosentaschen",
+            "jackensack"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Garage",
+          "points": 6,
+          "aliases": [
+            "in der garage",
+            "werkstatt",
+            "keller",
+            "werkzeugkasten",
+            "autogarage"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q2531\",\"en\":\"Name a place where you would NOT want to keep your toothbrush.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3154",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man braucht, um eine Einfahrt zu belegen.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Beton",
+          "points": 46,
+          "aliases": [
+            "zement",
+            "zementmischer",
+            "betonmischer",
+            "kies und zement",
+            "mörtel"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Asphalt",
+          "points": 40,
+          "aliases": [
+            "teer",
+            "bitumen",
+            "asphaltieren",
+            "teerbelag"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Dampfwalze",
+          "points": 8,
+          "aliases": [
+            "walze",
+            "strassenwalze",
+            "asphaltwalze",
+            "rüttelplatte",
+            "bagger"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Wasser",
+          "points": 6,
+          "aliases": [
+            "wasserschlauch",
+            "h2o",
+            "schlauch"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3154\",\"en\":\"Name Something That’s Used To Pave A Driveway\",\"totalcount\":96,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q3468",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das an der Wand klebt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Farbe",
+          "points": 37,
+          "aliases": [
+            "wandfarbe",
+            "anstrich",
+            "dispersion",
+            "lack",
+            "farbe an der wand"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Tapete",
+          "points": 24,
+          "aliases": [
+            "tapeten",
+            "raufaser",
+            "wandtapete",
+            "poster"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Fliegen",
+          "points": 20,
+          "aliases": [
+            "fliege",
+            "insekten",
+            "mücken",
+            "mücke",
+            "spinnen",
+            "insekt",
+            "käfer"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Leim",
+          "points": 19,
+          "aliases": [
+            "kleber",
+            "klebstoff",
+            "klebeband",
+            "kleister",
+            "uhu",
+            "heissleim",
+            "klebband"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q3468\",\"en\":\"Name something that sticks to walls.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q5074",
+      "packId": "zuhause",
+      "text": "Nennen Sie einen Ort im Haus, wo sich ein kleines Kind ein Monster versteckt vorstellt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Im Schrank",
+          "points": 59,
+          "aliases": [
+            "schrank",
+            "kleiderschrank",
+            "im kleiderschrank",
+            "garderobe",
+            "kasten",
+            "im kasten"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Unter dem Bett",
+          "points": 34,
+          "aliases": [
+            "bett",
+            "unterm bett",
+            "unter dem bett drunter",
+            "unter der decke"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Im Keller",
+          "points": 3,
+          "aliases": [
+            "keller",
+            "kellerraum",
+            "untergeschoss",
+            "estrich keller"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Auf dem Dachboden",
+          "points": 2,
+          "aliases": [
+            "dachboden",
+            "estrich",
+            "im estrich",
+            "dachstock",
+            "speicher",
+            "dach"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q5074\",\"en\":\"Name something in his house a little kid might think a monster is hiding.\",\"totalcount\":100,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7001",
+      "packId": "zuhause",
+      "text": "Was in Ihrem Zuhause würden Sie am meisten vermissen, wenn es plötzlich weg wäre?",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Fernseher",
+          "points": 65,
+          "aliases": [
+            "tv",
+            "fernsehen",
+            "glotze",
+            "flimmerkiste",
+            "tv gerät",
+            "fernseh"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Familie",
+          "points": 9,
+          "aliases": [
+            "kinder",
+            "eltern",
+            "partner",
+            "angehörige",
+            "familienmitglieder",
+            "mami",
+            "papi"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Computer",
+          "points": 9,
+          "aliases": [
+            "pc",
+            "laptop",
+            "rechner",
+            "notebook",
+            "internet",
+            "wlan"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Fotos",
+          "points": 5,
+          "aliases": [
+            "bilder",
+            "fotoalben",
+            "foto",
+            "familienfotos",
+            "gemälde",
+            "erinnerungen"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Musikanlage",
+          "points": 5,
+          "aliases": [
+            "stereoanlage",
+            "radio",
+            "cd player",
+            "hifi",
+            "lautsprecher",
+            "anlage",
+            "plattenspieler"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Badezimmer",
+          "points": 4,
+          "aliases": [
+            "bad",
+            "dusche",
+            "badewanne",
+            "toilette",
+            "wc"
+          ]
+        },
+        {
+          "rank": 7,
+          "label": "Haustier",
+          "points": 3,
+          "aliases": [
+            "hund",
+            "katze",
+            "tier",
+            "haustiere",
+            "büsi",
+            "meerschweinchen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7001\",\"en\":\"What at your house would you miss most if it suddenly wasn't there?\",\"totalcount\":79,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q7354",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas aus der Wäsche, das sich kaum ordentlich falten lässt.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Spannbetttuch",
+          "points": 38,
+          "aliases": [
+            "spannleintuch",
+            "spannlaken",
+            "spannbettlaken",
+            "bettlaken",
+            "leintuch",
+            "laken",
+            "betttuch"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Socken",
+          "points": 31,
+          "aliases": [
+            "socke",
+            "strümpfe",
+            "strumpf",
+            "söckchen",
+            "füsslinge"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Unterwäsche",
+          "points": 16,
+          "aliases": [
+            "unterhose",
+            "unterhosen",
+            "slip",
+            "boxershorts",
+            "bh",
+            "höschen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Bluse",
+          "points": 15,
+          "aliases": [
+            "blusen",
+            "hemd",
+            "hemden",
+            "oberteil",
+            "t-shirt",
+            "shirt"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q7354\",\"en\":\"Name Something From The Laundry That’s Impossible To Fold Neatly.\",\"totalcount\":93,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8017",
+      "packId": "zuhause",
+      "text": "Nennen Sie etwas, das man absichtlich versteckt und dann nicht mehr findet.",
+      "surveySize": 100,
+      "difficulty": 2,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Geld",
+          "points": 71,
+          "aliases": [
+            "bargeld",
+            "münzen",
+            "noten",
+            "geldschein",
+            "geldscheine",
+            "sparschwein"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Schlüssel",
+          "points": 17,
+          "aliases": [
+            "schlüsselbund",
+            "hausschlüssel",
+            "autoschlüssel",
+            "schluessel"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Kreditkarte",
+          "points": 4,
+          "aliases": [
+            "kreditkarten",
+            "bankkarte",
+            "karte",
+            "karten",
+            "ec-karte"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Schmuck",
+          "points": 3,
+          "aliases": [
+            "schmuckstücke",
+            "ring",
+            "kette",
+            "uhr",
+            "juwelen",
+            "armband"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Papiere",
+          "points": 2,
+          "aliases": [
+            "dokumente",
+            "unterlagen",
+            "pass",
+            "ausweis",
+            "urkunden",
+            "verträge"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8017\",\"en\":\"Name something people hide on purpose and can't remember where they put it.\",\"totalcount\":95,\"source\":\"scraped\"}"
+    },
+    {
+      "id": "pqa-train-q8709",
+      "packId": "zuhause",
+      "text": "Nennen Sie eine Hausarbeit, die man am häufigsten erledigt.",
+      "surveySize": 100,
+      "difficulty": 1,
+      "status": "draft",
+      "answers": [
+        {
+          "rank": 1,
+          "label": "Abwaschen",
+          "points": 46,
+          "aliases": [
+            "geschirr spülen",
+            "abspülen",
+            "geschirrspüler",
+            "spülen",
+            "geschirr",
+            "abwasch",
+            "geschirrspülen"
+          ]
+        },
+        {
+          "rank": 2,
+          "label": "Wäsche waschen",
+          "points": 17,
+          "aliases": [
+            "wäsche",
+            "waschen",
+            "waschmaschine",
+            "wäsche machen",
+            "kleider waschen"
+          ]
+        },
+        {
+          "rank": 3,
+          "label": "Staubsaugen",
+          "points": 13,
+          "aliases": [
+            "saugen",
+            "staubsauger",
+            "teppich saugen",
+            "stauben",
+            "boden saugen"
+          ]
+        },
+        {
+          "rank": 4,
+          "label": "Kochen",
+          "points": 10,
+          "aliases": [
+            "essen machen",
+            "essen kochen",
+            "znacht machen",
+            "mittagessen kochen",
+            "zubereiten"
+          ]
+        },
+        {
+          "rank": 5,
+          "label": "Wischen",
+          "points": 8,
+          "aliases": [
+            "fegen",
+            "boden wischen",
+            "kehren",
+            "wischmopp",
+            "boden putzen",
+            "besen"
+          ]
+        },
+        {
+          "rank": 6,
+          "label": "Badezimmer putzen",
+          "points": 6,
+          "aliases": [
+            "bad putzen",
+            "wc putzen",
+            "toilette putzen",
+            "bad reinigen",
+            "badezimmer reinigen"
+          ]
+        }
+      ],
+      "sourceRef": "{\"protoqaId\":\"train_q8709\",\"en\":\"Name A Chore People Do Most Often.\",\"totalcount\":92,\"source\":\"scraped\"}"
+    }
+  ]
+}
