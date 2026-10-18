@@ -37,3 +37,8 @@ Short log. Newest at the bottom. Format: decision — why.
     phosphor tint, larger and less blurred text for readability. Team podiums → player podiums with avatars.
 18. **Pixel-art animal avatars, own artwork** — 16×16 single-colour SVGs drawn in code (no image assets, no
     copyrighted creatures); random on add, click to cycle.
+19. **ProtoQA questions translated by Claude Code, points computed by script** — no Mistral pipeline. Translators map
+    each German answer to ProtoQA cluster indices; `scripts/protoqa/build.ts` computes points from the real counts
+    (scaled to 100), so points are never invented. One seed file per pack (`seed/protoqa-<pack>.json`), since a
+    PackFile holds one pack. `types.ts`: `Question.source` + `BoardView.surveySource` so the board can label
+    ProtoQA questions "UMFRAGE USA" (the surveys were US respondents).

@@ -27,6 +27,7 @@ export interface Question {
   difficulty: 1 | 2 | 3;
   status: 'draft' | 'approved';
   answers: Answer[]; // 4..8, sorted by rank
+  source?: PackSource; // of the question's pack; filled by GET /api/questions (board shows "UMFRAGE USA" for protoqa)
 }
 
 export type QuestionInput = Omit<Question, 'id'> & { id?: string };
@@ -190,6 +191,7 @@ export interface BoardView {
   multiplier: number;
   question: string | null; // UPPERCASE
   surveySize: number;
+  surveySource: PackSource | null; // current question's pack source; 'protoqa' → "UMFRAGE USA" label
   slots: BoardSlot[];
   pot: number;
   players: BoardPlayer[];
